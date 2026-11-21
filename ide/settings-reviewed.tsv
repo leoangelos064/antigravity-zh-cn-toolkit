@@ -1,0 +1,1259 @@
+Above	上方
+Accept Suggestion On Enter	按 Enter 接受建议
+Accessibility Support	辅助功能支持
+Accessible View	辅助视图
+Accessible View Focus On Command Execution	执行命令时聚焦辅助视图
+Accessible View Preserve Cursor Position	辅助视图保留光标位置
+Actions Position	操作按钮位置
+Activity Bar	活动栏
+Affinity	进程分组
+Allow Anonymous Access	允许匿名访问
+Allow Automatic Tasks	允许自动任务
+Allow Breakpoints Everywhere	允许在任意位置设置断点
+Allow Chords	允许组合快捷键
+Allow Code Shifting	允许移动代码
+Allow Force Push	允许强制推送
+Allow Mnemonics	允许助记键
+Allow Navigate To Surrounding Cells	允许跳转到相邻单元格
+Allow No Verify Commit	允许跳过验证的提交
+Allowed Link Schemes	允许的链接协议
+Allowed UNC Hosts	允许的 UNC 主机
+Alt Click Moves Cursor	按住 Alt 点击移动光标
+Alternative Declaration Command	备用声明跳转命令
+Alternative Definition Command	备用定义跳转命令
+Alternative Implementation Command	备用实现跳转命令
+Alternative Reference Command	备用引用跳转命令
+Alternative Type Definition Command	备用类型定义跳转命令
+Always Reveal Test On State Change	测试状态变化时始终显示测试
+Always Show Actions	始终显示操作
+Always Show Editor Actions	始终显示编辑器操作
+Always Show Header Actions	始终显示标题栏操作
+Always Show Repositories	始终显示仓库
+Always Show Staged Changes Resource Group	始终显示已暂存更改组
+Always Sign Off	始终添加签署信息
+Antigravity Dev Containers	Antigravity 开发容器
+Arguments In Color Function	颜色函数参数
+Ask Chat Location	聊天提问位置
+Async Tokenization	异步词法分析
+Async Tokenization Logging	异步词法分析日志
+Async Tokenization Verification	异步词法分析验证
+Attach CSS	附加 CSS
+Attach Images	附加图片
+Attribute Default Value	属性默认值
+Audio Snippet	音频片段
+Auto Accept Delay	自动接受延迟
+Auto Accept On Chat	聊天时自动接受
+Auto Approve	自动批准
+Auto Attach Filter	自动附加筛选器
+Auto Attach Smart Pattern	自动附加智能匹配规则
+Auto Check Updates	自动检查更新
+Auto Closing Tags	自动闭合标签
+Auto Create Quotes	自动添加引号
+Auto Detect	自动检测
+Auto Expand Lazy Variables	自动展开延迟求值变量
+Auto Find In Selection	自动在选区中查找
+Auto Focus Repl Execution	执行交互式命令时自动聚焦
+Auto Forward Ports	自动转发端口
+Auto Forward Ports Fallback	自动端口转发的备用方式
+Auto Forward Ports Source	自动端口转发来源
+Auto Guess Encoding	自动识别编码
+Auto Import File Exclude Patterns	自动导入的文件排除规则
+Auto Import Specifier Exclude Regexes	自动导入标识符的排除正则表达式
+Auto Imports	自动导入
+Auto Lock Groups	自动锁定编辑器组
+Auto Navigate Next Conflict	自动跳转到下一个冲突
+Auto Open Dropped File	自动打开拖入的文件
+Auto Open Files	自动打开文件
+Auto Play	自动播放
+Auto Replies	自动回复
+Auto Reply To Prompts	自动回复提示
+Auto Repository Detection	自动检测仓库
+Auto Resume	自动恢复
+Auto Reveal	自动定位
+Auto Reveal Exclude	自动定位的排除项
+Auto Save	自动保存
+Auto Save Delay	自动保存延迟
+Auto Save When No Errors	无错误时自动保存
+Auto Save Workspace Files Only	仅自动保存工作区文件
+Auto Stash	自动暂存工作进度
+Auto Store	自动存储
+Auto Synthesize	自动合成
+Auto Update	自动更新
+Autofetch	自动提取
+Autofetch Period	自动提取间隔
+Autohide	自动隐藏
+Automatically Open Peek View	自动打开速览视图
+Automatically Open Peek View During Auto Run	自动运行时打开速览视图
+Automatically Open Test Results	自动打开测试结果
+Automatically Tunnel Remote Server	自动为远程服务器建立隧道
+Automation Profile	自动化配置
+Autorefresh	自动刷新
+Auxiliary Activity Bar	辅助活动栏
+Badges	徽章
+Basic	基本
+Bell Duration	提示铃持续时间
+Blame	逐行追溯
+Block Detected File Writes	阻止检测到的文件写入
+Border	边框
+Bottom	底部
+Box Model	盒模型
+Brace Style	花括号样式
+Bracket Pair Colorization	括号对着色
+Bracket Pairs	括号对
+Bracket Pairs Horizontal	括号对水平辅助线
+Brackets	括号
+Branch Prefix	分支前缀
+Branch Protection	分支保护
+Branch Protection Prompt	分支保护提示
+Branch Sort Order	分支排序方式
+Branch Validation Regex	分支验证正则表达式
+Branch Whitespace Char	分支空白替代字符
+Breadcrumbs	导航路径
+Break On Conditional Error	条件求值错误时中断
+Breaks	换行
+Candidate Guess Encodings	编码识别候选项
+Cd Path	切换目录路径
+Centered Layout Auto Resize	居中布局自动调整大小
+Centered Layout Fixed Width	居中布局固定宽度
+Channel	通道
+Chat Edit Modified File	聊天修改文件
+Chat Request Sent	已发送聊天请求
+Chat Response Received	已收到聊天回复
+Chat User Action Required	聊天需要用户操作
+Check	检查
+Check Js	检查 JavaScript
+Checkout Type	检出类型
+Checkpoints	检查点
+Class Member Snippets	类成员代码片段
+Clear Before Reusing	重复使用前清空
+Click Through Inactive	允许点击未激活窗口中的控件
+Closed Notebook Rich Content Results	已关闭笔记本的富内容结果
+Cloud Changes	云端更改
+Code Action Applied	已应用代码操作
+Code Action Triggered	已触发代码操作
+Code Action Widget	代码操作控件
+Code Actions	代码操作
+Code Lens	代码透镜
+Codelens	代码透镜
+Collapse Identical Lines	折叠相同行
+Collapse Items	折叠项目
+Collapse On Resolve	解决后折叠
+Collapse Results	折叠结果
+Collapsed Tools	折叠的工具
+Color Decorators	颜色装饰
+Colorized Bracket Pairs	着色的括号对
+Colors	颜色
+Command Center	命令中心
+Commands To Log	需要记录的命令
+Commands To Skip Shell	不传递给 Shell 的命令
+Commit Short Hash Length	提交短哈希长度
+Compact Folders	紧凑文件夹
+Compatible Vendor Prefixes	兼容的浏览器厂商前缀
+Complete Function Calls	补全函数调用
+Complete JS Docs	补全 JSDoc 文档
+Complete Property With Semicolon	补全属性时添加分号
+Completion	补全
+Config File	配置文件
+Confirm Before Close	关闭前确认
+Confirm Delete	删除确认
+Confirm Drag And Drop	拖放确认
+Confirm Edit Request Removal	移除编辑请求时确认
+Confirm Edit Request Retry	重试编辑请求时确认
+Confirm Empty Commits	空提交确认
+Confirm Force Push	强制推送确认
+Confirm No Verify Commit	跳过验证的提交确认
+Confirm On Collapse	折叠时确认
+Confirm On Exit	退出时确认
+Confirm On Kill	终止时确认
+Confirm Paste Native	原生粘贴确认
+Confirm Save Untitled Workspace	保存未命名工作区时确认
+Confirm Sync	同步确认
+Confirmed Uri Handler Extension Ids	已确认的 URI 处理扩展标识
+Content Unformatted	不格式化的内容
+Context Line Count	上下文行数
+Controls Style	控件样式
+Count Badge	数量徽章
+Coverage Bar Thresholds	覆盖率条阈值
+Coverage Toolbar Enabled	启用覆盖率工具栏
+Cursor Blinking	光标闪烁方式
+Cursor Move On Type	输入时移动光标
+Cursor Style	光标样式
+Cursor Style Inactive	未激活时的光标样式
+Cursor Width	光标宽度
+Custom Data	自定义数据
+Custom Environment	自定义环境
+Custom Glyphs	自定义字形
+Custom Menu Bar Alt Focus	按 Alt 聚焦自定义菜单栏
+Custom Title Bar Visibility	自定义标题栏显示方式
+Cwd	工作目录
+Cycle	循环
+Date	日期
+Debounce Position Changes	位置变化防抖
+Debug	调试
+Debug By Link Options	通过链接调试的选项
+Debug Watch Variable Announcements	调试监视变量播报
+Decorations Enabled	启用装饰标记
+Decorators	装饰器
+Default Binary Editor	默认二进制编辑器
+Default Clone Directory	默认克隆目录
+Default Color	默认颜色
+Default Group By None	默认不分组
+Default Gutter Click Action	默认行号栏点击操作
+Default Icon	默认图标
+Default Language	默认语言
+Default Location	默认位置
+Default Number Of Context Lines	默认上下文行数
+Default Path	默认路径
+Default Profile	默认配置
+Default Runtime Executable	默认运行时可执行文件
+Default View Mode	默认视图模式
+Default View Sort Key	默认视图排序字段
+Default Visibility	默认显示方式
+Deferred Startup Finished Activation	启动结束后延迟激活
+Delay	延迟
+Delays	延迟
+Density	密度
+Description Field	描述字段
+Destination	目标位置
+Detail	详细信息
+Detect Indentation	检测缩进
+Detect Locale	检测语言区域
+Detect Participant	检测参与者
+Detect Submodules	检测子模块
+Detect Submodules Limit	子模块检测数量限制
+Detect Worktrees	检测工作树
+Detect Worktrees Limit	工作树检测数量限制
+Dev Mode	开发模式
+Diagnostics Commit Hook	提交钩子诊断
+Dialog	对话框
+Dialog Style	对话框样式
+Dictionary	词典
+Diff	差异
+Diff Algorithm	差异比较算法
+Diff Decorations	差异装饰标记
+Diff Decorations Gutter Action	行号栏差异标记操作
+Diff Decorations Gutter Pattern	行号栏差异标记图案
+Diff Decorations Gutter Visibility	行号栏差异标记显示方式
+Diff Decorations Gutter Width	行号栏差异标记宽度
+Diff Decorations Ignore Trim Whitespace	差异标记忽略首尾空白
+Diff Editor	差异编辑器
+Diff Editor Active	差异编辑器已激活
+Diff Line Deleted	已删除的差异行
+Diff Line Inserted	已插入的差异行
+Diff Line Modified	已修改的差异行
+Diff View Position	差异视图位置
+Dim Unfocused	淡化未聚焦内容
+Disable AI Features	禁用 AI 功能
+Disable Automatic Type Acquisition	禁用自动获取类型
+Disable Enterprise	禁用企业功能
+Disable Server Checksum	禁用服务器校验
+Disassembly View	反汇编视图
+Discard Untracked Changes To Trash	将丢弃的未跟踪文件移入废纸篓
+Dispatch	快捷键分派方式
+Displayed Coverage Percent	显示的覆盖率百分比
+Documentation	文档
+Double Click Behaviour	双击行为
+Double Click Icon To Close	双击图标关闭
+Double Click Tab To Toggle Editor Group Sizes	双击标签页切换编辑器组大小
+Double Click To Switch To Editor	双击切换到编辑器
+Drag To Open Window	拖动以打开窗口
+Draw Bold Text In Bright Colors	用亮色显示粗体文本
+Drop	拖放
+Drop Into Editor	拖入编辑器
+Duplicate Link Definitions	重复链接定义
+Duplicate Properties	重复属性
+Edit Requests	编辑请求
+Editing	编辑
+Editor	编辑器
+Editor Actions Location	编辑器操作按钮位置
+Editor Associations	编辑器关联
+Editor Decoration	编辑器装饰标记
+Editor Large File Confirmation	编辑器打开大文件确认
+Editor Tab Height	编辑器标签页高度
+Edits	编辑
+Edits Kept	已保留的编辑
+Edits Undone	已撤销的编辑
+Electron Fetch	Electron 网络请求
+Empty	空
+Empty Editor Hint	空编辑器提示
+Empty Response Information	空回复提示
+Empty Rules	空规则
+Empty Selection Clipboard	无选区时复制整行
+Encoding	编码
+Enum Member Values	枚举成员值
+Env	环境变量
+Environment Changes Relaunch	环境变化后重新启动
+Environment Reporting	环境报告
+Eol	行尾序列
+Error At Position	当前位置错误
+Exclude	排除
+Exclude Dirty	排除未保存的文件
+Exclude Git Ignore	排除 Git 忽略项
+Exclude Languages	排除语言
+Exclude Library Symbols	排除库符号
+Executable Path	可执行文件路径
+Expand Single Folder Workspaces	展开单文件夹工作区
+Experimental	实验性功能
+Experimental Decorators	实验性装饰器
+Explorer	资源管理器
+Explorer Kind	资源管理器类型
+Extension Kind	扩展类型
+Extension Unification	扩展统一处理
+Extensions Path	扩展路径
+Extra Liners	额外换行
+Fallback Ligatures	备用连字
+Fast Scroll Sensitivity	快速滚动灵敏度
+Feature Settings	功能设置
+Fetch Additional Support	获取额外支持
+Fetch On Pull	拉取时提取
+Fetch Online Package Info	获取在线软件包信息
+File Links	文件链接
+File Nesting	文件嵌套
+File Paste	粘贴文件
+File Path	文件路径
+Filter Graceful	宽松筛选
+Filter Sort Order	筛选排序方式
+Filtered Types	已筛选的类型
+Find On Type	输入时查找
+Float	浮动
+Focus After Run	运行后聚焦
+Focus Editor On Break	中断时聚焦编辑器
+Focus Lock Indicator	焦点锁定指示器
+Focus Mode	聚焦模式
+Focus Recent Editor After Close	关闭后聚焦最近的编辑器
+Focus Results On Search	搜索时聚焦结果
+Focus Window On Break	中断时聚焦窗口
+Follow Running Test	跟随正在运行的测试
+Follow Symlinks	跟随符号链接
+Follow Tags When Sync	同步时包含标签
+Font Aliasing	字体抗锯齿
+Font Face Properties	字体定义属性
+Font Family	字体系列
+Font Ligatures	字体连字
+Font Variations	可变字体
+Font Weight	字体粗细
+Font Weight Bold	粗体字重
+Format	格式化
+Format On Save	保存时格式化
+Format On Save Mode	保存时格式化模式
+Forward On Open	打开时转发
+Fragment Links	片段链接
+Function Like Return Types	函数类结构的返回类型
+Generate Returns	生成返回值说明
+Git Authentication	Git 身份验证
+Git Protocol	Git 协议
+Github Authentication	GitHub 身份验证
+Github-authentication	GitHub 身份验证
+Github-enterprise	GitHub 企业版
+Global Find Clipboard	全局查找剪贴板
+Goto Location	跳转位置
+Gpu Acceleration	GPU 加速
+Guides	辅助线
+Gutter Enabled	启用行号栏
+Gutter Middle Click Action	行号栏中键点击操作
+Heartbeat Interval Ms	心跳间隔（毫秒）
+Hex Color Length	十六进制颜色长度
+Hide Accessible View	隐藏辅助视图
+Hide Condition	隐藏条件
+Hide End Tag Suggestions	隐藏结束标签建议
+Hide Launcher While Debugging	调试时隐藏启动器
+Hide On Last Closed	关闭最后一项时隐藏
+Hide On Startup	启动时隐藏
+Hide Slow Pre Launch Warning	隐藏启动前任务缓慢警告
+Hide Unchanged Regions	隐藏未更改区域
+Hide Welcome Prefix	隐藏欢迎前缀
+Hiding Delay	隐藏延迟
+Highlight Active Bracket Pair	突出显示活动括号对
+Highlight Active Indentation	突出显示活动缩进
+Highlight Modified Tabs	突出显示已修改标签页
+Hint	提示
+History Based Language Detection	根据历史记录检测语言
+History Suggestions	历史记录建议
+Horizontal	水平方向
+Horizontal Scrollbar Size	水平滚动条大小
+Hover	悬停提示
+Hover Delay	悬停提示延迟
+Icon Click Behavior	图标点击行为
+Icons	图标
+Id Selector	ID 选择器
+Ie Hack	IE 兼容写法
+Ignore Bracketed Paste Mode	忽略括号粘贴模式
+Ignore Code Blocks	忽略代码块
+Ignore Default Auto Approve Rules	忽略默认自动批准规则
+Ignore Empty Lines	忽略空行
+Ignore Horizontal Scrollbar In Content Height	内容高度不计入水平滚动条
+Ignore Legacy Warning	忽略旧版本警告
+Ignore Limit Warning	忽略限制警告
+Ignore Metadata	忽略元数据
+Ignore Missing Git Warning	忽略未找到 Git 的警告
+Ignore Outputs	忽略输出
+Ignore Process Names	忽略的进程名称
+Ignore Rebase Warning	忽略变基警告
+Ignore Recommendations	忽略推荐
+Ignore Submodules	忽略子模块
+Ignore Trim Whitespace	忽略首尾空白
+Ignore Windows Git27 Warning	忽略 Windows Git 2.7 警告
+Ignored	已忽略
+Ignored Links	忽略的链接
+Ignored Repositories	忽略的仓库
+Implementation	实现
+Implementations Code Lens	实现代码透镜
+Implicit Context	隐式上下文
+Implicit Project Config	隐式项目配置
+Import Module Specifier	导入模块路径格式
+Import Module Specifier Ending	导入模块路径结尾
+Import Statement	导入语句
+Important	重要性声明
+Include	包含
+Include Automatic Optional Chain Completions	包含自动可选链补全
+Include Completions For Import Statements	包含导入语句补全
+Include History	包含历史记录
+Include Languages	包含的语言
+Include Nearby Quick Fixes	包含附近的快速修复
+Include Package Json Auto Imports	包含 package.json 自动导入
+Include Symbols	包含符号
+Include Workspace Header Completions	包含工作区标题补全
+Incremental Naming	递增命名
+Indent Handlebars	Handlebars 缩进
+Indent Inner Html	缩进内部 HTML
+Indent Size	缩进大小
+Indent Switch Case	缩进 switch 的 case 分支
+Indentation	缩进
+Independent Color Pool Per Bracket Type	各类括号使用独立配色
+Inherit Env	继承环境变量
+Initial Hint	初始提示
+Inlay Hints	内嵌提示
+Inline Chat	行内聊天
+Inline Completions	行内补全
+Inline Suggest	行内建议
+Inline Suggestion	行内建议
+Inline Values	内联值
+Input Font Family	输入框字体
+Input Font Size	输入框字号
+Input Max Line Count	输入框最大行数
+Input Min Line Count	输入框最小行数
+Input Validation	输入验证
+Input Validation Length	输入验证长度
+Input Validation Subject Length	提交标题验证长度
+Insert Final Newline	在文件末尾插入换行
+Insert Mode	插入模式
+Insert Space	插入空格
+Insert Space After Comma Delimiter	逗号分隔符后插入空格
+Insert Space After Constructor	构造函数后插入空格
+Insert Space After Function Keyword For Anonymous Functions	匿名函数的 function 关键字后插入空格
+Insert Space After Keywords In Control Flow Statements	控制流语句关键字后插入空格
+Insert Space After Opening And Before Closing Empty Braces	空花括号内部插入空格
+Insert Space After Opening And Before Closing Jsx Expression Braces	JSX 表达式花括号内部插入空格
+Insert Space After Opening And Before Closing Nonempty Braces	非空花括号内部插入空格
+Insert Space After Opening And Before Closing Nonempty Brackets	非空方括号内部插入空格
+Insert Space After Opening And Before Closing Nonempty Parenthesis	非空圆括号内部插入空格
+Insert Space After Opening And Before Closing Template String Braces	模板字符串花括号内部插入空格
+Insert Space After Semicolon In For Statements	for 语句分号后插入空格
+Insert Space After Type Assertion	类型断言后插入空格
+Insert Space Before And After Binary Operators	二元运算符两侧插入空格
+Insert Space Before Function Parenthesis	函数圆括号前插入空格
+Insert Spaces	插入空格
+Insert Trailing Space	插入尾随空格
+Integrated	集成终端
+Is Antigravity Ide	使用 Antigravity IDE
+Issue Quick Access	问题快速访问
+Jsx Attribute Completion Style	JSX 属性补全样式
+Keep Lines	保留行
+Keybindings Editor	快捷键编辑器
+Keyboard	键盘
+Keyword Suggestions	关键字建议
+Label Format	标签格式
+Language Detection	语言检测
+Language Detection Hints	语言检测提示
+Large File Optimizations	大文件优化
+Latency	延迟
+Layout Control	布局控件
+Letter Spacing	字符间距
+Lightbulb	快速修复灯泡
+Limit	限制
+Linkify	自动转换为链接
+Lint	代码检查
+Linux Exec	Linux 可执行文件
+Local Echo Enabled	启用本地回显
+Local Echo Exclude Programs	本地回显排除程序
+Local Echo Latency Threshold	本地回显延迟阈值
+Local Echo Style	本地回显样式
+Local History	本地历史记录
+Local Port Host	本地端口主机
+Locale	语言区域
+Locality Bonus	邻近匹配优先
+Location	位置
+Log	日志
+Loop	循环
+Mac Option Click Forces Selection	Mac 按住 Option 点击强制选择
+Mac Option Is Meta	Mac 将 Option 用作 Meta 键
+Macros	宏
+Maintain File Search Cache	保留文件搜索缓存
+Map Alt Gr To Ctrl Alt	将 AltGr 映射为 Ctrl+Alt
+Mark Editor Selection	标记编辑器选区
+Mark Section Header Regex	分区标题标记正则表达式
+Markdown Fragment Links	Markdown 片段链接
+Match On Word Start Only	仅匹配单词开头
+Math	数学公式
+Max Column	最大列数
+Max Computation Time	最长计算时间
+Max File Entries	最多文件条目
+Max File Size	最大文件大小
+Max Height	最大高度
+Max Items Computed	最多计算项目数
+Max Line Count	最大行数
+Max Preserve New Lines	最多保留空行数
+Max Requests	最多请求数
+Max Results	最多结果数
+Max Threads	最多线程数
+Max Tokenization Line Length	词法分析最大行长度
+Max Ts Server Memory	TypeScript 服务器内存上限
+Max Visible Suggestions	最多可见建议数
+Maximum Length	最大长度
+Maximum Lines	最大行数
+Media Preview	媒体预览
+Menu Bar Visibility	菜单栏显示方式
+Menu Style	菜单样式
+Merge Editor	合并编辑器
+Merge Window	合并窗口
+Merge-conflict	合并冲突
+Mermaid-chat	Mermaid 图表聊天
+Microsoft-authentication	Microsoft 身份验证
+Microsoft-sovereign-cloud	Microsoft 主权云
+Middle Click Behavior	中键点击行为
+Min Show Delay	最短显示延迟
+Min Visible	最少可见数量
+Minimap	缩略图
+Minimum Contrast Ratio	最低对比度
+Minimum Line Count	最小行数
+Mirror Cursor On Matching Tag	在匹配标签处同步光标
+Mode	模式
+Module	模块
+Mouse Back Forward To Navigate	使用鼠标前进后退键导航
+Mouse Wheel Scroll Sensitivity	鼠标滚轮灵敏度
+Mouse Wheel Zoom	鼠标滚轮缩放
+Multi Diff Editor	多文件差异编辑器
+Multiple Declarations	多个声明
+Multiple Definitions	多个定义
+Multiple Implementations	多个实现
+Multiple References	多个引用
+Multiple Type Definitions	多个类型定义
+Names	名称
+Native Full Screen	原生全屏
+Native Tabs	原生标签页
+Navigation Control	导航控件
+Navigation Scope	导航范围
+Network Interface Check Interval	网络接口检查间隔
+Never Prompt	不再提示
+Newline Between Rules	规则之间换行
+Newline Between Selectors	选择器之间换行
+Next Edit Suggestion	下一处编辑建议
+No Inlay Hints	不显示内嵌提示
+No Proxy	不使用代理
+Node Path	Node 路径
+Notebook	笔记本
+Notebook Cell Completed	笔记本单元格执行完成
+Notification	通知
+Notify Window On Confirmation	需要确认时通知窗口
+Notify Window On Task Completion	任务完成时通知窗口
+Npm Is Installed	已安装 npm
+Npm Scripts	npm 脚本
+Object Literal Method Snippets	对象字面量方法代码片段
+Occurrences Highlight	突出显示相同内容
+On Debug Break	调试中断时
+On Task Errors	任务出错时
+Opacity	不透明度
+Opens Maximized	打开时最大化
+Optimistic Update	乐观更新
+Optimize Stylesheet Parsing	优化样式表解析
+Organize Imports	整理导入
+Osx Exec	macOS 可执行文件
+Other Ports Attributes	其他端口属性
+Outline	大纲
+Output Location	输出位置
+Overwrite Behavior	覆盖行为
+Package Manager	软件包管理器
+Padding	内边距
+Page On Scroll	按页滚动
+Page Size	每页大小
+Panel	面板
+Panel Chat	面板聊天
+Parameter Hints	参数提示
+Parameter Names	参数名称
+Parameter Types	参数类型
+Partial Matches	部分匹配
+Participants	参与者
+Paste As	粘贴方式
+Paste Images As Attachments	将图片粘贴为附件
+Paste Url As Formatted Link	将 URL 粘贴为格式化链接
+Path	路径
+Paths	路径
+Patterns	匹配规则
+Per Editor Group	按编辑器组设置
+Persistent Session Revive Process	恢复持久会话进程
+Persistent Session Scrollback	持久会话滚动历史
+Pick And Attach Options	选择并附加的选项
+Pinned Tab Sizing	固定标签页大小
+Pinned Tabs On Separate Row	固定标签页单独成行
+Place Open Brace On New Line For Control Blocks	控制块的左花括号另起一行
+Place Open Brace On New Line For Functions	函数的左花括号另起一行
+Placeholder	占位文字
+Plugin Paths	插件路径
+Ports Attributes	端口属性
+Position Has Error	当前位置有错误
+Position Has Warning	当前位置有警告
+Post Commit Command	提交后命令
+Prefer Device Code Flow	优先使用设备代码登录
+Prefer Go To Source Definition	优先跳转到源定义
+Prefer History Based Language Detection	优先根据历史记录检测语言
+Prefer Reduced Motion	优先减少动态效果
+Prefer Tree Sitter	优先使用 Tree-sitter
+Prefer Type Only Auto Imports	优先自动导入纯类型
+Preferences	偏好设置
+Preferred Location	首选位置
+Preferred Md Path Extension Style	首选 Markdown 路径扩展名样式
+Preserve Input	保留输入
+Preserve New Lines	保留空行
+Prevent Pinned Editor Close	防止关闭固定的编辑器
+Problem Matchers	问题匹配器
+Problems	问题
+Profiles	配置文件
+Progress	进度
+Project Wide Intellisense	项目范围智能提示
+Prompt For Local File Protocol Handling	处理本地文件协议时提示
+Prompt For Remote File Protocol Handling	处理远程文件协议时提示
+Prompt In Trusted Workspace	在受信任工作区中提示
+Prompt To Save Files Before Commit	提交前提示保存文件
+Prompt To Save Files Before Stash	暂存工作进度前提示保存文件
+Property Declaration Types	属性声明类型
+Property Ignored Due To Display	因显示方式被忽略的属性
+Provider Count Badge	提供程序数量徽章
+Providers	提供程序
+Proxy Authorization	代理身份验证
+Proxy Kerberos Service Principal	代理 Kerberos 服务主体
+Proxy Strict SSL	代理严格 SSL 验证
+Proxy Support	代理支持
+Prune On Fetch	提取时清理远程分支
+Pty Host	伪终端主机
+Pull Before Checkout	检出前拉取
+Pull Tags	拉取标签
+Quick Access	快速访问
+Quick Fix Enabled	启用快速修复
+Quick Open	快速打开
+Quick Suggestions	快速建议
+Quote Style	引号样式
+Read Last Execution Output	读取上次执行输出
+Read Only Message	只读提示
+Rebase When Sync	同步时变基
+Reconnection	重新连接
+Reduce Motion	减少动态效果
+Reference Links	引用链接
+References Code Lens	引用代码透镜
+Regex	正则表达式
+Release Base Url	发布基础 URL
+Remember Post Commit Command	记住提交后命令
+Remote Indicator	远程连接指示器
+Rename Matching Jsx Tags	重命名匹配的 JSX 标签
+Render Characters	绘制字符
+Render Gutter Menu	显示行号栏菜单
+Render Indicators	显示指示标记
+Render Margin Revert Icon	在边栏显示还原图标
+Render Related Files	显示相关文件
+Render Side By Side	并排显示
+Render Side By Side Inline Breakpoint	切换并排与内联显示的宽度阈值
+Repl Editor	交互式编辑器
+Replace History	替换历史记录
+Replace Tags When Pull	拉取时替换标签
+Report Style Checks As Warnings	将代码风格检查报告为警告
+Repository Scan Ignored Folders	仓库扫描忽略的文件夹
+Repository Scan Max Depth	仓库扫描最大深度
+Require Git User Config	要求配置 Git 用户信息
+Rescale Overlapping Glyphs	缩放重叠字形
+Resource Request Options	资源请求选项
+Restore Forwarded Ports	恢复转发的端口
+Restore Fullscreen	恢复全屏
+Restore Input	恢复输入
+Restore Undo Stack	恢复撤销历史
+Restore View State	恢复视图状态
+Restore Windows	恢复窗口
+Restrict UNC Access	限制 UNC 访问
+Results View	结果视图
+Reuse Prior Search Configuration	沿用上次搜索配置
+Reveal If Open	若已打开则显示
+Reveal Line Count	显示的行数
+Right Click Behavior	右键点击行为
+Rulers	垂直标尺
+Run On Enter	按 Enter 运行
+Run Silent	静默运行
+Sash	分隔条
+Save Before Run	运行前保存
+Save Before Start	启动前保存
+Save Before Test	测试前保存
+Save Conflict Resolution	保存冲突处理方式
+Scale	缩放比例
+Scan Repositories	扫描仓库
+Schema Download	下载架构
+Schemas	架构
+Scm	源代码管理
+Script Explorer Action	脚本资源管理器操作
+Script Explorer Exclude	脚本资源管理器排除项
+Script Hover	脚本悬停提示
+Script Runner	脚本运行器
+Scripts	脚本
+Scroll By Page	按页滚动
+Scroll Editor With Preview	编辑器跟随预览滚动
+Scroll Preview With Editor	预览跟随编辑器滚动
+Scroll To Switch Tabs	滚动切换标签页
+Scroll With Editor	跟随编辑器滚动
+Scrollback	滚动历史
+Scrollbar	滚动条
+Search Editor	搜索编辑器
+Search On Type	输入时搜索
+Search On Type Debounce Period	输入搜索防抖间隔
+Search View	搜索视图
+Secondary Side Bar	辅助侧栏
+Section Header Font Size	分区标题字号
+Section Header Letter Spacing	分区标题字符间距
+Seed On Focus	聚焦时填入初始内容
+Seed Search String From Selection	使用选区内容作为搜索词
+Seed With Nearest Word	使用最近单词作为初始内容
+Select Leading And Trailing Whitespace	选择首尾空白
+Select Subwords	选择子词
+Selection Mode	选择模式
+Semantic Highlighting	语义高亮
+Semantic Search Behavior	语义搜索行为
+Semicolons	分号
+Send Elements To Chat	将元素发送到聊天
+Send Keybindings To Shell	将快捷键传递给 Shell
+Separator	分隔符
+Serialization	序列化
+Server	服务器
+Server Args	服务器参数
+Server Download Url Template	服务器下载 URL 模板
+Server Port	服务器端口
+Server Startup Timeout Ms	服务器启动超时（毫秒）
+Server Url	服务器 URL
+Settings Search Toc Behavior	设置搜索目录行为
+Share Suggest Selections	共享建议选择记录
+Shared View State	共享视图状态
+Shell Environment Resolution Timeout	Shell 环境解析超时
+Shell Integration	Shell 集成
+Shell Integration Timeout	Shell 集成超时
+Show AI Search Toggle	显示 AI 搜索开关
+Show Abbreviation Suggestions	显示缩写建议
+Show Action Button	显示操作按钮
+Show Actions	显示操作
+Show Active Terminal	显示活动终端
+Show All Messages	显示所有消息
+Show Arrays	显示数组
+Show Ask In Chat	显示在聊天中提问
+Show Author	显示作者
+Show Avatar	显示头像
+Show Booleans	显示布尔值
+Show Breakpoints In Overview Ruler	在概览标尺显示断点
+Show Classes	显示类
+Show Collapsed	显示折叠内容
+Show Colors	显示颜色
+Show Command Guide	显示命令辅助线
+Show Commit Input	显示提交输入框
+Show Constants	显示常量
+Show Constructors	显示构造函数
+Show Coverage In Explorer	在资源管理器显示覆盖率
+Show Current In Status	在状态栏显示当前项
+Show Customcolors	显示自定义颜色
+Show Deletion Markers	显示删除标记
+Show Deprecated	显示已弃用项
+Show Drop Selector	显示拖放方式选择器
+Show Empty Decorations	显示空项装饰标记
+Show Enum Members	显示枚举成员
+Show Enums	显示枚举
+Show Events	显示事件
+Show Exit Alert	显示退出提示
+Show Expanded Abbreviation	显示展开的缩写
+Show Extension Recommendations	显示扩展推荐
+Show Fields	显示字段
+Show File Changes	显示文件更改
+Show Files	显示文件
+Show Folders	显示文件夹
+Show Functions	显示函数
+Show Headers	显示标题
+Show Icons	显示图标
+Show In Status Bar	在状态栏显示
+Show Incoming Changes	显示传入更改
+Show Inline Breakpoint Candidates	显示行内断点候选位置
+Show Inline Details	显示行内详情
+Show Inline Open File Action	显示行内打开文件操作
+Show Input Action Button	显示输入框操作按钮
+Show Interfaces	显示接口
+Show Issues	显示问题
+Show Keys	显示键
+Show Keywords	显示关键字
+Show Labels	显示标签
+Show Line Numbers	显示行号
+Show Link Hover	显示链接悬停提示
+Show Long Distance Hint	显示远距离提示
+Show Mark Section Headers	显示标记分区标题
+Show Methods	显示方法
+Show Modules	显示模块
+Show Moves	显示移动
+Show Namespaces	显示命名空间
+Show Null	显示空值
+Show Numbers	显示数字
+Show Objects	显示对象
+Show On All Class Methods	在所有类方法上显示
+Show On All Functions	在所有函数上显示
+Show On Interface Methods	在接口方法上显示
+Show On Suggest Conflict	建议冲突时显示
+Show Operators	显示运算符
+Show Outgoing Changes	显示传出更改
+Show Packages	显示软件包
+Show Paste Selector	显示粘贴方式选择器
+Show Progress	显示进度
+Show Properties	显示属性
+Show Push Success Notification	显示推送成功通知
+Show Quietly	静默显示
+Show Recommendations Only On Demand	仅按需显示推荐
+Show Reference Details	显示引用详情
+Show References	显示引用
+Show Region Section Headers	显示区域分区标题
+Show Slider	显示滑块
+Show Snippets	显示代码片段
+Show Source Code	显示源代码
+Show Status Bar	显示状态栏
+Show Strings	显示字符串
+Show Structs	显示结构体
+Show Sub Sessions In Tool Bar	在工具栏显示子会话
+Show Suggestions As Snippets	将建议显示为代码片段
+Show Tab Index	显示标签页序号
+Show Tabs	显示标签页
+Show Toolbar	显示工具栏
+Show Type Parameters	显示类型参数
+Show Uncommitted	显示未提交的更改
+Show Units	显示单位
+Show Users	显示用户
+Show Values	显示值
+Show Variable Types	显示变量类型
+Show Variables	显示变量
+Show Words	显示单词
+Side	侧边
+Side Bar	侧栏
+Signal Options	提示信号选项
+Signals	提示信号
+Similarity Threshold	相似度阈值
+Simple Browser	简易浏览器
+Simple Dialog	简易对话框
+Single Click Behaviour	单击行为
+Size	大小
+Sku	产品版本标识
+Slow Provider Warning	提供程序缓慢警告
+Smart Case	智能大小写匹配
+Smart Commit Changes	智能提交更改
+Smart Select	智能选择
+Smooth Scrolling	平滑滚动
+Snippets	代码片段
+Snippets Prevent Quick Suggestions	代码片段阻止快速建议
+Sort Order	排序方式
+Sort Order Lexicographic Options	字典序排序选项
+Sort Order Reverse	反向排序
+Space Around Selector Separator	选择器分隔符两侧添加空格
+Speech Language	语音语言
+Speech Timeout	语音超时
+Split Cwd	拆分终端的工作目录
+Split In Group Layout	组内拆分布局
+Split On Drag And Drop	拖放时拆分
+Split Sizing	拆分大小
+Stable Peek	保持速览视图
+Startup Delay	启动延迟
+Startup Editor	启动时的编辑器
+Status Bar	状态栏
+Status Bar Item	状态栏项目
+Status Limit	状态数量限制
+Status Widget	状态控件
+Sticky	固定显示
+Sticky Scroll	粘滞滚动
+Strict	严格模式
+Strict Function Types	严格函数类型检查
+Strict Null Checks	严格空值检查
+Styles	样式
+Suggest	建议
+Suggest Commands	建议命令
+Suggest On Trigger Characters	遇到触发字符时显示建议
+Suggest Smart Commit	建议智能提交
+Suggested Context	建议的上下文
+Suggestion Actions	建议操作
+Support Cancellation	支持取消
+Support Node Global Navigator	支持 Node 全局 navigator 对象
+Support Virtual Workspaces	支持虚拟工作区
+Suppress In Snippet Mode	在代码片段模式下抑制
+Suppress Inline Suggestions	抑制行内建议
+Suppress Semantic Errors	抑制语义错误
+Suppress Suggestions	抑制建议
+Swipe To Navigate	滑动导航
+Symbol Path	符号路径
+Symbol Sort Order	符号排序方式
+Syntax Highlighting Enabled	启用语法高亮
+Syntax Profiles	语法配置
+System Certificates	系统证书
+System Certificates Node	Node 系统证书
+System Certificates V2	系统证书第二版
+Tab Action Close Visibility	标签页关闭按钮显示方式
+Tab Action Location	标签页操作按钮位置
+Tab Action Unpin Visibility	标签页取消固定按钮显示方式
+Tab Size	制表符宽度
+Tab Sizing	标签页大小
+Tab Sizing Fixed Max Width	标签页固定最大宽度
+Tab Sizing Fixed Min Width	标签页固定最小宽度
+Tab Stop Width	制表位宽度
+Tabs	标签页
+Task Completed	任务已完成
+Template	模板
+Templating	模板处理
+Terminal Authentication	终端身份验证
+Terminal Bell	终端提示铃
+Terminal Chat Output	终端聊天输出
+Terminal Command Succeeded	终端命令执行成功
+Terminal Git Editor	终端 Git 编辑器
+Terminal Options	终端选项
+Terminal Profile	终端配置
+Terminal Quick Fix	终端快速修复
+Testing	测试
+Thread	线程
+Timeline	时间线
+Timeout	超时
+Tips	提示
+Title	标题
+Title Bar Style	标题栏样式
+Title Scrollbar Sizing	标题栏滚动条大小
+Title Scrollbar Visibility	标题栏滚动条显示方式
+Title Separator	标题分隔符
+Todo List Tool	待办清单工具
+Tool Bar Location	工具栏位置
+Top	顶部
+Touchbar	触控栏
+Trace	跟踪日志
+Tree Sitter Telemetry	Tree-sitter 遥测
+Trigger Command On Provider Change	提供程序变化时触发命令
+Trigger Expansion On Tab	按 Tab 展开
+Trigger On Focus Change	焦点变化时触发
+Trigger Property Value Completion	触发属性值补全
+Trim Auto Whitespace	删除自动插入的空白
+Trim Final Newlines	删除文件末尾多余空行
+Trim Trailing Whitespace	删除行尾空白
+Trim Trailing Whitespace In Regex And Strings	删除正则表达式和字符串中的行尾空白
+Trusted Domains	受信任的域名
+Type Acquisition	获取类型
+Typographer	排版优化
+Underline Links	链接下划线
+Undo Requests	撤销请求
+Unformatted	不格式化
+Unformatted Content Delimiter	不格式化内容的分隔符
+Unicode Highlight	Unicode 字符高亮
+Unicode Version	Unicode 版本
+Universal Selector	通配选择器
+Unknown At Rules	未知的 @ 规则
+Unknown Properties	未知属性
+Unknown Vendor Specific Properties	未知的厂商专有属性
+Unmap Missing Sources	取消缺失源文件的映射
+Untracked Changes	未跟踪的更改
+Unused Link Definitions	未使用的链接定义
+Update Imports On File Move	移动文件时更新导入
+Update Imports On Paste	粘贴时更新导入
+Update Links On File Move	移动文件时更新链接
+Update Links On Paste	粘贴时更新链接
+Use Aliases For Renames	重命名时使用别名
+Use Commit Input As Stash Message	将提交输入用作暂存说明
+Use Editor As Commit Input	使用编辑器输入提交说明
+Use Electron Fetch	使用 Electron 网络请求
+Use Force Push If Includes	使用包含检查的强制推送
+Use Force Push With Lease	使用带租约的强制推送
+Use Global Ignore Files	使用全局忽略文件
+Use Ignore Files	使用忽略文件
+Use Inline Completions	使用行内补全
+Use Inline View When Space Is Limited	空间不足时使用内联视图
+Use Integrated Ask Pass	使用集成密码询问工具
+Use Local Proxy Configuration	使用本地代理配置
+Use PCRE2	使用 PCRE2 正则引擎
+Use Parent Ignore Files	使用父目录忽略文件
+Use Relative Time	使用相对时间
+Use Replace Preview	使用替换预览
+Use Ripgrep	使用 ripgrep 搜索
+Use Split JSON	使用拆分 JSON 视图
+Use Syntax Server	使用语法服务器
+Use True Inline View	使用完整内联视图
+Use Tsgo	使用 tsgo
+Use Wsl Profiles	使用 WSL 配置
+Valid Properties	有效属性
+Value	值
+Variable Types	变量类型
+Vendor Prefix	厂商前缀
+Verbose Chat Progress Updates	详细聊天进度更新
+Verbose Commit	详细提交信息
+Verbose Logging	详细日志
+Verbosity	详细程度
+Vertical	垂直方向
+Vertical Scrollbar Size	垂直滚动条大小
+Video	视频
+Video Snippet	视频片段
+Visibility	显示方式
+Visible	可见
+Voice Recording Started	语音录制已开始
+Voice Recording Stopped	语音录制已停止
+Walkthrough	入门演练
+Walkthroughs	入门演练
+Warning At Position	当前位置警告
+Watch Options	文件监视选项
+Watcher Exclude	文件监视排除项
+Watcher Include	文件监视包含项
+Web	网页
+Web Worker	网页工作线程
+Welcome Page	欢迎页
+Window Title Optimized	优化窗口标题
+Windows Enable Conpty	Windows 启用 ConPTY
+Windows Exec	Windows 可执行文件
+Windows Executable Extensions	Windows 可执行文件扩展名
+Windows Use Conpty Dll	Windows 使用 ConPTY 动态库
+Word Based Suggestions	基于单词的建议
+Word Segmenter Locales	分词语言区域
+Word Separators	单词分隔符
+Word Wrap	自动换行
+Workbench	工作台
+Workspace Symbols	工作区符号
+Wrap Attributes	属性换行
+Wrap Attributes Indent Size	属性换行缩进大小
+Wrap Line Length	换行长度
+Wrap Tabs	标签页换行
+Wrapping Indent	换行缩进
+Wrapping Strategy	换行策略
+Write Only	仅写入
+Zero Units	零值单位
+Zoom Per Window	按窗口设置缩放
+Add Extra Space On Top	在顶部增加留白
+Branch Random Name	随机分支名称
+Close Diff On Operation	操作后关闭差异视图
+Close Empty Groups	关闭空编辑器组
+Close Extension Details On View Change	切换视图时关闭扩展详情
+Close On End	结束时关闭
+Close On File Delete	文件删除后关闭
+Close On Focus Lost	失去焦点时关闭
+Close On Key Press	按键时关闭
+Close Readonly Tabs On End	结束时关闭只读标签页
+Close When Empty	为空时关闭
+Continue On	继续执行位置
+Copy Files	复制文件
+Copy Into Workspace	复制到工作区
+Copy On Selection	选中即复制
+Copy Path Separator	复制路径的分隔符
+Copy Relative Path Separator	复制相对路径的分隔符
+Default Branch Name	默认分支名称
+Download Extensions Locally	将扩展下载到本地
+Enable Agent Mode	启用智能体模式
+Enable Animation	启用动画
+Enable Auto Approve	启用自动批准
+Enable Bell	启用提示铃
+Enable Comments	启用评论
+Enable Commit Signing	启用提交签名
+Enable Crash Reporter	启用崩溃报告
+Enable Drag And Drop	启用拖放
+Enable Experiments	启用实验性功能
+Enable File Links	启用文件链接
+Enable For Directories	对目录启用
+Enable Images	启用图片
+Enable Inline Diff	启用内联差异
+Enable Menu Bar Mnemonics	启用菜单栏助记键
+Enable Multi Line Paste Warning	启用多行粘贴警告
+Enable Natural Language Search	启用自然语言搜索
+Enable Network View	启用网络视图
+Enable Persistent Sessions	启用持久会话
+Enable Preview	启用预览
+Enable Preview From Code Navigation	代码跳转时启用预览
+Enable Preview From Quick Open	快速打开时启用预览
+Enable Project Diagnostics	启用项目诊断
+Enable Prompt Use Workspace Tsdk	提示使用工作区 TypeScript SDK
+Enable Region Diagnostics	启用区域诊断
+Enable Run From Folder	启用从文件夹运行
+Enable SSH Agent Forwarding	启用 SSH 代理转发
+Enable Script Explorer	启用脚本资源管理器
+Enable Smart Commit	启用智能提交
+Enable Status Bar Color	启用状态栏颜色
+Enable Status Bar Sync	启用状态栏同步
+Enable Tracing	启用跟踪日志
+Enable Trash	启用废纸篓
+Enable Undo	启用撤销
+Enable Visual Bell	启用视觉提示铃
+Enable Windows Background Updates	启用 Windows 后台更新
+Line Decorations Width	行装饰标记宽度
+Line Has Breakpoint	行中有断点
+Line Has Error	行中有错误
+Line Has Folded Area	行中有折叠区域
+Line Has Inline Suggestion	行中有行内建议
+Line Has Warning	行中有警告
+Line Height	行高
+Line Numbers	行号
+New Window Dimensions	新窗口尺寸
+Notebook Cell Failed	笔记本单元格执行失败
+Open After Clone	克隆后打开
+Open Chat Edited Files	打开聊天修改的文件
+Open Debug	打开调试视图
+Open Default Keybindings	打开默认快捷键
+Open Default Settings	打开默认设置
+Open Diff On Click	点击时打开差异视图
+Open Editors	已打开的编辑器
+Open Explorer On End	结束时打开资源管理器
+Open Files In New Window	在新窗口打开文件
+Open Folders In New Window	在新窗口打开文件夹
+Open Location	打开位置
+Open Markdown Links	打开 Markdown 链接
+Open On Install	安装后打开
+Open Panel	打开面板
+Open Positioning	打开位置规则
+Open Repository In Parent Folders	打开父目录中的仓库
+Open Side By Side Direction	并排打开方向
+Open View	打开视图
+Open Without Arguments In New Window	无参数启动时打开新窗口
+Server Binary Name	服务器可执行文件名
+Source Control	源代码管理
+Source Control Repositories Kind	源代码管理仓库类型
+Suppress When Argument Matches Name	参数与名称相同时不显示
+Suppress When Type Matches Name	类型与名称相同时不显示
+Task Failed	任务失败
+Terminal Command Failed	终端命令执行失败
+Toggle Inline	切换内联显示
+Type	类型
+Up Arrow Navigates History	向上箭头浏览历史记录
+View	视图
+Working Sets	工作集
+Enabled	启用
+Thinking	思考
+Css	CSS
+Github	GitHub
+Html	HTML
+Html5	HTML5
+Http	HTTP
+Ini	INI
+Ipynb	Jupyter 笔记本
+Javascript	JavaScript
+Js/ts	JavaScript/TypeScript
+Jsdoc	JSDoc
+Json	JSON
+Npm	npm
+Osx	macOS
+Php	PHP
+Scss	SCSS
+Tsc	TypeScript 编译器
+Tsdk	TypeScript SDK
+Tsserver	TypeScript 服务器
+Typescript	TypeScript
+Uri	URI
+Accept Suggestion On Commit Character	输入提交字符时接受建议
+Accessibility Page Size	辅助功能分页大小
+Allow Overflow	允许溢出
+Allow Variable Fonts	允许可变字体
+Allow Variable Fonts In Accessibility Mode	辅助功能模式下允许可变字体
+Allow Variable Line Heights	允许可变行高
+Alt Key	Alt 键
+Aria Label	辅助功能标签
+Aria Required	辅助功能必填标记
+Auto Closing Brackets	自动闭合括号
+Auto Closing Comments	自动闭合注释
+Auto Closing Delete	自动删除配对括号或引号
+Auto Closing Overtype	自动覆盖配对括号或引号
+Auto Closing Quotes	自动闭合引号
+Auto Indent	自动缩进
+Auto Indent On Paste	粘贴时自动缩进
+Auto Indent On Paste Within String	在字符串内粘贴时自动缩进
+Auto Surround	自动添加包围符号
+Automatic Layout	自动布局
+Code Lens Font Family	代码透镜字体
+Code Lens Font Size	代码透镜字号
+Color Decorators Activated On	颜色装饰的激活方式
+Color Decorators Limit	颜色装饰数量限制
+Column Selection	列选择
+Contextmenu	上下文菜单
+Copy With Syntax Highlighting	复制时包含语法高亮
+Ctrl Key	Ctrl 键
+Cursor Height	光标高度
+Cursor Smooth Caret Animation	光标平滑动画
+Cursor Surrounding Lines	光标周围保留行数
+Cursor Surrounding Lines Style	光标周围保留行数的方式
+Default Color Decorators	默认颜色装饰
+Definition Link Opens In Peek	在速览中打开定义链接
+Disable Layer Hinting	禁用图层提示
+Disable Monospace Optimizations	禁用等宽字体优化
+Dom Read Only	DOM 只读
+Drag And Drop	拖放
+Edit Context	编辑上下文
+Experimental Gpu Acceleration	实验性 GPU 加速
+Experimental Whitespace Rendering	实验性空白字符绘制
+Extra Editor Class Name	额外的编辑器类名
+Fixed Overflow Widgets	固定溢出控件
+Folding	代码折叠
+Folding Highlight	突出显示折叠区域
+Folding Imports By Default	默认折叠导入语句
+Folding Maximum Regions	最大折叠区域数
+Folding Strategy	折叠策略
+Format On Paste	粘贴时格式化
+Format On Type	输入时格式化
+Glyph Margin	字形边栏
+Hide Cursor In Overview Ruler	在概览标尺中隐藏光标
+In Diff Editor	处于差异编辑器中
+Inertial Scroll	惯性滚动
+Inline Completions Accessibility Verbose	行内补全的详细辅助播报
+Line Numbers Min Chars	行号最小字符数
+Linked Editing	联动编辑
+Match Brackets	匹配括号
+Meta Key	Meta 键
+Mouse Middle Click Action	鼠标中键操作
+Mouse Style	鼠标指针样式
+Multi Cursor Limit	多光标数量限制
+Multi Cursor Merge Overlapping	合并重叠光标
+Multi Cursor Modifier	多光标修饰键
+Multi Cursor Paste	多光标粘贴
+Occurrences Highlight Delay	相同内容高亮延迟
+Overtype Cursor Style	覆盖输入模式的光标样式
+Overtype On Paste	粘贴时覆盖
+Overview Ruler Border	概览标尺边框
+Overview Ruler Lanes	概览标尺通道数
+Peek Widget Default Focus	速览控件默认焦点
+Quick Suggestions Delay	快速建议延迟
+Read Only	只读
+Rename On Type	输入时重命名
+Render Control Characters	显示控制字符
+Render Final Newline	显示末尾换行
+Render Line Highlight	突出显示当前行
+Render Line Highlight Only When Focus	仅聚焦时突出显示当前行
+Render Rich Screen Reader Content	提供丰富的屏幕阅读器内容
+Render Validation Decorations	显示验证装饰标记
+Render Whitespace	显示空白字符
+Reveal Horizontal Right Padding	水平滚动显示内容的右侧留白
+Rounded Selection	圆角选区
+Screen Reader Announce Inline Suggestion	屏幕阅读器播报行内建议
+Scroll Beyond Last Column	允许滚动超出最后一列
+Scroll Beyond Last Line	允许滚动超出最后一行
+Scroll On Middle Click	按鼠标中键滚动
+Scroll Predominant Axis	沿主要方向滚动
+Select On Line Numbers	点击行号选择
+Selection Clipboard	选区剪贴板
+Selection Highlight	选区高亮
+Selection Highlight Max Length	选区高亮最大长度
+Selection Highlight Multiline	高亮多行选区
+Show Folding Controls	显示折叠控件
+Show Unused	显示未使用的内容
+Snippet Suggestions	代码片段建议
+Sticky Tab Stops	固定制表位
+Stop Rendering Line After	停止绘制的行长度阈值
+Suggest Font Size	建议字体大小
+Suggest Line Height	建议行高
+Suggest Selection	建议选择方式
+Tab Completion	Tab 补全
+Tab Focus Mode	Tab 焦点切换模式
+Tab Index	Tab 顺序
+Trim Whitespace On Delete	删除时清理空白
+Unfold On Click After End Of Line	点击行尾后方展开
+Unusual Line Terminators	异常行终止符
+Use Shadow DOM	使用 Shadow DOM
+Use Tab Stops	使用制表位
+Word Break	单词断行
+Word Wrap Break After Characters	允许在这些字符后换行
+Word Wrap Break Before Characters	允许在这些字符前换行
+Word Wrap Column	自动换行列数
+Wrap On Escaped Line Feeds	在转义换行符处换行

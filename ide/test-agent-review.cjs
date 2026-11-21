@@ -1,0 +1,9 @@
+const fs=require('fs'),assert=require('node:assert/strict'),{JSDOM}=require('../audit/node_modules/jsdom');
+const app=process.env.AGY_TEST_APP||(fs.existsSync(__dirname+'/staged/Antigravity IDE.app')?__dirname+'/staged/Antigravity IDE.app':'/Applications/Antigravity IDE.app');const script=fs.readFileSync(app+'/Contents/Resources/app/out/antigravity-zh-cn.js','utf8');
+const pairs=fs.readFileSync(__dirname+'/agent-reviewed.tsv','utf8').trim().split('\n').map(l=>l.split('\t')).filter(([k])=>k===k.trim());
+(async()=>{const dom=new JSDOM('<body><div data-testid="user-message-content">Input Box</div><code>File reads</code><div data-markdown-root>Network access rules</div></body>',{runScripts:'outside-only'});await new Promise(r=>dom.window.addEventListener('load',r));
+const buttons=pairs.map(([en,zh])=>{const b=dom.window.document.createElement('button');b.textContent=en;b.title=en;dom.window.document.body.append(b);return[b,en,zh]});
+let clicks=0;buttons[0][0].onclick=()=>clicks++;
+const status=dom.window.eval(script);assert(status.ready);for(const[b,en,zh]of buttons){assert.equal(b.textContent,zh,en);assert.equal(b.title,zh,en+' tooltip')}
+buttons[0][0].click();assert.equal(clicks,1);assert.equal(dom.window.document.querySelector('code').textContent,'File reads');assert.equal(dom.window.document.querySelector('[data-testid]').textContent,'Input Box');assert.equal(dom.window.document.querySelector('[data-markdown-root]').textContent,'Network access rules');
+const b=dom.window.document.createElement('button');b.textContent='Permission preset';dom.window.document.body.append(b);await new Promise(r=>setTimeout(r,30));assert.equal(b.textContent,'权限预设');dom.window.close();console.log('PASS:',buttons.length,'reviewed agent labels and tooltips; dynamic updates and action handlers; code and user content preserved')})().catch(e=>{console.error(e);process.exit(1)});

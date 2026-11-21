@@ -1,0 +1,109 @@
+Input Box	输入框
+Enter to send	按 Enter 发送
+Choose which key sends a message in the chat composer.	选择在聊天输入框中发送消息所用的按键。
+Press Enter to send, Shift+Enter for a new line.	按 Enter 发送，按 Shift+Enter 换行。
+Press Cmd+Enter to send, Enter for a new line.	按 Cmd+Enter 发送，按 Enter 换行。
+Press Ctrl+Enter to send, Enter for a new line.	按 Ctrl+Enter 发送，按 Enter 换行。
+Default workspace VCS	默认工作区版本控制系统
+Default Cog repository	默认 Cog 仓库
+Default Cog branch / ref	默认 Cog 分支或引用
+Sync JJ worktrees to head	将 JJ 工作树同步到最新版本
+Run Jetski Live on the ELMO composite voice actor.	在 ELMO 组合语音智能体上运行 Jetski Live。
+Orchestrator Settings	统筹智能体设置
+Orchestrator Model	统筹模型
+Plans the work, makes design decisions, and reviews the result. Pick a top-tier model. You can also pick one per conversation from the Orchestrator row in the model menu.	负责规划工作、作出设计决策并审查结果，建议选择能力较强的模型。也可以在模型菜单的“统筹智能体”一栏为每个对话单独选择。
+Executor Model	执行模型
+Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.	负责执行计划，包括搜索、编辑、构建和测试，建议选择速度较快、费用较低的模型。
+Selected dictation languages	已选择的语音输入语言
+Auto-detect (browser defaults)	自动检测（浏览器默认值）
+Search languages to add (e.g. English, Spanish, 中文, yue)...	搜索要添加的语言（例如英语、西班牙语、中文、粤语）…
+Dictation language options	语音输入语言选项
+Available dictation languages	可用的语音输入语言
+Click items to multi-select · Drag or ‹/› pills to reorder	点击项目可多选；拖动或使用 ‹/› 按钮调整顺序
+Dictation languages	语音输入语言
+Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.	按优先顺序将语音输入限定为所选语言。留空则自动检测。
+Reset to auto	恢复自动检测
+File reads	文件读取
+File writes	文件写入
+File access rules	文件访问规则
+Network access rules	网络访问规则
+Terminal commands	终端命令
+Commands outside sandbox	隔离环境外的命令
+Terminal command auto execution	终端命令自动执行
+Security preset	安全预设
+Permission preset	权限预设
+CitC workspace type	CitC 工作区类型
+Signing out…	正在退出登录…
+Setup script	初始化脚本
+Command setup script	命令初始化脚本
+Describe your changes	描述你的更改
+Pinned	已固定
+In System Settings, turn on	在系统设置中开启
+In System Settings, click	在系统设置中点击
+, choose	，选择
+, then turn it on.	，然后开启。
+Already on? Select	已开启？请选择
+, click	，点击
+, then	，然后
+ drag it back in from the small window.	从小窗口将其拖回。
+drag it back in from the small window.	从小窗口将其拖回。
+click	点击
+and add it again.	并重新添加。
+Weekdays	工作日
+Telemetry is turned off for your account.	你的账户已关闭遥测。
+Reply	回复
+Chosen	已选择
+Expired · Action not taken	已过期 · 未执行操作
+Type your own answer	输入你的回答
+Permission	权限
+In chat	在聊天中
+This plugin is currently stopped. Events and stdout streams will appear here once started.	此插件当前已停止。启动后，此处将显示事件和标准输出。
+Start Plugin	启动插件
+UI plugins	界面插件
+No sign-in required. This app is ready to use.	无需登录，可以直接使用此应用。
+No plugins available	暂无可用插件
+Unsent draft	未发送的草稿
+Messages now send immediately. Configure in	消息现在会立即发送。可前往此处配置：
+settings	设置
+Instead of queueing, try asking the agent to do something after the current task.	除了将消息加入队列，也可以请智能体在当前任务完成后执行后续操作。
+Orchestrator	统筹智能体
+Thinking effort	思考深度
+Controls how much time and quota the model spends reasoning before responding. Higher effort improves accuracy on hard problems, at the cost of slower responses and higher quota use.	控制模型回答前用于推理的时间和配额。更深入的思考有助于提高复杂问题的准确性，但回复会更慢，配额消耗也更高。
+UI Plugins	界面插件
+Filter plugins	筛选插件
+Category	分类
+Edits the conversation title	编辑对话标题
+Plugins Options	插件选项
+Show or Hide Plugins	显示或隐藏插件
+Show 5	显示 5 项
+Show 10	显示 10 项
+Repo	仓库
+Idle Conversations	空闲对话
+Only applies when grouped by status	仅在按状态分组时适用
+Show Automation Conversations	显示自动化对话
+Show Plugin Conversations	显示插件对话
+7 days	7 天
+14 days	14 天
+21 days	21 天
+Manual Order	手动排序
+Last Activity	最近活动
+Any time	任何时间
+All	全部
+Filter and Sort	筛选与排序
+Needs Input	需要输入
+Unread	未读
+Customize Sidebar	自定义侧边栏
+Screen locked: agents can't use this Mac until you unlock it	屏幕已锁定：解锁后智能体才能使用这台 Mac
+not installed	未安装
+Computer	电脑
+Live preview unavailable	实时预览不可用
+Fill	填满
+Loading Antigravity...	正在加载 Antigravity…
+Enable terminal sandbox	启用终端隔离环境
+Toggle language list	展开或收起语言列表
+Enable sandbox mode	启用隔离模式
+New conversation button	新建对话按钮
+View archived in the sidebar (![tune](icon://tune) Customize Sidebar).	在侧边栏查看已归档的对话（![tune](icon://tune) 自定义侧边栏）。
+No longer active	已不再活动
+Set up my environment	配置我的环境
+Continue as a new conversation	作为新对话继续

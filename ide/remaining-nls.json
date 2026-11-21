@@ -1,0 +1,1407 @@
+[
+  {
+    "module": "vs/base/common/constants/appMetadata",
+    "key": "app.name",
+    "text": "Antigravity IDE"
+  },
+  {
+    "module": "vs/base/common/constants/appMetadata",
+    "key": "app.description",
+    "text": "Google Antigravity IDE - Experience liftoff"
+  },
+  {
+    "module": "vs/editor/contrib/antigravityEditorInfoWidget/browser/debug/antigravityDebugInfoWidget",
+    "key": "antigravity.toggleDebugInfoWidget",
+    "text": "Toggle Debug Info Widget"
+  },
+  {
+    "module": "vs/editor/contrib/gotoError/browser/gotoError",
+    "key": "antigravityExplainProblem.label",
+    "text": "Explain and Fix Problem"
+  },
+  {
+    "module": "vs/editor/contrib/hover/browser/markerHoverParticipant",
+    "key": "antigravity explain and fix problem",
+    "text": "Explain and Fix"
+  },
+  {
+    "module": "vs/editor/contrib/inlineCompletions/browser/controller/inlineCompletionContextKeys",
+    "key": "disableDebounce",
+    "text": "Whether debounce should be disabled for inline suggestions"
+  },
+  {
+    "module": "vs/editor/contrib/inlineCompletions/browser/controller/inlineCompletionContextKeys",
+    "key": "antigravity.customCompletionShown",
+    "text": "Whether any custom {0} completion UI is currently shown"
+  },
+  {
+    "module": "vs/editor/contrib/suggest/browser/suggestWidgetRenderer",
+    "key": "acceptSuggestion",
+    "text": "Accept suggestion"
+  },
+  {
+    "module": "vs/platform/antigravityAnalytics/common/antigravityAnalyticsAction",
+    "key": "sendAnalyticsAction",
+    "text": "Send Analytics"
+  },
+  {
+    "module": "vs/platform/antigravityAnalytics/common/antigravityAnalyticsAction",
+    "key": "uploadErrorAction",
+    "text": "Upload Error"
+  },
+  {
+    "module": "vs/platform/antigravityAnalytics/common/antigravityAnalyticsAction",
+    "key": "logObservabilityDataAction",
+    "text": "Log Observability Data"
+  },
+  {
+    "module": "vs/platform/antigravityAuthNew/common/antigravityLoginWithRedirect",
+    "key": "loginWithRedirect",
+    "text": "Login with Redirect"
+  },
+  {
+    "module": "vs/platform/jetskiAgentWindow/common/jetskiAgentMode.contribution",
+    "key": "jetskiConfiguration",
+    "text": "Agent Window"
+  },
+  {
+    "module": "vs/platform/jetskiAgentWindow/common/jetskiAgentMode.contribution",
+    "key": "antigravity.enableAgentMode",
+    "text": "When enabled, will open a special window on startup which is a special, non-code-editor window for interfacing with {0}'s agent-first experience."
+  },
+  {
+    "module": "vs/platform/jetskiAgentWindow/electron-browser/settingsDevtools",
+    "key": "toggleSettingsDevTools",
+    "text": "Toggle Settings DevTools"
+  },
+  {
+    "module": "vs/platform/jetskiAgentWindow/electron-main/showAboutDialog",
+    "key": "aboutDetail",
+    "text": "{0} Version: {1}\nVSCode OSS Version: {2}\nCommit: {3}\nDate: {4}\nElectron: {5}\nChromium: {6}\nNode.js: {7}\nV8: {8}\nOS: {9}\nLanguage Server CL: {10}"
+  },
+  {
+    "module": "vs/platform/jetskiWindow/electron-main/jetskiWindowService",
+    "key": "jetskiConfiguration",
+    "text": "Jetski"
+  },
+  {
+    "module": "vs/platform/jetskiWindow/electron-main/jetskiWindowService",
+    "key": "jetski.showHiddenWindowsAfterDelay",
+    "text": "Automatically show hidden windows after 10 seconds"
+  },
+  {
+    "module": "vs/platform/menubar/electron-main/menubar",
+    "key": "mWorkspace",
+    "text": "&&Workspace"
+  },
+  {
+    "module": "vs/platform/native/electron-main/nativeHostMainService",
+    "key": "targetMissing",
+    "text": "Unable to find shell script at '{0}'"
+  },
+  {
+    "module": "vs/platform/telemetry/common/telemetryService",
+    "key": "telemetry.antigravityCodeSnippet",
+    "text": "To manage how {0} stores code snippet telemetry, visit your [IDE Account Settings]({1}).\n"
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityCustomColors",
+    "key": "starkButtonBackground",
+    "text": "The background color used in stark buttons."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityCustomColors",
+    "key": "starkButtonForeground",
+    "text": "The foreground color used in stark buttons."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityCustomColors",
+    "key": "starkButtonHoverBackground",
+    "text": "The background color used in stark buttons when hovered."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityCustomColors",
+    "key": "listHoverBackgroundSubtle",
+    "text": "A subtler version of list hover background."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityDiffColors",
+    "key": "diffEditorInsertedLighter",
+    "text": "Lighter background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityDiffColors",
+    "key": "diffEditorInsertedDarker",
+    "text": "Darker background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityDiffColors",
+    "key": "diffEditorInsertedFallback",
+    "text": "Fallback background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityDiffColors",
+    "key": "diffEditorInsertedLighter",
+    "text": "Lighter background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityDiffColors",
+    "key": "diffEditorInsertedDarker",
+    "text": "Darker background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  },
+  {
+    "module": "vs/platform/theme/common/colors/antigravityDiffColors",
+    "key": "diffEditorInsertedFallback",
+    "text": "Fallback background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  },
+  {
+    "module": "vs/platform/update/electron-main/updateService.linux",
+    "key": "jetski_update_available_message",
+    "text": "Jetski Update Available"
+  },
+  {
+    "module": "vs/platform/update/electron-main/updateService.linux",
+    "key": "jetski_update_available_detail",
+    "text": "A new version of Jetski is available.\n\nCurrent version: {0}\nNewest version: {1}\n\nWe recommend using go/jetski-linux-installer.\n\nNote: If you already updated but still see this message, you may have stale Jetski processes running. Kill them with: pkill jetski."
+  },
+  {
+    "module": "vs/platform/update/electron-main/updateService.linux",
+    "key": "close",
+    "text": "Close"
+  },
+  {
+    "module": "vs/platform/update/electron-main/updateService.linux",
+    "key": "close",
+    "text": "Close"
+  },
+  {
+    "module": "vs/platform/update/electron-main/updateService.linux",
+    "key": "update_instructions",
+    "text": "Instructions to update..."
+  },
+  {
+    "module": "vs/platform/update/electron-main/updateService.linux",
+    "key": "linux_update_available_message",
+    "text": "Update is available"
+  },
+  {
+    "module": "vs/platform/update/electron-main/updateService.linux",
+    "key": "linux_update_available_detail",
+    "text": "A new version of the IDE is available ({0}).\n\nIf you originally installed the IDE via your system's package manager (eg. apt), you can get the new version through your standard system update process.\n\nIf you originally installed Antigravity with the tarball, you can manually download the new tarball from the instructions below."
+  },
+  {
+    "module": "vs/workbench/api/browser/viewsExtensionPoint",
+    "key": "views.container.auxiliaryactivitybar",
+    "text": "Contribute views containers to Secondary Activity Bar"
+  },
+  {
+    "module": "vs/workbench/api/browser/viewsExtensionPoint",
+    "key": "vscode.extension.contributes.view.initialState.forcedVisible",
+    "text": "The view will expanded even if the container forces it to be collapsed."
+  },
+  {
+    "module": "vs/workbench/browser/actions/helpActions",
+    "key": "miProvideFeedback",
+    "text": "Provide &&Feedback"
+  },
+  {
+    "module": "vs/workbench/browser/actions/helpActions",
+    "key": "provideFeedback",
+    "text": "Provide Feedback"
+  },
+  {
+    "module": "vs/workbench/browser/actions/helpActions",
+    "key": "downloadDiagnostics",
+    "text": "Download Diagnostics"
+  },
+  {
+    "module": "vs/workbench/browser/actions/helpActions",
+    "key": "downloadDiagnostics",
+    "text": "Download Diagnostics"
+  },
+  {
+    "module": "vs/workbench/browser/actions/layoutActions",
+    "key": "compositePart.showSideBarLabel",
+    "text": "Show Primary Side Bar"
+  },
+  {
+    "module": "vs/workbench/browser/actions/layoutActions",
+    "key": "auxiliaryActivityBar",
+    "text": "Secondary Activity Bar"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "auxiliary activity bar position",
+    "text": "Secondary Activity Bar Position"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "default",
+    "text": "Default"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "top",
+    "text": "Top"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "bottom",
+    "text": "Bottom"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "positionAuxiliaryActivituBar",
+    "text": "Secondary Activity Bar Position"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "positionAuxiliaryActivituBar",
+    "text": "Secondary Activity Bar Position"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "positionAuxiliaryActivituBar",
+    "text": "Secondary Activity Bar Position"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "positionAuxiliaryActivityBarDefault",
+    "text": "Move Secondary Activity Bar to Side"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "positionAuxiliaryActivityBarTop",
+    "text": "Move Secondary Activity Bar to Top"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "positionAuxiliaryActivityBarBottom",
+    "text": "Move Secondary Activity Bar to Bottom"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+    "key": "hideAuxiliaryActivityBar",
+    "text": "Hide Secondary Activity Bar"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions",
+    "key": "show second side bar",
+    "text": "Show Secondary Side Bar"
+  },
+  {
+    "module": "vs/workbench/browser/parts/auxiliarybar/auxiliaryBarPart",
+    "key": "toggleAuxiliaryActivityBar",
+    "text": "Toggle Secondary Activity Bar Visibility"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "OnboardingStepUnchecked",
+    "text": "Used to represent onboardingsteps which have not been completed"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "OnboardingStepChecked",
+    "text": "Used to represent onboarding steps which have been completed"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "watermark.chatWithCode",
+    "text": "Code with Agent"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.googleInternal.openFigWorkspace",
+    "text": "Open Fig Workspace"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.googleInternal.sshCloudtop",
+    "text": "Connect to Cloudtop"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.generateProject",
+    "text": "Generate Project"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.googleExtensions",
+    "text": "Google Extensions"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.googleDataCloud.cta",
+    "text": "Download"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.installExtension.confirm",
+    "text": "Install {0}?"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.installExtension.detail",
+    "text": "Bring the full power of Google Data Cloud to your intelligent IDE."
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.installExtension.yes",
+    "text": "Yes, install"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.installExtension.cancel",
+    "text": "Cancel"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.installExtension.installing",
+    "text": "Installing {0}..."
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.installExtension.success",
+    "text": "{0} installed successfully!"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.installExtension.error",
+    "text": "Failed to install {0}: {1}"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.gcloudDetected",
+    "text": "Google Cloud SDK detected. Install Google Extensions to enhance your workflow."
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+    "key": "antigravityWelcome.remindLater",
+    "text": "Remind me later"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorStatus",
+    "key": "addToGitignore",
+    "text": "Add to .gitignore"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorStatus",
+    "key": "noGitignoreFile",
+    "text": "No .gitignore file exists in the workspace"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorStatus",
+    "key": "cannotReadGitignore",
+    "text": "Cannot read .gitignore"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorStatus",
+    "key": "alreadyInGitignore",
+    "text": "File is already in .gitignore"
+  },
+  {
+    "module": "vs/workbench/browser/parts/editor/editorStatus",
+    "key": "addToGitignoreError",
+    "text": "Failed to add file to .gitignore: {0}"
+  },
+  {
+    "module": "vs/workbench/browser/parts/globalCompositeBar",
+    "key": "noAccounts",
+    "text": "You are not signed in to any accounts"
+  },
+  {
+    "module": "vs/workbench/browser/parts/globalCompositeBar",
+    "key": "noAccounts",
+    "text": "You are not signed in to any accounts"
+  },
+  {
+    "module": "vs/workbench/browser/parts/titlebar/menubarControl",
+    "key": "mWorkspace",
+    "text": "&&Workspace"
+  },
+  {
+    "module": "vs/workbench/browser/workbench.contribution",
+    "key": "auxiliaryActivityBarLocation",
+    "text": "Controls the location of the Secondary Activity Bar relative to the Secondary Side Bar."
+  },
+  {
+    "module": "vs/workbench/browser/workbench.contribution",
+    "key": "workbench.auxiliaryActivityBar.location.default",
+    "text": "Show the Secondary Activity Bar on the side of the Secondary Side Bar."
+  },
+  {
+    "module": "vs/workbench/browser/workbench.contribution",
+    "key": "workbench.auxiliaryActivityBar.location.top",
+    "text": "Show the Secondary Activity Bar on top of the Secondary Side Bar."
+  },
+  {
+    "module": "vs/workbench/browser/workbench.contribution",
+    "key": "workbench.auxiliaryActivityBar.location.bottom",
+    "text": "Show the Secondary Activity Bar at the bottom of the Secondary Side Bar."
+  },
+  {
+    "module": "vs/workbench/browser/workbench.contribution",
+    "key": "workbench.auxiliaryActivityBar.location.hide",
+    "text": "Hide the Secondary Activity Bar in the Secondary Side Bar."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityAgentSidePanel/browser/agentWorkbenchServiceProvider.contribution",
+    "key": "explainAndFixProblem",
+    "text": "{0}: Explain and Fix Problem"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityAgentSidePanel/browser/agentWorkbenchServiceProvider.contribution",
+    "key": "sendPromptToAgentPanel",
+    "text": "{0}: Send Prompt to Agent Panel"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityCascade/browser/antigravityCascade.contribution",
+    "key": "openAgent",
+    "text": "Toggle Agent"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+    "key": "createWorkflow",
+    "text": "Create New Workflow"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+    "key": "createWorkflowDescription",
+    "text": "Create a new workflow file in the current workspace."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+    "key": "createGlobalWorkflow",
+    "text": "Create New Global Workflow"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+    "key": "createGlobalWorkflowDescription",
+    "text": "Create a new global workflow file."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+    "key": "createRule",
+    "text": "Create New Rule"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+    "key": "createRuleDescription",
+    "text": "Create a new rule file."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityFeedback/browser/antigravityFeedback.contribution",
+    "key": "openDocs",
+    "text": "Docs"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityFeedback/browser/antigravityFeedback.contribution",
+    "key": "AntigravityDiagnostics",
+    "text": "Download Diagnostics"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityMcpService/browser/antigravityMcp.contribution",
+    "key": "antigravityPluginPage",
+    "text": "{0} Plugin Page"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityMcpService/browser/antigravityMcp.contribution",
+    "key": "antigravityConfigurePluginsPage",
+    "text": "{0} Configure MCP Page"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityMcpService/browser/antigravityMcp.contribution",
+    "key": "openConfigurePluginsPage",
+    "text": "{0}: Manage MCP Servers"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityMcpService/common/mcpIcon",
+    "key": "mcpIconLabel",
+    "text": "MCP icon used in Antigravity MCP editor pages."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+    "key": "finishOnboarding",
+    "text": "Finish onboarding to start using the IDE."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+    "key": "resetOnboarding",
+    "text": "Reset Onboarding"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+    "key": "resetOnboardingDescription",
+    "text": "Show the welcome screen again."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+    "key": "resetPostOnboarding",
+    "text": "Reset Post-Onboarding Setup"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+    "key": "resetPostOnboardingDescription",
+    "text": "Reset post-onboarding state."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+    "key": "resetManagerOnboarding",
+    "text": "Reset Manager Onboarding"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+    "key": "resetManagerOnboardingDescription",
+    "text": "Reset Manager Onboarding state."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+    "key": "extension.invalid.name",
+    "text": "Extension '{0}' cannot register plugin with invalid name '{1}'."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+    "key": "extension.missing.path",
+    "text": "Extension '{0}' cannot register plugin '{1}' without path."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+    "key": "extension.invalid.path",
+    "text": "Extension '{0}' plugin '{1}' path resolves outside the extension."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+    "key": "extension.not.directory",
+    "text": "Extension '{0}' plugin '{1}' path is not a directory."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+    "key": "extension.copy.failed",
+    "text": "Failed to install plugin '{0}' from extension '{1}': {2}"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+    "key": "antigravityPlugins.schema.description",
+    "text": "Contributes plugins for Antigravity agent. Plugins are copied to ~/.gemini/<ideName>/plugins/ when the extension is installed."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+    "key": "antigravityPlugins.property.name",
+    "text": "Unique identifier for the plugin. Must be unique within this extension. Will be prefixed with extension ID when stored."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+    "key": "antigravityPlugins.property.path",
+    "text": "Relative path to the plugin folder within the extension."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+    "key": "antigravityPlugins.property.description",
+    "text": "(Optional) Human-readable description of what the plugin does."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+    "key": "antigravityPlugins.schema.markdownDescription",
+    "text": "Contributes plugins for Antigravity agent. Each plugin folder is copied to `~/.gemini/<ideName>/plugins/<extensionId>.<pluginName>/` when the extension is installed.\\n\\n**Expected plugin folder structure:**\\n\\n```\\nplugins/my-plugin/\\n  skills/             # Agent skills\\n    my-skill/\\n      SKILL.md\\n  mcp_config.json     # MCP server definitions (optional)\\n```\\n\\nWhen the extension is uninstalled, the plugin folder is automatically removed."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityRerenderAlerts/browser/antigravityRerenderAlerts.contribution",
+    "key": "toggleRerenderAlerts",
+    "text": "Toggle Rerender Frequency Alerts"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravitySidePanelFocus/browser/antigravitySidePanelFocus.contribution",
+    "key": "toggleChatFocus",
+    "text": "Open Chat with Agent"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+    "key": "antigravitySettingsError",
+    "text": "Failed to open Antigravity settings: {0}"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+    "key": "openAntigravitySettingsWithId",
+    "text": "Open {0} Settings Page With Setting ID"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+    "key": "showBrowserAllowlist",
+    "text": "Show Browser Allowlist"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+    "key": "openAntigravitySettings",
+    "text": "Open {0} User Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution",
+    "key": "antigravityTabSettings",
+    "text": "Antigravity Tab Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution",
+    "key": "antigravityTabSettingsText",
+    "text": "Tab Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution",
+    "key": "antigravityTabSettings",
+    "text": "Antigravity Tab Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution",
+    "key": "antigravityTabSettingsTooltip",
+    "text": "Open Antigravity Tab Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel",
+    "key": "openQuickSettingsPanel",
+    "text": "Quick Settings Panel"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel",
+    "key": "openQuickSettingsPanelDescription",
+    "text": "Open the {0} quick settings panel."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel",
+    "key": "openQuickSettingsPanel",
+    "text": "Quick Settings Panel"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel",
+    "key": "openQuickSettingsPanelDescription",
+    "text": "Open the {0} quick settings panel."
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/tabs/keybindingTab",
+    "key": "reset all",
+    "text": "Reset to default shortcuts"
+  },
+  {
+    "module": "vs/workbench/contrib/antigravityStatusBarSettings/browser/tabs/keybindingTab",
+    "key": "noKeybinding",
+    "text": "No shortcut"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/actions/chatActions",
+    "key": "chat.toggleChatViewTitle.label",
+    "text": "Show Chat Title"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/actions/chatActions",
+    "key": "chat.sessionsOrientation.auto",
+    "text": "Auto"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/actions/chatActions",
+    "key": "chat.toggleChatViewWelcome.label",
+    "text": "Show Welcome"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/actions/chatCloseNotification",
+    "key": "chat.closeWithActiveResponse",
+    "text": "A chat session is in progress. It will continue running in the background."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/actions/chatCloseNotification",
+    "key": "chat.openAgentSessions",
+    "text": "Open Agent Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/agentSessions/agentSessions.contribution",
+    "key": "agentSessions.view.label",
+    "text": "Agents"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter",
+    "key": "chatSessionStatus.completed",
+    "text": "Completed"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter",
+    "key": "chatSessionStatus.failed",
+    "text": "Failed"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsViewer",
+    "key": "diffFile",
+    "text": "1 file"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsViewer",
+    "key": "diffFiles",
+    "text": "{0} files"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.suspendThrottling",
+    "text": "Controls whether background throttling is suspended when a chat request is in progress, allowing the chat session to continue even when the window is not in focus."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.welcome.enabled",
+    "text": "Show welcome banner when chat is empty."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.viewSessions.orientation.auto",
+    "text": "Automatically determine the orientation based on available space."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.viewSessions.orientation.stacked",
+    "text": "Display sessions vertically stacked unless a chat session is visible."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.viewSessions.orientation.sideBySide",
+    "text": "Display sessions side by side if space is sufficient."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.viewTitle.enabled",
+    "text": "Show the title of the chat above the chat in the chat view."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.statusWidget.sku.free",
+    "text": "Show status widget for free tier users."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.statusWidget.sku.anonymous",
+    "text": "Show status widget for anonymous users."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.statusWidget.enabled.description",
+    "text": "Controls which user type should see the status widget in new chat sessions when quota is exceeded."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.agent.thinking.generateTitles",
+    "text": "Controls whether to use an LLM to generate summary titles for thinking sections."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.agent.thinking.collapsedTools.off",
+    "text": "Tool calls are shown separately, not collapsed into thinking."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.agent.thinking.collapsedTools.withThinking",
+    "text": "Tool calls are collapsed into thinking sections when thinking is present."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chat.contribution",
+    "key": "chat.agent.thinking.collapsedTools.always",
+    "text": "Tool calls are always collapsed, even without thinking."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatContentParts/chatThinkingContentPart",
+    "key": "chat.thinking.finished.withTools",
+    "text": "Finished thinking and invoked {0} tool{1}"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatContentParts/chatThinkingContentPart",
+    "key": "chat.thinking.finished",
+    "text": "Finished Thinking"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatEditing/chatEditingActions",
+    "key": "chatEditing.allChanges.title",
+    "text": "All Session Changes"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatInputPart",
+    "key": "chatEditingSession.oneFile.2",
+    "text": "1 file ready to merge"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatInputPart",
+    "key": "chatEditingSession.manyFiles.2",
+    "text": "{0} files ready to merge"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatInputPart",
+    "key": "chatEditingSession.allChanges",
+    "text": "Worktree Changes"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsViewModel",
+    "key": "visible",
+    "text": "Visible"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "groupByTooltip",
+    "text": "Group by {0}"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "groupBy.provider",
+    "text": "Provider"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "groupBy",
+    "text": "Group By"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "multiplier.tooltip",
+    "text": "Every chat message counts {0} towards your premium model request quota"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "provider",
+    "text": "Provider"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "model.contextSize",
+    "text": "Context size: {0} input tokens and {1} output tokens"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "multiplier.tooltip",
+    "text": "Every chat message counts {0} towards your premium model request quota"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "model.visible",
+    "text": "This model is visible in the chat model picker"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+    "key": "model.hidden",
+    "text": "This model is hidden in the chat model picker"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatSessions.contribution",
+    "key": "interactiveSession.openNewSessionSidebar",
+    "text": "New {0}"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+    "key": "generateDocs",
+    "text": "Generate Docs"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+    "key": "generateTests",
+    "text": "Generate Tests"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+    "key": "manageOverages",
+    "text": "Manage GitHub Copilot Overages"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+    "key": "skipForNow",
+    "text": "Skip for now"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "gaugeForeground",
+    "text": "Gauge foreground color."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "gaugeBackground",
+    "text": "Gauge background color."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "gaugeBorder",
+    "text": "Gauge border color."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "gaugeWarningForeground",
+    "text": "Gauge warning foreground color."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "gaugeWarningBackground",
+    "text": "Gauge warning background color."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "gaugeErrorForeground",
+    "text": "Gauge error foreground color."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "gaugeErrorBackground",
+    "text": "Gauge error background color."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "usageTitle",
+    "text": "Copilot Usage"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "limitQuota",
+    "text": "Allowance resets {0}."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "anonymousTitle",
+    "text": "Copilot Usage"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "viewChatSessionsLabel",
+    "text": "View Agent Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "viewChatSessionsTooltip",
+    "text": "View Agent Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "inProgressChatSession",
+    "text": "$(loading~spin) {0} in progress"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "settingsLabel",
+    "text": "Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "settingsTooltip",
+    "text": "Open Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "modelLabel",
+    "text": "Model: {0}"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "enableAdditionalUsage",
+    "text": "Manage paid premium requests"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "quotaUnlimited",
+    "text": "Included"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "quotaDisplayWithOverage",
+    "text": "+{0} requests"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "additionalUsageEnabled",
+    "text": "Additional paid premium requests enabled."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "additionalUsageDisabled",
+    "text": "Additional paid premium requests disabled."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "currentModel.description",
+    "text": "Currently selected"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+    "key": "selectModelFor",
+    "text": "Select a model for {0}"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+    "key": "finishSetup",
+    "text": "Finish Setup"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+    "key": "chatSessionsInProgressStatus",
+    "text": "{0} agent sessions in progress"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+    "key": "chatSessionInProgressStatus",
+    "text": "1 agent session in progress"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+    "key": "notSignedIn",
+    "text": "Signed out"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+    "key": "completionsQuotaExceededStatus",
+    "text": "Inline suggestions quota reached"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatusWidget",
+    "key": "chat.anonymousRateLimited.message",
+    "text": "You've reached the limit for chat messages. Try Copilot Pro for free."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatusWidget",
+    "key": "chat.anonymousRateLimited.signIn",
+    "text": "Sign In"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatusWidget",
+    "key": "chat.anonymousRateLimited.signIn.ariaLabel",
+    "text": "{0} {1}"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatusWidget",
+    "key": "chat.freeQuotaExceeded.message",
+    "text": "You've reached the limit for chat messages."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatStatusWidget",
+    "key": "chat.freeQuotaExceeded.upgrade.ariaLabel",
+    "text": "{0} {1}"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewPane",
+    "key": "recentSessions",
+    "text": "Recent Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewPane",
+    "key": "allSessions",
+    "text": "All Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewPane",
+    "key": "showRecentSessions",
+    "text": "Show Recent Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewPane",
+    "key": "recentSessions",
+    "text": "Recent Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewPane",
+    "key": "allSessions",
+    "text": "All Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewPane",
+    "key": "showRecentSessions",
+    "text": "Show Recent Sessions"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewTitleControl",
+    "key": "chat",
+    "text": "Chat"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewTitleControl",
+    "key": "backgroundSession",
+    "text": "{0} Agent Session"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/chatViewTitleControl",
+    "key": "chatTitleWithPrefixCustom",
+    "text": "Chat: {0}"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/modelPicker/modelPickerActionItem",
+    "key": "chat.modelPicker.auto",
+    "text": "Auto"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/modelPicker/modelPickerActionItem",
+    "key": "chat.modelPicker.auto",
+    "text": "Auto"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/modelPicker/modelPickerActionItem",
+    "key": "chat.modelPicker.auto",
+    "text": "Auto"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/modelPicker/modelPickerActionItem",
+    "key": "chat.modelPicker.auto",
+    "text": "Auto"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/browser/modelPicker/modePickerActionItem",
+    "key": "managedByOrganization",
+    "text": "Managed by your organization"
+  },
+  {
+    "module": "vs/workbench/contrib/chat/common/chatContextKeys",
+    "key": "chatIsCombinedSessionViewer",
+    "text": "True when the chat session viewer uses the new combined style."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/common/chatContextKeys",
+    "key": "agentSessionsViewerLimited",
+    "text": "If the agent sessions view in the chat view is limited to show recent sessions only."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/common/chatContextKeys",
+    "key": "agentSessionIsActive",
+    "text": "True when the agent session is currently active (not deletable)."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptHovers",
+    "key": "promptHeader.agent.infer",
+    "text": "Whether the agent can be used as a subagent."
+  },
+  {
+    "module": "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptValidator",
+    "key": "promptValidator.inferMustBeBoolean",
+    "text": "The 'infer' attribute must be a boolean."
+  },
+  {
+    "module": "vs/workbench/contrib/codeEditor/browser/emptyTextEditorHint/emptyTextEditorHint",
+    "key": "globalRulesHint",
+    "text": "Write your global rules for Agent here"
+  },
+  {
+    "module": "vs/workbench/contrib/codeEditor/browser/emptyTextEditorHint/emptyTextEditorHint",
+    "key": "localRulesHint",
+    "text": "[[Click]] to add this file to .gitignore"
+  },
+  {
+    "module": "vs/workbench/contrib/codeEditor/browser/emptyTextEditorHint/emptyTextEditorHint",
+    "key": "mcpConfigFileHint",
+    "text": "This file should contain a JSON object specifying your MCP config."
+  },
+  {
+    "module": "vs/workbench/contrib/extensions/browser/extensionsWorkbenchService",
+    "key": "not compatible",
+    "text": "This extension is not compatible with {0}."
+  },
+  {
+    "module": "vs/workbench/contrib/issue/browser/baseIssueReporterService",
+    "key": "antigravityHandlesIssues",
+    "text": "{0} handles feedback outside of Github."
+  },
+  {
+    "module": "vs/workbench/contrib/issue/browser/baseIssueReporterService",
+    "key": "antigravityHandlesIssuesDescription",
+    "text": "Thanks you for helping us improve {0}! To open the issue/feedback reporter for {0}, click the button below."
+  },
+  {
+    "module": "vs/workbench/contrib/jetskiArtifactsCustomEditor/browser/jetskiArtifactsCustomEditor.contribution",
+    "key": "jetskiArtifacts",
+    "text": "{0} Artifacts View"
+  },
+  {
+    "module": "vs/workbench/contrib/jetskiArtifactsCustomEditor/browser/jetskiArtifactsCustomEditor.contribution",
+    "key": "jetskiArtifacts",
+    "text": "{0} Artifacts View"
+  },
+  {
+    "module": "vs/workbench/contrib/jetskiEasyReload/browser/jetskiEasyReload.contribution",
+    "key": "reloadButton",
+    "text": "&&Reload"
+  },
+  {
+    "module": "vs/workbench/contrib/jetskiReviewChangesCustomEditor/browser/jetskiReviewChangesEditor.contribution",
+    "key": "antigravityReviewChanges",
+    "text": "{0} Review Changes"
+  },
+  {
+    "module": "vs/workbench/contrib/jetskiTrace/electron-browser/jetskiTrace.contribution",
+    "key": "antigravity.clearAndDisableTracing",
+    "text": "Clear and Disable Workbench Tracing"
+  },
+  {
+    "module": "vs/workbench/contrib/jetskiTrace/electron-browser/jetskiTrace.contribution",
+    "key": "antigravity.enableTracing",
+    "text": "(Re)Enable Workbench Tracing"
+  },
+  {
+    "module": "vs/workbench/contrib/logs/electron-browser/logs.contribution",
+    "key": "downloadDiagnostics",
+    "text": "Download {0} Diagnostics"
+  },
+  {
+    "module": "vs/workbench/contrib/logs/electron-browser/logs.contribution",
+    "key": "getDiagnostics",
+    "text": "Get {0} Diagnostics"
+  },
+  {
+    "module": "vs/workbench/contrib/logs/electron-browser/logs.contribution",
+    "key": "openAntigravityExtensionLogsFolder",
+    "text": "Open {0} Extension Logs Folder"
+  },
+  {
+    "module": "vs/workbench/contrib/mcp/common/mcpConfiguration",
+    "key": "mcp.discovery.source.antigravity",
+    "text": "Antigravity"
+  },
+  {
+    "module": "vs/workbench/contrib/mcp/common/mcpConfiguration",
+    "key": "mcp.discovery.source.antigravity.config",
+    "text": "Antigravity configurations (`~/.codeium/antigravity/mcp_config.json`)"
+  },
+  {
+    "module": "vs/workbench/contrib/preferences/browser/preferences.contribution",
+    "key": "editorSettings",
+    "text": "Editor Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/preferences/browser/preferences.contribution",
+    "key": "editorSettingsDescription",
+    "text": "General editor, workbench, and feature preferences"
+  },
+  {
+    "module": "vs/workbench/contrib/preferences/browser/preferences.contribution",
+    "key": "antigravitySettings",
+    "text": "Antigravity Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/preferences/browser/preferences.contribution",
+    "key": "antigravitySettingsDescription",
+    "text": "Open Antigravity settings panel"
+  },
+  {
+    "module": "vs/workbench/contrib/preferences/browser/preferences.contribution",
+    "key": "selectSettings",
+    "text": "Select Settings to Open"
+  },
+  {
+    "module": "vs/workbench/contrib/preferences/browser/preferencesWidgets",
+    "key": "antigravitySettings",
+    "text": "{0} Settings"
+  },
+  {
+    "module": "vs/workbench/contrib/remote/browser/remoteIndicator",
+    "key": "cloudtop.startActions",
+    "text": "Cloudtop"
+  },
+  {
+    "module": "vs/workbench/contrib/terminal/browser/terminalActions",
+    "key": "workbench.action.terminal.maybeCopySelection",
+    "text": "Copy Selection (No Warning)"
+  },
+  {
+    "module": "vs/workbench/contrib/terminal/common/terminalContextKey",
+    "key": "terminalCascadeTerminalFocusContextKey",
+    "text": "Whether a terminal in the Agent panel is focused."
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted",
+    "key": "antigravityStart",
+    "text": "Shortcuts"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted",
+    "key": "antigravityOnboarding",
+    "text": "Onboarding"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.acceptCompletion.title",
+    "text": "Accept an Autocomplete"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.acceptCompletion.description",
+    "text": "Tab to accept an Autocomplete"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openAntigravityCommand.title",
+    "text": "Trigger Command"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openAntigravityCommand.description",
+    "text": "Trigger Command"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openChatView.title",
+    "text": "Code with Agent"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openChatView.description",
+    "text": "Code with Agent"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openDocumentation.title",
+    "text": "Open Documentation"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openDocumentation.description",
+    "text": "Open Documentation"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.finishIDESetup.title",
+    "text": "Finish IDE Setup"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.finishIDESetup.description",
+    "text": "Finish IDE Setup"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.acceptCompletion.title",
+    "text": "Accept an Autocomplete"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.acceptCompletion.description",
+    "text": "Tab to accept an Autocomplete"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openAntigravityCommand.title",
+    "text": "Trigger Command"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openAntigravityCommand.description",
+    "text": "Trigger Command"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openChatView.title",
+    "text": "Code with Agent"
+  },
+  {
+    "module": "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+    "key": "antigravityStart.openChatView.description",
+    "text": "Code with Agent"
+  },
+  {
+    "module": "vs/workbench/contrib/workspace/browser/workspace.contribution",
+    "key": "useStrictModeRecommendation",
+    "text": "If you'd like to explore an untrusted workspace with the agent, we recommend enabling strict mode via the settings window. See the [strict mode docs](https://antigravity.google/docs/strict-mode) for details."
+  },
+  {
+    "module": "vs/workbench/electron-browser/desktop.contribution",
+    "key": "migrateIdeSettings",
+    "text": "Migrate Old Settings"
+  },
+  {
+    "module": "vs/workbench/electron-browser/desktop.contribution",
+    "key": "migrateIdeConversations",
+    "text": "Migrate Old Conversations"
+  },
+  {
+    "module": "vs/workbench/services/userDataProfile/common/userDataProfileIcons",
+    "key": "settingsViewDropdownIcon",
+    "text": "Settings dropdown icon."
+  }
+]

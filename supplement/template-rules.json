@@ -1,0 +1,2410 @@
+[
+  {
+    "id": 25,
+    "source": "Give each Best of N fork its own clone of your Git repository instead of a copy-on-write overlay. Each fork is then a real repository, so commits it makes are kept when you choose it as the winner. Forks take longer to create, and the wait grows with the size of your repository.${…}",
+    "pattern": "^Give\\ each\\ Best\\ of\\ N\\ fork\\ its\\ own\\ clone\\ of\\ your\\ Git\\ repository\\ instead\\ of\\ a\\ copy\\-on\\-write\\ overlay\\.\\ Each\\ fork\\ is\\ then\\ a\\ real\\ repository,\\ so\\ commits\\ it\\ makes\\ are\\ kept\\ when\\ you\\ choose\\ it\\ as\\ the\\ winner\\.\\ Forks\\ take\\ longer\\ to\\ create,\\ and\\ the\\ wait\\ grows\\ with\\ the\\ size\\ of\\ your\\ repository\\.([\\s\\S]*?)$",
+    "target": "为每个多选优分支单独克隆 Git 仓库，替代写时复制的覆盖层。每个分支都会成为真正的仓库，选定后可保留其提交。创建分支更耗时，仓库越大等待越久。${1}",
+    "fixed": 279
+  },
+  {
+    "id": 24,
+    "source": "Give each Best of N fork a full clone of your workspace, including its local commit history. Choosing a winner then gives your workspace that fork's state, so the commits it made are kept. Forks take longer to create than the default CitC clone.${…}",
+    "pattern": "^Give\\ each\\ Best\\ of\\ N\\ fork\\ a\\ full\\ clone\\ of\\ your\\ workspace,\\ including\\ its\\ local\\ commit\\ history\\.\\ Choosing\\ a\\ winner\\ then\\ gives\\ your\\ workspace\\ that\\ fork's\\ state,\\ so\\ the\\ commits\\ it\\ made\\ are\\ kept\\.\\ Forks\\ take\\ longer\\ to\\ create\\ than\\ the\\ default\\ CitC\\ clone\\.([\\s\\S]*?)$",
+    "target": "为每个多选优分支完整克隆工作区，包括本地提交历史。选定分支后，工作区会采用该分支的状态，并保留其提交。创建分支比默认的 CitC 克隆更耗时。${1}",
+    "fixed": 245
+  },
+  {
+    "id": 38,
+    "source": "When toggled on, ${…} will use your AI credits to fulfill model requests once you're out of model quota. ${…} will always use your model quota first before using AI credits.",
+    "pattern": "^When\\ toggled\\ on,\\ ([\\s\\S]*?)\\ will\\ use\\ your\\ AI\\ credits\\ to\\ fulfill\\ model\\ requests\\ once\\ you're\\ out\\ of\\ model\\ quota\\.\\ ([\\s\\S]*?)\\ will\\ always\\ use\\ your\\ model\\ quota\\ first\\ before\\ using\\ AI\\ credits\\.$",
+    "target": "开启后，${1} 会在模型配额用尽时使用 AI 点数处理模型请求。${2} 始终优先使用模型配额，再使用 AI 点数。",
+    "fixed": 165
+  },
+  {
+    "id": 239,
+    "source": "You have ${…} conversations in progress. Updating will interrupt them, and they will automatically resume once the update completes.",
+    "pattern": "^You\\ have\\ ([\\s\\S]*?)\\ conversations\\ in\\ progress\\.\\ Updating\\ will\\ interrupt\\ them,\\ and\\ they\\ will\\ automatically\\ resume\\ once\\ the\\ update\\ completes\\.$",
+    "target": "有 ${1} 个对话正在进行。更新会暂时中断这些对话，完成后自动恢复。",
+    "fixed": 128
+  },
+  {
+    "id": 136,
+    "source": "Agents created by this ${…} run in a dedicated ${…} with its own permissions. You can change the permissions in the ${…} settings page.",
+    "pattern": "^Agents\\ created\\ by\\ this\\ ([\\s\\S]*?)\\ run\\ in\\ a\\ dedicated\\ ([\\s\\S]*?)\\ with\\ its\\ own\\ permissions\\.\\ You\\ can\\ change\\ the\\ permissions\\ in\\ the\\ ([\\s\\S]*?)\\ settings\\ page\\.$",
+    "target": "此 ${1} 创建的智能体在专用 ${2} 中运行，并拥有独立权限。你可在 ${3} 设置页面修改权限。",
+    "fixed": 123
+  },
+  {
+    "id": 240,
+    "source": "You have ${…} conversations in progress. Updating will cancel them and you'll need to manually restart them.",
+    "pattern": "^You\\ have\\ ([\\s\\S]*?)\\ conversations\\ in\\ progress\\.\\ Updating\\ will\\ cancel\\ them\\ and\\ you'll\\ need\\ to\\ manually\\ restart\\ them\\.$",
+    "target": "有 ${1} 个对话正在进行。更新会取消这些对话，之后需要手动重新开始。",
+    "fixed": 104
+  },
+  {
+    "id": 14,
+    "source": "No server is listening on port ${…} inside the remote workspace. Start it, or ask the agent to, then retry.",
+    "pattern": "^No\\ server\\ is\\ listening\\ on\\ port\\ ([\\s\\S]*?)\\ inside\\ the\\ remote\\ workspace\\.\\ Start\\ it,\\ or\\ ask\\ the\\ agent\\ to,\\ then\\ retry\\.$",
+    "target": "远程工作区内没有服务器监听端口 ${1}。请启动服务器，或让智能体启动，然后重试。",
+    "fixed": 103
+  },
+  {
+    "id": 13,
+    "source": "Resume the conversation to start its workspace again, then start the server on port ${…} and retry.",
+    "pattern": "^Resume\\ the\\ conversation\\ to\\ start\\ its\\ workspace\\ again,\\ then\\ start\\ the\\ server\\ on\\ port\\ ([\\s\\S]*?)\\ and\\ retry\\.$",
+    "target": "恢复对话以重新启动工作区，然后在端口 ${1} 启动服务器并重试。",
+    "fixed": 95
+  },
+  {
+    "id": 220,
+    "source": "These plugins in ${…} may have looser code review. Review their contents before adding the bundle.",
+    "pattern": "^These\\ plugins\\ in\\ ([\\s\\S]*?)\\ may\\ have\\ looser\\ code\\ review\\.\\ Review\\ their\\ contents\\ before\\ adding\\ the\\ bundle\\.$",
+    "target": "${1} 中的这些插件可能采用较宽松的代码审核。添加套装前请检查其内容。",
+    "fixed": 94
+  },
+  {
+    "id": 219,
+    "source": "This plugin in ${…} may have looser code review. Review its contents before adding the bundle.",
+    "pattern": "^This\\ plugin\\ in\\ ([\\s\\S]*?)\\ may\\ have\\ looser\\ code\\ review\\.\\ Review\\ its\\ contents\\ before\\ adding\\ the\\ bundle\\.$",
+    "target": "${1} 中的此插件可能采用较宽松的代码审核。添加套装前请检查其内容。",
+    "fixed": 90
+  },
+  {
+    "id": 26,
+    "source": "When toggled on, ${…} collects usage data to help Google enhance performance and features.",
+    "pattern": "^When\\ toggled\\ on,\\ ([\\s\\S]*?)\\ collects\\ usage\\ data\\ to\\ help\\ Google\\ enhance\\ performance\\ and\\ features\\.$",
+    "target": "开启后，${1} 将收集使用数据，以帮助 Google 改进性能和功能。",
+    "fixed": 86
+  },
+  {
+    "id": 124,
+    "source": "${…} folders in this project could not be loaded because their locations are invalid.",
+    "pattern": "^([\\s\\S]*?)\\ folders\\ in\\ this\\ project\\ could\\ not\\ be\\ loaded\\ because\\ their\\ locations\\ are\\ invalid\\.$",
+    "target": "此项目中的 ${1} 个文件夹位置无效，无法加载。",
+    "fixed": 81
+  },
+  {
+    "id": 37,
+    "source": "Microphone access for ${…} was denied. Quit and reopen the app to be asked again.",
+    "pattern": "^Microphone\\ access\\ for\\ ([\\s\\S]*?)\\ was\\ denied\\.\\ Quit\\ and\\ reopen\\ the\\ app\\ to\\ be\\ asked\\ again\\.$",
+    "target": "${1} 的麦克风访问被拒绝。退出并重新打开应用后可再次请求。",
+    "fixed": 77
+  },
+  {
+    "id": 43,
+    "source": "Recording shortcut for ${…}. Press keys to bind, Enter to save, Escape to cancel.",
+    "pattern": "^Recording\\ shortcut\\ for\\ ([\\s\\S]*?)\\.\\ Press\\ keys\\ to\\ bind,\\ Enter\\ to\\ save,\\ Escape\\ to\\ cancel\\.$",
+    "target": "正在录入“${1}”的快捷键。按下要绑定的按键，按 Enter 保存，按 Escape 取消。",
+    "fixed": 77
+  },
+  {
+    "id": 161,
+    "source": "The ${…} MCP server requires configuration parameters before it can be started.",
+    "pattern": "^The\\ ([\\s\\S]*?)\\ MCP\\ server\\ requires\\ configuration\\ parameters\\ before\\ it\\ can\\ be\\ started\\.$",
+    "target": "${1} MCP 服务器需要配置参数后才能启动。",
+    "fixed": 75
+  },
+  {
+    "id": 27,
+    "source": "Receive product updates, tips, and promotions from Google ${…} via email.",
+    "pattern": "^Receive\\ product\\ updates,\\ tips,\\ and\\ promotions\\ from\\ Google\\ ([\\s\\S]*?)\\ via\\ email\\.$",
+    "target": "通过电子邮件接收 Google ${1} 的产品更新、使用技巧和促销信息。",
+    "fixed": 69
+  },
+  {
+    "id": "swarm",
+    "source": "Copied “${…}”. Paste it to the coordinator and say what you want changed.",
+    "pattern": "^Copied\\ “([\\s\\S]*?)”\\.\\ Paste\\ it\\ to\\ the\\ coordinator\\ and\\ say\\ what\\ you\\ want\\ changed\\.$",
+    "target": "已复制“${1}”。请粘贴给协调智能体，并说明要调整的内容。",
+    "fixed": 69
+  },
+  {
+    "id": 192,
+    "source": "Compare responses from ${…} models side-by-side to find the best result.",
+    "pattern": "^Compare\\ responses\\ from\\ ([\\s\\S]*?)\\ models\\ side\\-by\\-side\\ to\\ find\\ the\\ best\\ result\\.$",
+    "target": "并排比较 ${1} 个模型的回复，选择最佳结果。",
+    "fixed": 68
+  },
+  {
+    "id": 292,
+    "source": "${…}. This commit is already pushed; amending will require a force push.",
+    "pattern": "^([\\s\\S]*?)\\.\\ This\\ commit\\ is\\ already\\ pushed;\\ amending\\ will\\ require\\ a\\ force\\ push\\.$",
+    "target": "${1}。此提交已推送；修订后将需要强制推送。",
+    "fixed": 68
+  },
+  {
+    "id": 94,
+    "source": "You're signing in on ${…}. Your sign-in stays on that machine.",
+    "pattern": "^You're\\ signing\\ in\\ on\\ ([\\s\\S]*?)\\.\\ Your\\ sign\\-in\\ stays\\ on\\ that\\ machine\\.$",
+    "target": "你正在 ${1} 上登录。登录信息会保留在该机器上。",
+    "fixed": 58
+  },
+  {
+    "id": 104,
+    "source": "The folder “${…}” does not exist. Would you like to create it?",
+    "pattern": "^The\\ folder\\ “([\\s\\S]*?)”\\ does\\ not\\ exist\\.\\ Would\\ you\\ like\\ to\\ create\\ it\\?$",
+    "target": "文件夹“${1}”不存在。要创建吗？",
+    "fixed": 58
+  },
+  {
+    "id": 267,
+    "source": "Connect an account for ${…} so the agent can run automations.",
+    "pattern": "^Connect\\ an\\ account\\ for\\ ([\\s\\S]*?)\\ so\\ the\\ agent\\ can\\ run\\ automations\\.$",
+    "target": "为 ${1} 连接账号，让智能体运行自动化。",
+    "fixed": 57
+  },
+  {
+    "id": 55,
+    "source": "This deletes ${…} (${…}) from your machine. You can't undo this.",
+    "pattern": "^This\\ deletes\\ ([\\s\\S]*?)\\ \\(([\\s\\S]*?)\\)\\ from\\ your\\ machine\\.\\ You\\ can't\\ undo\\ this\\.$",
+    "target": "这会从本机删除 ${1}（${2}）。此操作无法撤销。",
+    "fixed": 56
+  },
+  {
+    "id": 77,
+    "source": "Cannot add folder: \"${…}\" is not a valid folder location.",
+    "pattern": "^Cannot\\ add\\ folder:\\ \"([\\s\\S]*?)\"\\ is\\ not\\ a\\ valid\\ folder\\ location\\.$",
+    "target": "无法添加文件夹：“${1}”不是有效的文件夹位置。",
+    "fixed": 53
+  },
+  {
+    "id": 134,
+    "source": "On top of those defaults, ${…} requests the access below.",
+    "pattern": "^On\\ top\\ of\\ those\\ defaults,\\ ([\\s\\S]*?)\\ requests\\ the\\ access\\ below\\.$",
+    "target": "除默认权限外，${1} 还请求以下访问权限。",
+    "fixed": 53
+  },
+  {
+    "id": 103,
+    "source": "Can’t create this path — “${…}” is a file, not a folder.",
+    "pattern": "^Can’t\\ create\\ this\\ path\\ —\\ “([\\s\\S]*?)”\\ is\\ a\\ file,\\ not\\ a\\ folder\\.$",
+    "target": "无法创建此路径——“${1}”是文件，不是文件夹。",
+    "fixed": 52
+  },
+  {
+    "id": 96,
+    "source": "This window's agents, files, and terminals are on ${…}.",
+    "pattern": "^This\\ window's\\ agents,\\ files,\\ and\\ terminals\\ are\\ on\\ ([\\s\\S]*?)\\.$",
+    "target": "此窗口的智能体、文件和终端位于 ${1}。",
+    "fixed": 51
+  },
+  {
+    "id": 286,
+    "source": "Low contrast ratio (${…}:1). Text may be hard to read.",
+    "pattern": "^Low\\ contrast\\ ratio\\ \\(([\\s\\S]*?):1\\)\\.\\ Text\\ may\\ be\\ hard\\ to\\ read\\.$",
+    "target": "对比度偏低（${1}:1）。文字可能难以阅读。",
+    "fixed": 50
+  },
+  {
+    "id": 127,
+    "source": "Waiting for command completion (up to ${…} seconds)",
+    "pattern": "^Waiting\\ for\\ command\\ completion\\ \\(up\\ to\\ ([\\s\\S]*?)\\ seconds\\)$",
+    "target": "等待命令完成（最多 ${1} 秒）",
+    "fixed": 47
+  },
+  {
+    "id": 63,
+    "source": "Failed to save project Google3 configuration: ${…}",
+    "pattern": "^Failed\\ to\\ save\\ project\\ Google3\\ configuration:\\ ([\\s\\S]*?)$",
+    "target": "无法保存项目 Google3 配置：${1}",
+    "fixed": 46
+  },
+  {
+    "id": 23,
+    "source": "${…} is currently unable to handle this request.",
+    "pattern": "^([\\s\\S]*?)\\ is\\ currently\\ unable\\ to\\ handle\\ this\\ request\\.$",
+    "target": "${1} 目前无法处理此请求。",
+    "fixed": 44
+  },
+  {
+    "id": 8,
+    "source": "Missing Worker RPC batch result for ${…} (id=${…})",
+    "pattern": "^Missing\\ Worker\\ RPC\\ batch\\ result\\ for\\ ([\\s\\S]*?)\\ \\(id=([\\s\\S]*?)\\)$",
+    "target": "缺少 ${1} 的工作线程 RPC 批处理结果（id=${2}）",
+    "fixed": 42
+  },
+  {
+    "id": 56,
+    "source": "Failed to save cloud permission settings: ${…}",
+    "pattern": "^Failed\\ to\\ save\\ cloud\\ permission\\ settings:\\ ([\\s\\S]*?)$",
+    "target": "无法保存云端权限设置：${1}",
+    "fixed": 42
+  },
+  {
+    "id": 120,
+    "source": "Cancel Questionnaire and Stop the Agent (${…})",
+    "pattern": "^Cancel\\ Questionnaire\\ and\\ Stop\\ the\\ Agent\\ \\(([\\s\\S]*?)\\)$",
+    "target": "取消问卷并停止智能体（${1}）",
+    "fixed": 42
+  },
+  {
+    "id": 287,
+    "source": "Failed to evict annotation index for page ${…}",
+    "pattern": "^Failed\\ to\\ evict\\ annotation\\ index\\ for\\ page\\ ([\\s\\S]*?)$",
+    "target": "无法清除第 ${1} 页的批注索引",
+    "fixed": 42
+  },
+  {
+    "id": "swarm",
+    "source": "GIF ready (${…}) — right-click image to save.",
+    "pattern": "^GIF\\ ready\\ \\(([\\s\\S]*?)\\)\\ —\\ right\\-click\\ image\\ to\\ save\\.$",
+    "target": "GIF 已就绪（${1}）——右键点击图片以保存。",
+    "fixed": 41
+  },
+  {
+    "id": 144,
+    "source": "Sort and filter conversations (${…} active)",
+    "pattern": "^Sort\\ and\\ filter\\ conversations\\ \\(([\\s\\S]*?)\\ active\\)$",
+    "target": "对话排序与筛选（${1} 项生效）",
+    "fixed": 39
+  },
+  {
+    "id": "swarm",
+    "source": "Opening ${…}'s conversation needs the app.",
+    "pattern": "^Opening\\ ([\\s\\S]*?)'s\\ conversation\\ needs\\ the\\ app\\.$",
+    "target": "打开 ${1} 的对话需要使用应用。",
+    "fixed": 38
+  },
+  {
+    "id": 11,
+    "source": "The preview did not respond on port ${…}.",
+    "pattern": "^The\\ preview\\ did\\ not\\ respond\\ on\\ port\\ ([\\s\\S]*?)\\.$",
+    "target": "端口 ${1} 上的预览没有响应。",
+    "fixed": 37
+  },
+  {
+    "id": 9,
+    "source": "The browser blocked the download of ${…}",
+    "pattern": "^The\\ browser\\ blocked\\ the\\ download\\ of\\ ([\\s\\S]*?)$",
+    "target": "浏览器已拦截 ${1} 的下载",
+    "fixed": 36
+  },
+  {
+    "id": 80,
+    "source": "Failed to save project permissions: ${…}",
+    "pattern": "^Failed\\ to\\ save\\ project\\ permissions:\\ ([\\s\\S]*?)$",
+    "target": "无法保存项目权限：${1}",
+    "fixed": 36
+  },
+  {
+    "id": 243,
+    "source": "No more older messages, showing ${…} of ${…}",
+    "pattern": "^No\\ more\\ older\\ messages,\\ showing\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)$",
+    "target": "没有更早的消息，当前显示 ${1}/${2}",
+    "fixed": 36
+  },
+  {
+    "id": "swarm",
+    "source": "overview · from the narrator's notes${…}",
+    "pattern": "^overview\\ ·\\ from\\ the\\ narrator's\\ notes([\\s\\S]*?)$",
+    "target": "概览 · 来自记录员笔记${1}",
+    "fixed": 36
+  },
+  {
+    "id": 22,
+    "source": "${…} could not find the requested page.",
+    "pattern": "^([\\s\\S]*?)\\ could\\ not\\ find\\ the\\ requested\\ page\\.$",
+    "target": "${1} 找不到请求的页面。",
+    "fixed": 35
+  },
+  {
+    "id": 158,
+    "source": "Install folder \"${…}\" is already in use",
+    "pattern": "^Install\\ folder\\ \"([\\s\\S]*?)\"\\ is\\ already\\ in\\ use$",
+    "target": "安装文件夹“${1}”已被使用",
+    "fixed": 35
+  },
+  {
+    "id": 213,
+    "source": "Retrying transcription (attempt ${…})…",
+    "pattern": "^Retrying\\ transcription\\ \\(attempt\\ ([\\s\\S]*?)\\)…$",
+    "target": "正在重试转写（第 ${1} 次）…",
+    "fixed": 34
+  },
+  {
+    "id": 79,
+    "source": "Failed to save project settings: ${…}",
+    "pattern": "^Failed\\ to\\ save\\ project\\ settings:\\ ([\\s\\S]*?)$",
+    "target": "无法保存项目设置：${1}",
+    "fixed": 33
+  },
+  {
+    "id": 242,
+    "source": "Load older messages, showing ${…} of ${…}",
+    "pattern": "^Load\\ older\\ messages,\\ showing\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)$",
+    "target": "加载更早的消息，当前显示 ${1}/${2}",
+    "fixed": 33
+  },
+  {
+    "id": "swarm",
+    "source": "The narrator's last step failed: ${…}",
+    "pattern": "^The\\ narrator's\\ last\\ step\\ failed:\\ ([\\s\\S]*?)$",
+    "target": "记录员的上一步执行失败：${1}",
+    "fixed": 33
+  },
+  {
+    "id": 230,
+    "source": "Search for \"${…}\" in the Marketplace",
+    "pattern": "^Search\\ for\\ \"([\\s\\S]*?)\"\\ in\\ the\\ Marketplace$",
+    "target": "在市场中搜索“${1}”",
+    "fixed": 32
+  },
+  {
+    "id": 36,
+    "source": "Microphone blocked. Allow in ${…}.",
+    "pattern": "^Microphone\\ blocked\\.\\ Allow\\ in\\ ([\\s\\S]*?)\\.$",
+    "target": "麦克风已被阻止。请在 ${1} 中允许访问。",
+    "fixed": 30
+  },
+  {
+    "id": 168,
+    "source": "Account this MCP server uses: ${…}",
+    "pattern": "^Account\\ this\\ MCP\\ server\\ uses:\\ ([\\s\\S]*?)$",
+    "target": "此 MCP 服务器使用的账号：${1}",
+    "fixed": 30
+  },
+  {
+    "id": 198,
+    "source": "${…}. Starting in local workspace.",
+    "pattern": "^([\\s\\S]*?)\\.\\ Starting\\ in\\ local\\ workspace\\.$",
+    "target": "${1}。正在本地工作区启动。",
+    "fixed": 30
+  },
+  {
+    "id": 54,
+    "source": "Failed to delete recordings: ${…}",
+    "pattern": "^Failed\\ to\\ delete\\ recordings:\\ ([\\s\\S]*?)$",
+    "target": "无法删除录音：${1}",
+    "fixed": 29
+  },
+  {
+    "id": 78,
+    "source": "Failed to resolve folder: ${…} (${…})",
+    "pattern": "^Failed\\ to\\ resolve\\ folder:\\ ([\\s\\S]*?)\\ \\(([\\s\\S]*?)\\)$",
+    "target": "无法解析文件夹：${1}（${2}）",
+    "fixed": 29
+  },
+  {
+    "id": 105,
+    "source": "“${…}” isn’t a valid folder name.",
+    "pattern": "^“([\\s\\S]*?)”\\ isn’t\\ a\\ valid\\ folder\\ name\\.$",
+    "target": "“${1}”不是有效的文件夹名称。",
+    "fixed": 29
+  },
+  {
+    "id": 106,
+    "source": "Failed to unarchive project: ${…}",
+    "pattern": "^Failed\\ to\\ unarchive\\ project:\\ ([\\s\\S]*?)$",
+    "target": "无法取消归档项目：${1}",
+    "fixed": 29
+  },
+  {
+    "id": 145,
+    "source": "Marked ${…} conversations as read",
+    "pattern": "^Marked\\ ([\\s\\S]*?)\\ conversations\\ as\\ read$",
+    "target": "已将 ${1} 个对话标为已读",
+    "fixed": 29
+  },
+  {
+    "id": "swarm",
+    "source": "the narrator's view failed (${…})",
+    "pattern": "^the\\ narrator's\\ view\\ failed\\ \\(([\\s\\S]*?)\\)$",
+    "target": "记录员视图加载失败（${1}）",
+    "fixed": 29
+  },
+  {
+    "id": 97,
+    "source": "${…} lines added, ${…} lines removed",
+    "pattern": "^([\\s\\S]*?)\\ lines\\ added,\\ ([\\s\\S]*?)\\ lines\\ removed$",
+    "target": "新增 ${1} 行，删除 ${2} 行",
+    "fixed": 28
+  },
+  {
+    "id": 107,
+    "source": "Failed to select workspace: ${…}",
+    "pattern": "^Failed\\ to\\ select\\ workspace:\\ ([\\s\\S]*?)$",
+    "target": "无法选择工作区：${1}",
+    "fixed": 28
+  },
+  {
+    "id": 126,
+    "source": "Open URL in system browser: ${…}",
+    "pattern": "^Open\\ URL\\ in\\ system\\ browser:\\ ([\\s\\S]*?)$",
+    "target": "在系统浏览器打开网址：${1}",
+    "fixed": 28
+  },
+  {
+    "id": 196,
+    "source": "Agent permissions preset: ${…}, ${…}",
+    "pattern": "^Agent\\ permissions\\ preset:\\ ([\\s\\S]*?),\\ ([\\s\\S]*?)$",
+    "target": "智能体权限预设：${1}，${2}",
+    "fixed": 28
+  },
+  {
+    "id": 12,
+    "source": "Nothing is running on port ${…}",
+    "pattern": "^Nothing\\ is\\ running\\ on\\ port\\ ([\\s\\S]*?)$",
+    "target": "端口 ${1} 上没有运行任何服务",
+    "fixed": 27
+  },
+  {
+    "id": 225,
+    "source": "No MCP servers found for \"${…}\"",
+    "pattern": "^No\\ MCP\\ servers\\ found\\ for\\ \"([\\s\\S]*?)\"$",
+    "target": "未找到“${1}”对应的 MCP 服务器",
+    "fixed": 27
+  },
+  {
+    "id": "swarm",
+    "source": "${…} since the view was updated",
+    "pattern": "^([\\s\\S]*?)\\ since\\ the\\ view\\ was\\ updated$",
+    "target": "视图更新后新增 ${1}",
+    "fixed": 27
+  },
+  {
+    "id": 65,
+    "source": "Make ${…} the default ${…} account",
+    "pattern": "^Make\\ ([\\s\\S]*?)\\ the\\ default\\ ([\\s\\S]*?)\\ account$",
+    "target": "将 ${1} 设为默认 ${2} 账号",
+    "fixed": 26
+  },
+  {
+    "id": 102,
+    "source": "A file already exists at ${…}.",
+    "pattern": "^A\\ file\\ already\\ exists\\ at\\ ([\\s\\S]*?)\\.$",
+    "target": "${1} 已存在文件。",
+    "fixed": 26
+  },
+  {
+    "id": 123,
+    "source": "Failed to create project: ${…}",
+    "pattern": "^Failed\\ to\\ create\\ project:\\ ([\\s\\S]*?)$",
+    "target": "无法创建项目：${1}",
+    "fixed": 26
+  },
+  {
+    "id": 166,
+    "source": "Configure ${…}, values missing",
+    "pattern": "^Configure\\ ([\\s\\S]*?),\\ values\\ missing$",
+    "target": "配置 ${1}，缺少配置值",
+    "fixed": 26
+  },
+  {
+    "id": 255,
+    "source": "Edit side question title: ${…}",
+    "pattern": "^Edit\\ side\\ question\\ title:\\ ([\\s\\S]*?)$",
+    "target": "编辑旁支提问标题：${1}",
+    "fixed": 26
+  },
+  {
+    "id": "swarm",
+    "source": "Tell the coordinator: “${…} …”",
+    "pattern": "^Tell\\ the\\ coordinator:\\ “([\\s\\S]*?)\\ …”$",
+    "target": "告诉协调智能体：“${1} …”",
+    "fixed": 26
+  },
+  {
+    "id": 10,
+    "source": "script timed out after ${…}ms",
+    "pattern": "^script\\ timed\\ out\\ after\\ ([\\s\\S]*?)ms$",
+    "target": "脚本在 ${1} 毫秒后超时",
+    "fixed": 25
+  },
+  {
+    "id": 86,
+    "source": "Open ${…}, ${…}. Summarizing call",
+    "pattern": "^Open\\ ([\\s\\S]*?),\\ ([\\s\\S]*?)\\.\\ Summarizing\\ call$",
+    "target": "打开 ${1}，${2}。正在总结调用",
+    "fixed": 25
+  },
+  {
+    "id": 147,
+    "source": "Showing first ${…} references",
+    "pattern": "^Showing\\ first\\ ([\\s\\S]*?)\\ references$",
+    "target": "显示前 ${1} 条引用",
+    "fixed": 25
+  },
+  {
+    "id": 159,
+    "source": "Review ${…} before installing",
+    "pattern": "^Review\\ ([\\s\\S]*?)\\ before\\ installing$",
+    "target": "安装前检查 ${1}",
+    "fixed": 25
+  },
+  {
+    "id": 195,
+    "source": "Failed to save settings: ${…}",
+    "pattern": "^Failed\\ to\\ save\\ settings:\\ ([\\s\\S]*?)$",
+    "target": "无法保存设置：${1}",
+    "fixed": 25
+  },
+  {
+    "id": 229,
+    "source": "Filter skills and rules: ${…}",
+    "pattern": "^Filter\\ skills\\ and\\ rules:\\ ([\\s\\S]*?)$",
+    "target": "筛选技能和规则：${1}",
+    "fixed": 25
+  },
+  {
+    "id": 284,
+    "source": "Endpoint ${…} not implemented",
+    "pattern": "^Endpoint\\ ([\\s\\S]*?)\\ not\\ implemented$",
+    "target": "端点 ${1} 尚未实现",
+    "fixed": 25
+  },
+  {
+    "id": "swarm",
+    "source": "Narrator read up to #${…} of ${…}",
+    "pattern": "^Narrator\\ read\\ up\\ to\\ \\#([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)$",
+    "target": "记录员已读至 #${1}，共 ${2} 条",
+    "fixed": 25
+  },
+  {
+    "id": 29,
+    "source": "Sign in from the ${…} panel.",
+    "pattern": "^Sign\\ in\\ from\\ the\\ ([\\s\\S]*?)\\ panel\\.$",
+    "target": "请通过 ${1} 面板登录。",
+    "fixed": 24
+  },
+  {
+    "id": 73,
+    "source": "Failed to save project: ${…}",
+    "pattern": "^Failed\\ to\\ save\\ project:\\ ([\\s\\S]*?)$",
+    "target": "无法保存项目：${1}",
+    "fixed": 24
+  },
+  {
+    "id": 231,
+    "source": "No plugins found for \"${…}\".",
+    "pattern": "^No\\ plugins\\ found\\ for\\ \"([\\s\\S]*?)\"\\.$",
+    "target": "未找到“${1}”对应的插件。",
+    "fixed": 24
+  },
+  {
+    "id": 15,
+    "source": "${…}. View site information",
+    "pattern": "^([\\s\\S]*?)\\.\\ View\\ site\\ information$",
+    "target": "${1}。查看网站信息",
+    "fixed": 23
+  },
+  {
+    "id": 67,
+    "source": "Authorization code for ${…}",
+    "pattern": "^Authorization\\ code\\ for\\ ([\\s\\S]*?)$",
+    "target": "${1} 的授权码",
+    "fixed": 23
+  },
+  {
+    "id": 91,
+    "source": "Show ${…} in the list again",
+    "pattern": "^Show\\ ([\\s\\S]*?)\\ in\\ the\\ list\\ again$",
+    "target": "在列表中重新显示 ${1}",
+    "fixed": 23
+  },
+  {
+    "id": 101,
+    "source": "Failed to ${…} conversation",
+    "pattern": "^Failed\\ to\\ ([\\s\\S]*?)\\ conversation$",
+    "target": "无法对对话执行 ${1}",
+    "fixed": 23
+  },
+  {
+    "id": 133,
+    "source": "Review permissions for ${…}",
+    "pattern": "^Review\\ permissions\\ for\\ ([\\s\\S]*?)$",
+    "target": "审核 ${1} 的权限",
+    "fixed": 23
+  },
+  {
+    "id": "swarm",
+    "source": "Coordinator · ${…} of ${…} done${…}",
+    "pattern": "^Coordinator\\ ·\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)\\ done([\\s\\S]*?)$",
+    "target": "协调智能体 · 已完成 ${1}/${2}${3}",
+    "fixed": 23
+  },
+  {
+    "id": 39,
+    "source": "Available AI Credits: ${…}",
+    "pattern": "^Available\\ AI\\ Credits:\\ ([\\s\\S]*?)$",
+    "target": "可用 AI 点数：${1}",
+    "fixed": 22
+  },
+  {
+    "id": 100,
+    "source": "Couldn't ${…} conversation",
+    "pattern": "^Couldn't\\ ([\\s\\S]*?)\\ conversation$",
+    "target": "无法对对话执行 ${1}",
+    "fixed": 22
+  },
+  {
+    "id": 178,
+    "source": "Preview unavailable — ${…}",
+    "pattern": "^Preview\\ unavailable\\ —\\ ([\\s\\S]*?)$",
+    "target": "无法预览——${1}",
+    "fixed": 22
+  },
+  {
+    "id": 193,
+    "source": "No connectors match “${…}”",
+    "pattern": "^No\\ connectors\\ match\\ “([\\s\\S]*?)”$",
+    "target": "没有连接器匹配“${1}”",
+    "fixed": 22
+  },
+  {
+    "id": 276,
+    "source": "Created automation \"${…}\".",
+    "pattern": "^Created\\ automation\\ \"([\\s\\S]*?)\"\\.$",
+    "target": "已创建自动化“${1}”。",
+    "fixed": 22
+  },
+  {
+    "id": 16,
+    "source": "Downloads, ${…}% complete",
+    "pattern": "^Downloads,\\ ([\\s\\S]*?)%\\ complete$",
+    "target": "下载，已完成 ${1}%",
+    "fixed": 21
+  },
+  {
+    "id": 33,
+    "source": "Manage ${…} app settings.",
+    "pattern": "^Manage\\ ([\\s\\S]*?)\\ app\\ settings\\.$",
+    "target": "管理 ${1} 应用设置。",
+    "fixed": 21
+  },
+  {
+    "id": 112,
+    "source": "Opens external link: ${…}",
+    "pattern": "^Opens\\ external\\ link:\\ ([\\s\\S]*?)$",
+    "target": "打开外部链接：${1}",
+    "fixed": 21
+  },
+  {
+    "id": 153,
+    "source": "Plan, ${…} of ${…} steps done",
+    "pattern": "^Plan,\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)\\ steps\\ done$",
+    "target": "计划，已完成 ${1}/${2} 步",
+    "fixed": 21
+  },
+  {
+    "id": 241,
+    "source": "Switch environment (${…})",
+    "pattern": "^Switch\\ environment\\ \\(([\\s\\S]*?)\\)$",
+    "target": "切换环境（${1}）",
+    "fixed": 21
+  },
+  {
+    "id": 297,
+    "source": "Published ${…} to origin.",
+    "pattern": "^Published\\ ([\\s\\S]*?)\\ to\\ origin\\.$",
+    "target": "已发布 ${1} 到 origin。",
+    "fixed": 21
+  },
+  {
+    "id": 3,
+    "source": "Zoom ${…}%, reset to fit",
+    "pattern": "^Zoom\\ ([\\s\\S]*?)%,\\ reset\\ to\\ fit$",
+    "target": "缩放 ${1}%，重置为适应大小",
+    "fixed": 20
+  },
+  {
+    "id": 31,
+    "source": "${…} (disabled by admin)",
+    "pattern": "^([\\s\\S]*?)\\ \\(disabled\\ by\\ admin\\)$",
+    "target": "${1}（管理员已禁用）",
+    "fixed": 20
+  },
+  {
+    "id": 69,
+    "source": "Sign in to ${…} remotely",
+    "pattern": "^Sign\\ in\\ to\\ ([\\s\\S]*?)\\ remotely$",
+    "target": "在远程登录 ${1}",
+    "fixed": 20
+  },
+  {
+    "id": 88,
+    "source": "Couldn't connect to ${…}",
+    "pattern": "^Couldn't\\ connect\\ to\\ ([\\s\\S]*?)$",
+    "target": "无法连接到 ${1}",
+    "fixed": 20
+  },
+  {
+    "id": 90,
+    "source": "Hide ${…} from this list",
+    "pattern": "^Hide\\ ([\\s\\S]*?)\\ from\\ this\\ list$",
+    "target": "从此列表隐藏 ${1}",
+    "fixed": 20
+  },
+  {
+    "id": 119,
+    "source": "Skip (${…}), Skip All (${…})",
+    "pattern": "^Skip\\ \\(([\\s\\S]*?)\\),\\ Skip\\ All\\ \\(([\\s\\S]*?)\\)$",
+    "target": "跳过（${1}），全部跳过（${2}）",
+    "fixed": 20
+  },
+  {
+    "id": 190,
+    "source": "Remove context from ${…}",
+    "pattern": "^Remove\\ context\\ from\\ ([\\s\\S]*?)$",
+    "target": "移除 ${1} 的上下文",
+    "fixed": 20
+  },
+  {
+    "id": 207,
+    "source": "${…}. Switch microphone.",
+    "pattern": "^([\\s\\S]*?)\\.\\ Switch\\ microphone\\.$",
+    "target": "${1}。切换麦克风。",
+    "fixed": 20
+  },
+  {
+    "id": 218,
+    "source": "Adding plugins from ${…}",
+    "pattern": "^Adding\\ plugins\\ from\\ ([\\s\\S]*?)$",
+    "target": "正在添加 ${1} 中的插件",
+    "fixed": 20
+  },
+  {
+    "id": 256,
+    "source": "Search Google for \"${…}\"",
+    "pattern": "^Search\\ Google\\ for\\ \"([\\s\\S]*?)\"$",
+    "target": "用 Google 搜索“${1}”",
+    "fixed": 20
+  },
+  {
+    "id": 288,
+    "source": "Scroll to: ${…} on page ${…}",
+    "pattern": "^Scroll\\ to:\\ ([\\s\\S]*?)\\ on\\ page\\ ([\\s\\S]*?)$",
+    "target": "滚动到：第 ${2} 页的 ${1}",
+    "fixed": 20
+  },
+  {
+    "id": 289,
+    "source": "Page ${…} failed to load",
+    "pattern": "^Page\\ ([\\s\\S]*?)\\ failed\\ to\\ load$",
+    "target": "第 ${1} 页加载失败",
+    "fixed": 20
+  },
+  {
+    "id": "swarm",
+    "source": "${…} (not on the roster)",
+    "pattern": "^([\\s\\S]*?)\\ \\(not\\ on\\ the\\ roster\\)$",
+    "target": "${1}（不在成员名单中）",
+    "fixed": 20
+  },
+  {
+    "id": "swarm",
+    "source": "Go to #${…} on the Board",
+    "pattern": "^Go\\ to\\ \\#([\\s\\S]*?)\\ on\\ the\\ Board$",
+    "target": "前往看板上的 #${1}",
+    "fixed": 20
+  },
+  {
+    "id": 34,
+    "source": "Delete cookies for ${…}",
+    "pattern": "^Delete\\ cookies\\ for\\ ([\\s\\S]*?)$",
+    "target": "删除 ${1} 的 Cookie",
+    "fixed": 19
+  },
+  {
+    "id": 58,
+    "source": "Build with ${…} Plugins",
+    "pattern": "^Build\\ with\\ ([\\s\\S]*?)\\ Plugins$",
+    "target": "使用 ${1} 插件构建",
+    "fixed": 19
+  },
+  {
+    "id": 75,
+    "source": "Failed to delete ${…}: ${…}",
+    "pattern": "^Failed\\ to\\ delete\\ ([\\s\\S]*?):\\ ([\\s\\S]*?)$",
+    "target": "无法删除 ${1}：${2}",
+    "fixed": 19
+  },
+  {
+    "id": 89,
+    "source": "Remove ${…} from Recent",
+    "pattern": "^Remove\\ ([\\s\\S]*?)\\ from\\ Recent$",
+    "target": "从最近使用中移除 ${1}",
+    "fixed": 19
+  },
+  {
+    "id": 99,
+    "source": "Amended commit on ${…}.",
+    "pattern": "^Amended\\ commit\\ on\\ ([\\s\\S]*?)\\.$",
+    "target": "已修订 ${1} 上的提交。",
+    "fixed": 19
+  },
+  {
+    "id": 121,
+    "source": "Show ${…} earlier steps",
+    "pattern": "^Show\\ ([\\s\\S]*?)\\ earlier\\ steps$",
+    "target": "显示更早的 ${1} 个步骤",
+    "fixed": 19
+  },
+  {
+    "id": 138,
+    "source": "Failed to start \"${…}\".",
+    "pattern": "^Failed\\ to\\ start\\ \"([\\s\\S]*?)\"\\.$",
+    "target": "无法启动“${1}”。",
+    "fixed": 19
+  },
+  {
+    "id": 141,
+    "source": "Failed to update \"${…}\"",
+    "pattern": "^Failed\\ to\\ update\\ \"([\\s\\S]*?)\"$",
+    "target": "无法更新“${1}”",
+    "fixed": 19
+  },
+  {
+    "id": 152,
+    "source": "Show ${…} more subagent${…}",
+    "pattern": "^Show\\ ([\\s\\S]*?)\\ more\\ subagent([\\s\\S]*?)$",
+    "target": "显示另外 ${1} 个子智能体",
+    "fixed": 19
+  },
+  {
+    "id": 199,
+    "source": "Using default ${…} name",
+    "pattern": "^Using\\ default\\ ([\\s\\S]*?)\\ name$",
+    "target": "使用默认 ${1} 名称",
+    "fixed": 19
+  },
+  {
+    "id": 222,
+    "source": "Failed to delete \"${…}\"",
+    "pattern": "^Failed\\ to\\ delete\\ \"([\\s\\S]*?)\"$",
+    "target": "无法删除“${1}”",
+    "fixed": 19
+  },
+  {
+    "id": 295,
+    "source": "Pushed ${…} commit${…} to ${…}.",
+    "pattern": "^Pushed\\ ([\\s\\S]*?)\\ commit([\\s\\S]*?)\\ to\\ ([\\s\\S]*?)\\.$",
+    "target": "已推送 ${1} 个提交到 ${3}。",
+    "fixed": 19
+  },
+  {
+    "id": 18,
+    "source": "${…} download progress",
+    "pattern": "^([\\s\\S]*?)\\ download\\ progress$",
+    "target": "${1} 下载进度",
+    "fixed": 18
+  },
+  {
+    "id": 32,
+    "source": "Exited with code ${…}.",
+    "pattern": "^Exited\\ with\\ code\\ ([\\s\\S]*?)\\.$",
+    "target": "已退出，代码 ${1}。",
+    "fixed": 18
+  },
+  {
+    "id": 109,
+    "source": "Open conversation ${…}",
+    "pattern": "^Open\\ conversation\\ ([\\s\\S]*?)$",
+    "target": "打开对话 ${1}",
+    "fixed": 18
+  },
+  {
+    "id": 248,
+    "source": "Select model with ${…}",
+    "pattern": "^Select\\ model\\ with\\ ([\\s\\S]*?)$",
+    "target": "用 ${1} 选择模型",
+    "fixed": 18
+  },
+  {
+    "id": 251,
+    "source": "Failed to archive ${…}",
+    "pattern": "^Failed\\ to\\ archive\\ ([\\s\\S]*?)$",
+    "target": "无法归档 ${1}",
+    "fixed": 18
+  },
+  {
+    "id": 277,
+    "source": "Failed to create ${…}.",
+    "pattern": "^Failed\\ to\\ create\\ ([\\s\\S]*?)\\.$",
+    "target": "无法创建 ${1}。",
+    "fixed": 18
+  },
+  {
+    "id": 294,
+    "source": "Publish ${…} to origin",
+    "pattern": "^Publish\\ ([\\s\\S]*?)\\ to\\ origin$",
+    "target": "发布 ${1} 到 origin",
+    "fixed": 18
+  },
+  {
+    "id": "swarm",
+    "source": "@${…} ran out of quota",
+    "pattern": "^@([\\s\\S]*?)\\ ran\\ out\\ of\\ quota$",
+    "target": "@${1} 配额已用尽",
+    "fixed": 18
+  },
+  {
+    "id": 21,
+    "source": "Remove ${…} from list",
+    "pattern": "^Remove\\ ([\\s\\S]*?)\\ from\\ list$",
+    "target": "从列表移除 ${1}",
+    "fixed": 17
+  },
+  {
+    "id": 47,
+    "source": "Reset ${…} to default",
+    "pattern": "^Reset\\ ([\\s\\S]*?)\\ to\\ default$",
+    "target": "将 ${1} 重置为默认值",
+    "fixed": 17
+  },
+  {
+    "id": 146,
+    "source": "Help us improve ${…}.",
+    "pattern": "^Help\\ us\\ improve\\ ([\\s\\S]*?)\\.$",
+    "target": "帮助我们改进 ${1}。",
+    "fixed": 17
+  },
+  {
+    "id": 167,
+    "source": "More actions for ${…}",
+    "pattern": "^More\\ actions\\ for\\ ([\\s\\S]*?)$",
+    "target": "${1} 的更多操作",
+    "fixed": 17
+  },
+  {
+    "id": 176,
+    "source": "Disable Word Wrap${…}",
+    "pattern": "^Disable\\ Word\\ Wrap([\\s\\S]*?)$",
+    "target": "禁用自动换行${1}",
+    "fixed": 17
+  },
+  {
+    "id": 194,
+    "source": "+${…} more (Show all)",
+    "pattern": "^\\+([\\s\\S]*?)\\ more\\ \\(Show\\ all\\)$",
+    "target": "另有 ${1} 项（显示全部）",
+    "fixed": 17
+  },
+  {
+    "id": 200,
+    "source": "Failed to create ${…}",
+    "pattern": "^Failed\\ to\\ create\\ ([\\s\\S]*?)$",
+    "target": "无法创建 ${1}",
+    "fixed": 17
+  },
+  {
+    "id": 202,
+    "source": "Branch, current: ${…}${…}",
+    "pattern": "^Branch,\\ current:\\ ([\\s\\S]*?)([\\s\\S]*?)$",
+    "target": "分支，当前：${1}${2}",
+    "fixed": 17
+  },
+  {
+    "id": 206,
+    "source": "System default (${…})",
+    "pattern": "^System\\ default\\ \\(([\\s\\S]*?)\\)$",
+    "target": "系统默认（${1}）",
+    "fixed": 17
+  },
+  {
+    "id": 253,
+    "source": "Failed to delete ${…}",
+    "pattern": "^Failed\\ to\\ delete\\ ([\\s\\S]*?)$",
+    "target": "无法删除 ${1}",
+    "fixed": 17
+  },
+  {
+    "id": 269,
+    "source": "Failed to save \"${…}\"",
+    "pattern": "^Failed\\ to\\ save\\ \"([\\s\\S]*?)\"$",
+    "target": "无法保存“${1}”",
+    "fixed": 17
+  },
+  {
+    "id": 2,
+    "source": "Playback speed ${…}x",
+    "pattern": "^Playback\\ speed\\ ([\\s\\S]*?)x$",
+    "target": "播放速度 ${1} 倍",
+    "fixed": 16
+  },
+  {
+    "id": 30,
+    "source": "Sign in to use ${…}!",
+    "pattern": "^Sign\\ in\\ to\\ use\\ ([\\s\\S]*?)!$",
+    "target": "登录以使用 ${1}！",
+    "fixed": 16
+  },
+  {
+    "id": 111,
+    "source": "Open the ${…} plugin",
+    "pattern": "^Open\\ the\\ ([\\s\\S]*?)\\ plugin$",
+    "target": "打开 ${1} 插件",
+    "fixed": 16
+  },
+  {
+    "id": 165,
+    "source": "Fix with Agent: ${…}",
+    "pattern": "^Fix\\ with\\ Agent:\\ ([\\s\\S]*?)$",
+    "target": "让智能体修复：${1}",
+    "fixed": 16
+  },
+  {
+    "id": 172,
+    "source": "${…}, setup required",
+    "pattern": "^([\\s\\S]*?),\\ setup\\ required$",
+    "target": "${1}，需要设置",
+    "fixed": 16
+  },
+  {
+    "id": 177,
+    "source": "Enable Word Wrap${…}",
+    "pattern": "^Enable\\ Word\\ Wrap([\\s\\S]*?)$",
+    "target": "启用自动换行${1}",
+    "fixed": 16
+  },
+  {
+    "id": 293,
+    "source": "Push ${…} commit${…} to ${…}",
+    "pattern": "^Push\\ ([\\s\\S]*?)\\ commit([\\s\\S]*?)\\ to\\ ([\\s\\S]*?)$",
+    "target": "推送 ${1} 个提交到 ${3}",
+    "fixed": 16
+  },
+  {
+    "id": 19,
+    "source": "Show ${…} in folder",
+    "pattern": "^Show\\ ([\\s\\S]*?)\\ in\\ folder$",
+    "target": "在文件夹中显示 ${1}",
+    "fixed": 15
+  },
+  {
+    "id": 35,
+    "source": "Reset ${…} override${…}",
+    "pattern": "^Reset\\ ([\\s\\S]*?)\\ override([\\s\\S]*?)$",
+    "target": "重置 ${1} 项覆盖设置",
+    "fixed": 15
+  },
+  {
+    "id": 49,
+    "source": "Show ${…} breakdown${…}",
+    "pattern": "^Show\\ ([\\s\\S]*?)\\ breakdown([\\s\\S]*?)$",
+    "target": "显示 ${1} 项明细",
+    "fixed": 15
+  },
+  {
+    "id": 52,
+    "source": "Choose ${…}'s Voice",
+    "pattern": "^Choose\\ ([\\s\\S]*?)'s\\ Voice$",
+    "target": "选择 ${1} 的声音",
+    "fixed": 15
+  },
+  {
+    "id": 57,
+    "source": "${…} (Experimental)",
+    "pattern": "^([\\s\\S]*?)\\ \\(Experimental\\)$",
+    "target": "${1}（实验性）",
+    "fixed": 15
+  },
+  {
+    "id": 76,
+    "source": "Duplicate ${…} name",
+    "pattern": "^Duplicate\\ ([\\s\\S]*?)\\ name$",
+    "target": "${1} 名称重复",
+    "fixed": 15
+  },
+  {
+    "id": 184,
+    "source": "Move to Group: ${…}",
+    "pattern": "^Move\\ to\\ Group:\\ ([\\s\\S]*?)$",
+    "target": "移至分组：${1}",
+    "fixed": 15
+  },
+  {
+    "id": 245,
+    "source": "Go to turn ${…} of ${…}",
+    "pattern": "^Go\\ to\\ turn\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)$",
+    "target": "前往第 ${1}/${2} 轮",
+    "fixed": 15
+  },
+  {
+    "id": 247,
+    "source": "Open Subagent: ${…}",
+    "pattern": "^Open\\ Subagent:\\ ([\\s\\S]*?)$",
+    "target": "打开子智能体：${1}",
+    "fixed": 15
+  },
+  {
+    "id": "swarm",
+    "source": "Last change: “${…}”",
+    "pattern": "^Last\\ change:\\ “([\\s\\S]*?)”$",
+    "target": "最近更改：“${1}”",
+    "fixed": 15
+  },
+  {
+    "id": "swarm",
+    "source": "${…} of ${…} tasks done",
+    "pattern": "^([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)\\ tasks\\ done$",
+    "target": "已完成 ${1}/${2} 项任务",
+    "fixed": 15
+  },
+  {
+    "id": "swarm",
+    "source": "${…} · reconnecting",
+    "pattern": "^([\\s\\S]*?)\\ ·\\ reconnecting$",
+    "target": "${1} · 正在重新连接",
+    "fixed": 15
+  },
+  {
+    "id": "swarm",
+    "source": "last seen ${…}m ago",
+    "pattern": "^last\\ seen\\ ([\\s\\S]*?)m\\ ago$",
+    "target": "上次在线：${1} 分钟前",
+    "fixed": 15
+  },
+  {
+    "id": "swarm",
+    "source": "last seen ${…}h ago",
+    "pattern": "^last\\ seen\\ ([\\s\\S]*?)h\\ ago$",
+    "target": "上次在线：${1} 小时前",
+    "fixed": 15
+  },
+  {
+    "id": "swarm",
+    "source": "last seen ${…}d ago",
+    "pattern": "^last\\ seen\\ ([\\s\\S]*?)d\\ ago$",
+    "target": "上次在线：${1} 天前",
+    "fixed": 15
+  },
+  {
+    "id": 40,
+    "source": "Stop ${…} selected",
+    "pattern": "^Stop\\ ([\\s\\S]*?)\\ selected$",
+    "target": "停止选中的 ${1} 项",
+    "fixed": 14
+  },
+  {
+    "id": 59,
+    "source": "Auth code for ${…}",
+    "pattern": "^Auth\\ code\\ for\\ ([\\s\\S]*?)$",
+    "target": "${1} 的授权码",
+    "fixed": 14
+  },
+  {
+    "id": 61,
+    "source": "${…} tool${…} disabled",
+    "pattern": "^([\\s\\S]*?)\\ tool([\\s\\S]*?)\\ disabled$",
+    "target": "已禁用 ${1} 个工具",
+    "fixed": 14
+  },
+  {
+    "id": 114,
+    "source": "View Diff for ${…}",
+    "pattern": "^View\\ Diff\\ for\\ ([\\s\\S]*?)$",
+    "target": "查看 ${1} 的差异",
+    "fixed": 14
+  },
+  {
+    "id": 131,
+    "source": "Cost summary: ${…}",
+    "pattern": "^Cost\\ summary:\\ ([\\s\\S]*?)$",
+    "target": "费用摘要：${1}",
+    "fixed": 14
+  },
+  {
+    "id": 148,
+    "source": "Unfold lines ${…}-${…}",
+    "pattern": "^Unfold\\ lines\\ ([\\s\\S]*?)\\-([\\s\\S]*?)$",
+    "target": "展开第 ${1}–${2} 行",
+    "fixed": 14
+  },
+  {
+    "id": 150,
+    "source": "Edit comment: ${…}",
+    "pattern": "^Edit\\ comment:\\ ([\\s\\S]*?)$",
+    "target": "编辑评论：${1}",
+    "fixed": 14
+  },
+  {
+    "id": 260,
+    "source": "${…} (unavailable)",
+    "pattern": "^([\\s\\S]*?)\\ \\(unavailable\\)$",
+    "target": "${1}（不可用）",
+    "fixed": 14
+  },
+  {
+    "id": 275,
+    "source": "Enter ${…} name...",
+    "pattern": "^Enter\\ ([\\s\\S]*?)\\ name\\.\\.\\.$",
+    "target": "输入 ${1} 名称…",
+    "fixed": 14
+  },
+  {
+    "id": 291,
+    "source": "Committed to ${…}.",
+    "pattern": "^Committed\\ to\\ ([\\s\\S]*?)\\.$",
+    "target": "已提交到 ${1}。",
+    "fixed": 14
+  },
+  {
+    "id": "swarm",
+    "source": "Swarm start · ${…}",
+    "pattern": "^Swarm\\ start\\ ·\\ ([\\s\\S]*?)$",
+    "target": "智能体群开始 · ${1}",
+    "fixed": 14
+  },
+  {
+    "id": "swarm",
+    "source": "${…} · unavailable",
+    "pattern": "^([\\s\\S]*?)\\ ·\\ unavailable$",
+    "target": "${1} · 不可用",
+    "fixed": 14
+  },
+  {
+    "id": "swarm",
+    "source": "Shared ${…} board ${…}",
+    "pattern": "^Shared\\ ([\\s\\S]*?)\\ board\\ ([\\s\\S]*?)$",
+    "target": "共享 ${1} 看板 ${2}",
+    "fixed": 14
+  },
+  {
+    "id": "swarm",
+    "source": "@${…} hit an error",
+    "pattern": "^@([\\s\\S]*?)\\ hit\\ an\\ error$",
+    "target": "@${1} 遇到错误",
+    "fixed": 14
+  },
+  {
+    "id": 60,
+    "source": "${…} tool${…} enabled",
+    "pattern": "^([\\s\\S]*?)\\ tool([\\s\\S]*?)\\ enabled$",
+    "target": "已启用 ${1} 个工具",
+    "fixed": 13
+  },
+  {
+    "id": 92,
+    "source": "${…} hidden hosts",
+    "pattern": "^([\\s\\S]*?)\\ hidden\\ hosts$",
+    "target": "${1} 个隐藏主机",
+    "fixed": 13
+  },
+  {
+    "id": 95,
+    "source": "Connected to ${…}",
+    "pattern": "^Connected\\ to\\ ([\\s\\S]*?)$",
+    "target": "已连接到 ${1}",
+    "fixed": 13
+  },
+  {
+    "id": 110,
+    "source": "Conversation ${…}",
+    "pattern": "^Conversation\\ ([\\s\\S]*?)$",
+    "target": "对话 ${1}",
+    "fixed": 13
+  },
+  {
+    "id": 122,
+    "source": "Message from ${…}",
+    "pattern": "^Message\\ from\\ ([\\s\\S]*?)$",
+    "target": "来自 ${1} 的消息",
+    "fixed": 13
+  },
+  {
+    "id": 125,
+    "source": "App view for ${…}",
+    "pattern": "^App\\ view\\ for\\ ([\\s\\S]*?)$",
+    "target": "${1} 的应用视图",
+    "fixed": 13
+  },
+  {
+    "id": 140,
+    "source": "Restarted \"${…}\".",
+    "pattern": "^Restarted\\ \"([\\s\\S]*?)\"\\.$",
+    "target": "已重启“${1}”。",
+    "fixed": 13
+  },
+  {
+    "id": 164,
+    "source": "No ${…} found for",
+    "pattern": "^No\\ ([\\s\\S]*?)\\ found\\ for$",
+    "target": "未找到 ${1}，搜索条件：",
+    "fixed": 13
+  },
+  {
+    "id": 191,
+    "source": "Question ${…} of ${…}",
+    "pattern": "^Question\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)$",
+    "target": "问题 ${1}/${2}",
+    "fixed": 13
+  },
+  {
+    "id": 205,
+    "source": "Environment: ${…}",
+    "pattern": "^Environment:\\ ([\\s\\S]*?)$",
+    "target": "环境：${1}",
+    "fixed": 13
+  },
+  {
+    "id": 209,
+    "source": "Voice Speed, ${…}",
+    "pattern": "^Voice\\ Speed,\\ ([\\s\\S]*?)$",
+    "target": "语速，${1}",
+    "fixed": 13
+  },
+  {
+    "id": 210,
+    "source": "Voice speed, ${…}",
+    "pattern": "^Voice\\ speed,\\ ([\\s\\S]*?)$",
+    "target": "语速，${1}",
+    "fixed": 13
+  },
+  {
+    "id": 216,
+    "source": "Select ${…} Theme",
+    "pattern": "^Select\\ ([\\s\\S]*?)\\ Theme$",
+    "target": "选择 ${1} 主题",
+    "fixed": 13
+  },
+  {
+    "id": 285,
+    "source": "${…} color picker",
+    "pattern": "^([\\s\\S]*?)\\ color\\ picker$",
+    "target": "${1} 颜色选择器",
+    "fixed": 13
+  },
+  {
+    "id": "swarm",
+    "source": "Everyone in #${…}",
+    "pattern": "^Everyone\\ in\\ \\#([\\s\\S]*?)$",
+    "target": "#${1} 中的所有成员",
+    "fixed": 13
+  },
+  {
+    "id": "swarm",
+    "source": "${…} graph replay",
+    "pattern": "^([\\s\\S]*?)\\ graph\\ replay$",
+    "target": "${1} 关系图回放",
+    "fixed": 13
+  },
+  {
+    "id": "swarm",
+    "source": "${…} · connecting",
+    "pattern": "^([\\s\\S]*?)\\ ·\\ connecting$",
+    "target": "${1} · 正在连接",
+    "fixed": 13
+  },
+  {
+    "id": "swarm",
+    "source": "@${…} looks stuck",
+    "pattern": "^@([\\s\\S]*?)\\ looks\\ stuck$",
+    "target": "@${1} 可能已卡住",
+    "fixed": 13
+  },
+  {
+    "id": "swarm",
+    "source": "Working for @${…}",
+    "pattern": "^Working\\ for\\ @([\\s\\S]*?)$",
+    "target": "正在为 @${1} 工作",
+    "fixed": 13
+  },
+  {
+    "id": 53,
+    "source": "${…}, voice ${…} of ${…}",
+    "pattern": "^([\\s\\S]*?),\\ voice\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)$",
+    "target": "${1}，声音 ${2}/${3}",
+    "fixed": 12
+  },
+  {
+    "id": 108,
+    "source": "Go to slide ${…}",
+    "pattern": "^Go\\ to\\ slide\\ ([\\s\\S]*?)$",
+    "target": "前往幻灯片 ${1}",
+    "fixed": 12
+  },
+  {
+    "id": 113,
+    "source": "Error while ${…}",
+    "pattern": "^Error\\ while\\ ([\\s\\S]*?)$",
+    "target": "执行 ${1} 时出错",
+    "fixed": 12
+  },
+  {
+    "id": 149,
+    "source": "Fold lines ${…}-${…}",
+    "pattern": "^Fold\\ lines\\ ([\\s\\S]*?)\\-([\\s\\S]*?)$",
+    "target": "折叠第 ${1}–${2} 行",
+    "fixed": 12
+  },
+  {
+    "id": 186,
+    "source": "Forked from ${…}",
+    "pattern": "^Forked\\ from\\ ([\\s\\S]*?)$",
+    "target": "分支来源：${1}",
+    "fixed": 12
+  },
+  {
+    "id": 188,
+    "source": "No matching ${…}",
+    "pattern": "^No\\ matching\\ ([\\s\\S]*?)$",
+    "target": "没有匹配的 ${1}",
+    "fixed": 12
+  },
+  {
+    "id": 201,
+    "source": "Detached at ${…}",
+    "pattern": "^Detached\\ at\\ ([\\s\\S]*?)$",
+    "target": "分离于 ${1}",
+    "fixed": 12
+  },
+  {
+    "id": 208,
+    "source": "${…}. Switch mic",
+    "pattern": "^([\\s\\S]*?)\\.\\ Switch\\ mic$",
+    "target": "${1}。切换麦克风",
+    "fixed": 12
+  },
+  {
+    "id": 214,
+    "source": "Welcome to ${…}!",
+    "pattern": "^Welcome\\ to\\ ([\\s\\S]*?)!$",
+    "target": "欢迎使用 ${1}！",
+    "fixed": 12
+  },
+  {
+    "id": 235,
+    "source": "Details for ${…}",
+    "pattern": "^Details\\ for\\ ([\\s\\S]*?)$",
+    "target": "${1} 的详情",
+    "fixed": 12
+  },
+  {
+    "id": 237,
+    "source": "See more in ${…}",
+    "pattern": "^See\\ more\\ in\\ ([\\s\\S]*?)$",
+    "target": "在 ${1} 中查看更多",
+    "fixed": 12
+  },
+  {
+    "id": 238,
+    "source": "See less in ${…}",
+    "pattern": "^See\\ less\\ in\\ ([\\s\\S]*?)$",
+    "target": "在 ${1} 中收起",
+    "fixed": 12
+  },
+  {
+    "id": 270,
+    "source": "Running for ${…}",
+    "pattern": "^Running\\ for\\ ([\\s\\S]*?)$",
+    "target": "已运行 ${1}",
+    "fixed": 12
+  },
+  {
+    "id": "swarm",
+    "source": "Exported ${…} (${…})",
+    "pattern": "^Exported\\ ([\\s\\S]*?)\\ \\(([\\s\\S]*?)\\)$",
+    "target": "已导出 ${1}（${2}）",
+    "fixed": 12
+  },
+  {
+    "id": "swarm",
+    "source": "Tell it “${…} …”",
+    "pattern": "^Tell\\ it\\ “([\\s\\S]*?)\\ …”$",
+    "target": "告诉它“${1} …”",
+    "fixed": 12
+  },
+  {
+    "id": "swarm",
+    "source": "Waiting on @${…}",
+    "pattern": "^Waiting\\ on\\ @([\\s\\S]*?)$",
+    "target": "正在等待 @${1}",
+    "fixed": 12
+  },
+  {
+    "id": "swarm",
+    "source": "${…} thread${…} open",
+    "pattern": "^([\\s\\S]*?)\\ thread([\\s\\S]*?)\\ open$",
+    "target": "${1} 条进行中的任务线",
+    "fixed": 12
+  },
+  {
+    "id": 6,
+    "source": "Open ${…} skill",
+    "pattern": "^Open\\ ([\\s\\S]*?)\\ skill$",
+    "target": "打开 ${1} 技能",
+    "fixed": 11
+  },
+  {
+    "id": 28,
+    "source": "Your Plan: ${…}",
+    "pattern": "^Your\\ Plan:\\ ([\\s\\S]*?)$",
+    "target": "你的套餐：${1}",
+    "fixed": 11
+  },
+  {
+    "id": 62,
+    "source": "${…} ${…} tool for ${…}",
+    "pattern": "^([\\s\\S]*?)\\ ([\\s\\S]*?)\\ tool\\ for\\ ([\\s\\S]*?)$",
+    "target": "${3} 的 ${2} 工具：${1}",
+    "fixed": 11
+  },
+  {
+    "id": 135,
+    "source": "Enabled \"${…}\".",
+    "pattern": "^Enabled\\ \"([\\s\\S]*?)\"\\.$",
+    "target": "已启用“${1}”。",
+    "fixed": 11
+  },
+  {
+    "id": 137,
+    "source": "Started \"${…}\".",
+    "pattern": "^Started\\ \"([\\s\\S]*?)\"\\.$",
+    "target": "已启动“${1}”。",
+    "fixed": 11
+  },
+  {
+    "id": 155,
+    "source": "Send all (${…})",
+    "pattern": "^Send\\ all\\ \\(([\\s\\S]*?)\\)$",
+    "target": "全部发送（${1}）",
+    "fixed": 11
+  },
+  {
+    "id": 162,
+    "source": "Sign in to ${…}",
+    "pattern": "^Sign\\ in\\ to\\ ([\\s\\S]*?)$",
+    "target": "登录 ${1}",
+    "fixed": 11
+  },
+  {
+    "id": 163,
+    "source": "Loading ${…}...",
+    "pattern": "^Loading\\ ([\\s\\S]*?)\\.\\.\\.$",
+    "target": "正在加载 ${1}…",
+    "fixed": 11
+  },
+  {
+    "id": 170,
+    "source": "Disconnect ${…}",
+    "pattern": "^Disconnect\\ ([\\s\\S]*?)$",
+    "target": "断开 ${1}",
+    "fixed": 11
+  },
+  {
+    "id": 217,
+    "source": "Add bundle ${…}",
+    "pattern": "^Add\\ bundle\\ ([\\s\\S]*?)$",
+    "target": "添加套装 ${1}",
+    "fixed": 11
+  },
+  {
+    "id": 221,
+    "source": "Deleted \"${…}\".",
+    "pattern": "^Deleted\\ \"([\\s\\S]*?)\"\\.$",
+    "target": "已删除“${1}”。",
+    "fixed": 11
+  },
+  {
+    "id": 236,
+    "source": "Plugins in ${…}",
+    "pattern": "^Plugins\\ in\\ ([\\s\\S]*?)$",
+    "target": "${1} 中的插件",
+    "fixed": 11
+  },
+  {
+    "id": 266,
+    "source": "${…} CEL values",
+    "pattern": "^([\\s\\S]*?)\\ CEL\\ values$",
+    "target": "${1} CEL 值",
+    "fixed": 11
+  },
+  {
+    "id": 290,
+    "source": "Go to page ${…}",
+    "pattern": "^Go\\ to\\ page\\ ([\\s\\S]*?)$",
+    "target": "前往第 ${1} 页",
+    "fixed": 11
+  },
+  {
+    "id": 296,
+    "source": "Pushed to ${…}.",
+    "pattern": "^Pushed\\ to\\ ([\\s\\S]*?)\\.$",
+    "target": "已推送到 ${1}。",
+    "fixed": 11
+  },
+  {
+    "id": "swarm",
+    "source": "created by ${…}",
+    "pattern": "^created\\ by\\ ([\\s\\S]*?)$",
+    "target": "创建者：${1}",
+    "fixed": 11
+  },
+  {
+    "id": "swarm",
+    "source": "Exporting ${…}…",
+    "pattern": "^Exporting\\ ([\\s\\S]*?)…$",
+    "target": "正在导出 ${1}…",
+    "fixed": 11
+  },
+  {
+    "id": "swarm",
+    "source": "Rendering ${…}…",
+    "pattern": "^Rendering\\ ([\\s\\S]*?)…$",
+    "target": "正在渲染 ${1}…",
+    "fixed": 11
+  },
+  {
+    "id": "swarm",
+    "source": "Exporting ${…}%",
+    "pattern": "^Exporting\\ ([\\s\\S]*?)%$",
+    "target": "正在导出 ${1}%",
+    "fixed": 11
+  },
+  {
+    "id": "swarm",
+    "source": "Waiting on ${…}",
+    "pattern": "^Waiting\\ on\\ ([\\s\\S]*?)$",
+    "target": "正在等待 ${1}",
+    "fixed": 11
+  },
+  {
+    "id": "swarm",
+    "source": "${…} · ${…} machine${…}",
+    "pattern": "^([\\s\\S]*?)\\ ·\\ ([\\s\\S]*?)\\ machine([\\s\\S]*?)$",
+    "target": "${1} · ${2} 台机器",
+    "fixed": 11
+  },
+  {
+    "id": 4,
+    "source": "${…} (Default)",
+    "pattern": "^([\\s\\S]*?)\\ \\(Default\\)$",
+    "target": "${1}（默认）",
+    "fixed": 10
+  },
+  {
+    "id": 66,
+    "source": "Label for ${…}",
+    "pattern": "^Label\\ for\\ ([\\s\\S]*?)$",
+    "target": "${1} 的标签",
+    "fixed": 10
+  },
+  {
+    "id": 81,
+    "source": "Edit ${…} name",
+    "pattern": "^Edit\\ ([\\s\\S]*?)\\ name$",
+    "target": "编辑 ${1} 名称",
+    "fixed": 10
+  },
+  {
+    "id": 129,
+    "source": "${…} terminal:",
+    "pattern": "^([\\s\\S]*?)\\ terminal:$",
+    "target": "${1} 终端：",
+    "fixed": 10
+  },
+  {
+    "id": 151,
+    "source": "See all (${…})",
+    "pattern": "^See\\ all\\ \\(([\\s\\S]*?)\\)$",
+    "target": "查看全部（${1}）",
+    "fixed": 10
+  },
+  {
+    "id": 160,
+    "source": "Configure ${…}",
+    "pattern": "^Configure\\ ([\\s\\S]*?)$",
+    "target": "配置 ${1}",
+    "fixed": 10
+  },
+  {
+    "id": 169,
+    "source": "Reconnect ${…}",
+    "pattern": "^Reconnect\\ ([\\s\\S]*?)$",
+    "target": "重新连接 ${1}",
+    "fixed": 10
+  },
+  {
+    "id": 189,
+    "source": "No remote ${…}",
+    "pattern": "^No\\ remote\\ ([\\s\\S]*?)$",
+    "target": "没有远程 ${1}",
+    "fixed": 10
+  },
+  {
+    "id": 212,
+    "source": "Send now: ${…}",
+    "pattern": "^Send\\ now:\\ ([\\s\\S]*?)$",
+    "target": "立即发送：${1}",
+    "fixed": 10
+  },
+  {
+    "id": 226,
+    "source": "See ${…} more ${…}",
+    "pattern": "^See\\ ([\\s\\S]*?)\\ more\\ ([\\s\\S]*?)$",
+    "target": "再查看 ${1} 个${2}",
+    "fixed": 10
+  },
+  {
+    "id": 254,
+    "source": "${…}. Show in ${…}",
+    "pattern": "^([\\s\\S]*?)\\.\\ Show\\ in\\ ([\\s\\S]*?)$",
+    "target": "${1}。在 ${2} 中显示",
+    "fixed": 10
+  },
+  {
+    "id": "swarm",
+    "source": "Go to #${…} (${…})",
+    "pattern": "^Go\\ to\\ \\#([\\s\\S]*?)\\ \\(([\\s\\S]*?)\\)$",
+    "target": "前往 #${1}（${2}）",
+    "fixed": 10
+  },
+  {
+    "id": "swarm",
+    "source": "· updated ${…}",
+    "pattern": "^·\\ updated\\ ([\\s\\S]*?)$",
+    "target": "· 更新于 ${1}",
+    "fixed": 10
+  },
+  {
+    "id": "swarm",
+    "source": "${…} in review",
+    "pattern": "^([\\s\\S]*?)\\ in\\ review$",
+    "target": "${1} 项审核中",
+    "fixed": 10
+  },
+  {
+    "id": "swarm",
+    "source": "Up next · ${…}",
+    "pattern": "^Up\\ next\\ ·\\ ([\\s\\S]*?)$",
+    "target": "接下来 · ${1}",
+    "fixed": 10
+  },
+  {
+    "id": 48,
+    "source": "${…}: ${…} tokens",
+    "pattern": "^([\\s\\S]*?):\\ ([\\s\\S]*?)\\ tokens$",
+    "target": "${1}：${2} 词元",
+    "fixed": 9
+  },
+  {
+    "id": 64,
+    "source": "${…} accounts",
+    "pattern": "^([\\s\\S]*?)\\ accounts$",
+    "target": "${1} 个账号",
+    "fixed": 9
+  },
+  {
+    "id": 68,
+    "source": "${…} (Remote)",
+    "pattern": "^([\\s\\S]*?)\\ \\(Remote\\)$",
+    "target": "${1}（远程）",
+    "fixed": 9
+  },
+  {
+    "id": 70,
+    "source": "More for ${…}",
+    "pattern": "^More\\ for\\ ([\\s\\S]*?)$",
+    "target": "${1} 的更多选项",
+    "fixed": 9
+  },
+  {
+    "id": 85,
+    "source": "Open ${…}, ${…}. ${…}",
+    "pattern": "^Open\\ ([\\s\\S]*?),\\ ([\\s\\S]*?)\\.\\ ([\\s\\S]*?)$",
+    "target": "打开 ${1}，${2}。${3}",
+    "fixed": 9
+  },
+  {
+    "id": 115,
+    "source": "${…} comments",
+    "pattern": "^([\\s\\S]*?)\\ comments$",
+    "target": "${1} 条评论",
+    "fixed": 9
+  },
+  {
+    "id": 156,
+    "source": "${…} ${…} changed",
+    "pattern": "^(\\d+) (files?) changed$",
+    "target": "${1} 个文件已更改",
+    "fixed": 9
+  },
+  {
+    "id": 227,
+    "source": "See ${…} more",
+    "pattern": "^See\\ ([\\s\\S]*?)\\ more$",
+    "target": "再查看 ${1} 项",
+    "fixed": 9
+  },
+  {
+    "id": 228,
+    "source": "See more ${…}",
+    "pattern": "^See\\ more\\ ([\\s\\S]*?)$",
+    "target": "查看更多${1}",
+    "fixed": 9
+  },
+  {
+    "id": 234,
+    "source": "Blocked: ${…}",
+    "pattern": "^Blocked:\\ ([\\s\\S]*?)$",
+    "target": "已受阻：${1}",
+    "fixed": 9
+  },
+  {
+    "id": 246,
+    "source": "Turn ${…} of ${…}",
+    "pattern": "^Turn\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)$",
+    "target": "第 ${1}/${2} 轮",
+    "fixed": 9
+  },
+  {
+    "id": 250,
+    "source": "${…} archived",
+    "pattern": "^([\\s\\S]*?)\\ archived$",
+    "target": "${1} 已归档",
+    "fixed": 9
+  },
+  {
+    "id": 261,
+    "source": "${…} (latest)",
+    "pattern": "^([\\s\\S]*?)\\ \\(latest\\)$",
+    "target": "${1}（最新）",
+    "fixed": 9
+  },
+  {
+    "id": 279,
+    "source": "Step ${…} of ${…}",
+    "pattern": "^Step\\ ([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)$",
+    "target": "步骤 ${1}/${2}",
+    "fixed": 9
+  },
+  {
+    "id": 281,
+    "source": "See [${…}](${…}).",
+    "pattern": "^See\\ \\[([\\s\\S]*?)\\]\\(([\\s\\S]*?)\\)\\.$",
+    "target": "参见 [${1}](${2})。",
+    "fixed": 9
+  },
+  {
+    "id": "swarm",
+    "source": "Download ${…}",
+    "pattern": "^Download\\ ([\\s\\S]*?)$",
+    "target": "下载 ${1}",
+    "fixed": 9
+  },
+  {
+    "id": "swarm",
+    "source": "${…} need${…} you",
+    "pattern": "^([\\s\\S]*?)\\ need([\\s\\S]*?)\\ you$",
+    "target": "${1} 项需要你处理",
+    "fixed": 9
+  },
+  {
+    "id": "swarm",
+    "source": "${…} of ${…} done",
+    "pattern": "^([\\s\\S]*?)\\ of\\ ([\\s\\S]*?)\\ done$",
+    "target": "已完成 ${1}/${2}",
+    "fixed": 9
+  },
+  {
+    "id": 1,
+    "source": "${…} seconds",
+    "pattern": "^([\\s\\S]*?)\\ seconds$",
+    "target": "${1} 秒",
+    "fixed": 8
+  },
+  {
+    "id": 5,
+    "source": "Open in ${…}",
+    "pattern": "^Open\\ in\\ ([\\s\\S]*?)$",
+    "target": "在 ${1} 中打开",
+    "fixed": 8
+  },
+  {
+    "id": 72,
+    "source": "Connect ${…}",
+    "pattern": "^Connect\\ ([\\s\\S]*?)$",
+    "target": "连接 ${1}",
+    "fixed": 8
+  },
+  {
+    "id": 83,
+    "source": "Version ${…}",
+    "pattern": "^Version\\ ([\\s\\S]*?)$",
+    "target": "版本 ${1}",
+    "fixed": 8
+  },
+  {
+    "id": 118,
+    "source": "Continue${…}",
+    "pattern": "^Continue([\\s\\S]*?)$",
+    "target": "继续${1}",
+    "fixed": 8
+  },
+  {
+    "id": 157,
+    "source": "Install ${…}",
+    "pattern": "^Install\\ ([\\s\\S]*?)$",
+    "target": "安装 ${1}",
+    "fixed": 8
+  },
+  {
+    "id": 174,
+    "source": "${…} / ${…} rows",
+    "pattern": "^([\\s\\S]*?)\\ /\\ ([\\s\\S]*?)\\ rows$",
+    "target": "${1} / ${2} 行",
+    "fixed": 8
+  },
+  {
+    "id": 223,
+    "source": "Run ${…} now",
+    "pattern": "^Run\\ ([\\s\\S]*?)\\ now$",
+    "target": "立即运行 ${1}",
+    "fixed": 8
+  },
+  {
+    "id": 252,
+    "source": "${…} deleted",
+    "pattern": "^([\\s\\S]*?)\\ deleted$",
+    "target": "${1} 已删除",
+    "fixed": 8
+  },
+  {
+    "id": 271,
+    "source": "Restart ${…}",
+    "pattern": "^Restart\\ ([\\s\\S]*?)$",
+    "target": "重启 ${1}",
+    "fixed": 8
+  },
+  {
+    "id": "swarm",
+    "source": "paused: ${…}",
+    "pattern": "^paused:\\ ([\\s\\S]*?)$",
+    "target": "已暂停：${1}",
+    "fixed": 8
+  },
+  {
+    "id": "swarm",
+    "source": "Runs on ${…}",
+    "pattern": "^Runs\\ on\\ ([\\s\\S]*?)$",
+    "target": "运行于 ${1}",
+    "fixed": 8
+  },
+  {
+    "id": 7,
+    "source": "Source ${…}",
+    "pattern": "^Source\\ ([\\s\\S]*?)$",
+    "target": "来源 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 20,
+    "source": "Cancel ${…}",
+    "pattern": "^Cancel\\ ([\\s\\S]*?)$",
+    "target": "取消 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 51,
+    "source": "Toggle ${…}",
+    "pattern": "^Toggle\\ ([\\s\\S]*?)$",
+    "target": "切换 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 74,
+    "source": "Delete ${…}",
+    "pattern": "^Delete\\ ([\\s\\S]*?)$",
+    "target": "删除 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 87,
+    "source": "Open ${…}, ${…}",
+    "pattern": "^Open\\ ([\\s\\S]*?),\\ ([\\s\\S]*?)$",
+    "target": "打开 ${1}，${2}",
+    "fixed": 7
+  },
+  {
+    "id": 98,
+    "source": "${…} Failed",
+    "pattern": "^([\\s\\S]*?)\\ Failed$",
+    "target": "${1} 失败",
+    "fixed": 7
+  },
+  {
+    "id": 130,
+    "source": "(${…} step${…})",
+    "pattern": "^\\(([\\s\\S]*?)\\ step([\\s\\S]*?)\\)$",
+    "target": "（${1} 个步骤）",
+    "fixed": 7
+  },
+  {
+    "id": 132,
+    "source": "Set up ${…}",
+    "pattern": "^Set\\ up\\ ([\\s\\S]*?)$",
+    "target": "设置 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 154,
+    "source": "${…}. ${…} plan",
+    "pattern": "^([\\s\\S]*?)\\.\\ ([\\s\\S]*?)\\ plan$",
+    "target": "${1}。${2} 计划",
+    "fixed": 7
+  },
+  {
+    "id": 173,
+    "source": "${…}, error",
+    "pattern": "^([\\s\\S]*?),\\ error$",
+    "target": "${1}，错误",
+    "fixed": 7
+  },
+  {
+    "id": 179,
+    "source": "${…} failed",
+    "pattern": "^([\\s\\S]*?)\\ failed$",
+    "target": "${1} 失败",
+    "fixed": 7
+  },
+  {
+    "id": 180,
+    "source": "${…} header",
+    "pattern": "^([\\s\\S]*?)\\ header$",
+    "target": "${1} 页眉",
+    "fixed": 7
+  },
+  {
+    "id": 204,
+    "source": "Remove ${…}",
+    "pattern": "^Remove\\ ([\\s\\S]*?)$",
+    "target": "移除 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 224,
+    "source": "Enable ${…}",
+    "pattern": "^Enable\\ ([\\s\\S]*?)$",
+    "target": "启用 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 232,
+    "source": "Adding ${…}",
+    "pattern": "^Adding\\ ([\\s\\S]*?)$",
+    "target": "正在添加 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 249,
+    "source": "Error: ${…}",
+    "pattern": "^Error:\\ ([\\s\\S]*?)$",
+    "target": "错误：${1}",
+    "fixed": 7
+  },
+  {
+    "id": 274,
+    "source": "Resume ${…}",
+    "pattern": "^Resume\\ ([\\s\\S]*?)$",
+    "target": "恢复 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": 280,
+    "source": "Create ${…}",
+    "pattern": "^Create\\ ([\\s\\S]*?)$",
+    "target": "创建 ${1}",
+    "fixed": 7
+  },
+  {
+    "id": "swarm",
+    "source": "Go to #${…}",
+    "pattern": "^Go\\ to\\ \\#([\\s\\S]*?)$",
+    "target": "前往 #${1}",
+    "fixed": 7
+  },
+  {
+    "id": "swarm",
+    "source": "error: ${…}",
+    "pattern": "^error:\\ ([\\s\\S]*?)$",
+    "target": "错误：${1}",
+    "fixed": 7
+  },
+  {
+    "id": "swarm",
+    "source": "${…} active",
+    "pattern": "^([\\s\\S]*?)\\ active$",
+    "target": "${1} 个活跃成员",
+    "fixed": 7
+  },
+  {
+    "id": 41,
+    "source": "Stop ${…}?",
+    "pattern": "^Stop\\ ([\\s\\S]*?)\\?$",
+    "target": "停止 ${1}？",
+    "fixed": 6
+  },
+  {
+    "id": 50,
+    "source": "${…} tools",
+    "pattern": "^([\\s\\S]*?)\\ tools$",
+    "target": "${1} 个工具",
+    "fixed": 6
+  },
+  {
+    "id": 71,
+    "source": "Add (${…})",
+    "pattern": "^Add\\ \\(([\\s\\S]*?)\\)$",
+    "target": "添加（${1}）",
+    "fixed": 6
+  },
+  {
+    "id": 116,
+    "source": "View ${…} ${…}",
+    "pattern": "^View\\ ([\\s\\S]*?)\\ ([\\s\\S]*?)$",
+    "target": "查看 ${1} ${2}",
+    "fixed": 6
+  },
+  {
+    "id": 117,
+    "source": "Submit${…}",
+    "pattern": "^Submit([\\s\\S]*?)$",
+    "target": "提交${1}",
+    "fixed": 6
+  },
+  {
+    "id": 128,
+    "source": "Chunk ${…}",
+    "pattern": "^Chunk\\ ([\\s\\S]*?)$",
+    "target": "片段 ${1}",
+    "fixed": 6
+  },
+  {
+    "id": 142,
+    "source": "+${…} more",
+    "pattern": "^\\+([\\s\\S]*?)\\ more$",
+    "target": "另有 ${1} 项",
+    "fixed": 6
+  },
+  {
+    "id": 182,
+    "source": "Close ${…}",
+    "pattern": "^Close\\ ([\\s\\S]*?)$",
+    "target": "关闭 ${1}",
+    "fixed": 6
+  },
+  {
+    "id": 257,
+    "source": "Unpin ${…}",
+    "pattern": "^Unpin\\ ([\\s\\S]*?)$",
+    "target": "取消置顶 ${1}",
+    "fixed": 6
+  },
+  {
+    "id": 259,
+    "source": "Keep: ${…}",
+    "pattern": "^Keep:\\ ([\\s\\S]*?)$",
+    "target": "保留：${1}",
+    "fixed": 6
+  },
+  {
+    "id": 268,
+    "source": "See ${…}: ${…}",
+    "pattern": "^See\\ ([\\s\\S]*?):\\ ([\\s\\S]*?)$",
+    "target": "查看 ${1}：${2}",
+    "fixed": 6
+  },
+  {
+    "id": 273,
+    "source": "Pause ${…}",
+    "pattern": "^Pause\\ ([\\s\\S]*?)$",
+    "target": "暂停 ${1}",
+    "fixed": 6
+  },
+  {
+    "id": "swarm",
+    "source": "read #${…}",
+    "pattern": "^read\\ \\#([\\s\\S]*?)$",
+    "target": "已读至 #${1}",
+    "fixed": 6
+  },
+  {
+    "id": "swarm",
+    "source": "${…} stuck",
+    "pattern": "^([\\s\\S]*?)\\ stuck$",
+    "target": "${1} 项卡住",
+    "fixed": 6
+  },
+  {
+    "id": "swarm",
+    "source": "${…}/${…} done",
+    "pattern": "^([\\s\\S]*?)/([\\s\\S]*?)\\ done$",
+    "target": "已完成 ${1}/${2}",
+    "fixed": 6
+  },
+  {
+    "id": "swarm",
+    "source": "${…} frame${…}",
+    "pattern": "^(\\d+) frame(s?)$",
+    "target": "${1} 帧",
+    "fixed": 6
+  },
+  {
+    "id": 17,
+    "source": "Open ${…}",
+    "pattern": "^Open\\ ([\\s\\S]*?)$",
+    "target": "打开 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": 42,
+    "source": "Stop ${…}",
+    "pattern": "^Stop\\ ([\\s\\S]*?)$",
+    "target": "停止 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": 82,
+    "source": "this ${…}",
+    "pattern": "^this\\ ([\\s\\S]*?)$",
+    "target": "此 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": 143,
+    "source": "Copy ${…}",
+    "pattern": "^Copy\\ ([\\s\\S]*?)$",
+    "target": "复制 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": 171,
+    "source": "Rule ${…}",
+    "pattern": "^Rule\\ ([\\s\\S]*?)$",
+    "target": "规则 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": 175,
+    "source": "${…} rows",
+    "pattern": "^([\\s\\S]*?)\\ rows$",
+    "target": "${1} 行",
+    "fixed": 5
+  },
+  {
+    "id": 185,
+    "source": "${…} Name",
+    "pattern": "^([\\s\\S]*?)\\ Name$",
+    "target": "${1} 名称",
+    "fixed": 5
+  },
+  {
+    "id": 211,
+    "source": "View ${…}",
+    "pattern": "^View\\ ([\\s\\S]*?)$",
+    "target": "查看 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": 244,
+    "source": "Turn ${…}",
+    "pattern": "^Turn (\\d+)$",
+    "target": "轮次 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": 283,
+    "source": "Line ${…}",
+    "pattern": "^Line\\ ([\\s\\S]*?)$",
+    "target": "折线图 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": "swarm",
+    "source": "From ${…}",
+    "pattern": "^From\\ ([\\s\\S]*?)$",
+    "target": "发件人：${1}",
+    "fixed": 5
+  },
+  {
+    "id": "swarm",
+    "source": "over ${…}",
+    "pattern": "^over\\ ([\\s\\S]*?)$",
+    "target": "历时 ${1}",
+    "fixed": 5
+  },
+  {
+    "id": "swarm",
+    "source": "${…} done",
+    "pattern": "^([\\s\\S]*?)\\ done$",
+    "target": "${1} 项已完成",
+    "fixed": 5
+  },
+  {
+    "id": "swarm",
+    "source": "${…} post${…}",
+    "pattern": "^(\\d+) post(s?)$",
+    "target": "${1} 条消息",
+    "fixed": 5
+  },
+  {
+    "id": 181,
+    "source": "${…} tab",
+    "pattern": "^([\\s\\S]*?)\\ tab$",
+    "target": "${1} 标签页",
+    "fixed": 4
+  },
+  {
+    "id": 233,
+    "source": "Add ${…}",
+    "pattern": "^Add\\ ([\\s\\S]*?)$",
+    "target": "添加 ${1}",
+    "fixed": 4
+  },
+  {
+    "id": 278,
+    "source": "New ${…}",
+    "pattern": "^New\\ ([\\s\\S]*?)$",
+    "target": "新建 ${1}",
+    "fixed": 4
+  },
+  {
+    "id": 282,
+    "source": "Bar ${…}",
+    "pattern": "^Bar\\ ([\\s\\S]*?)$",
+    "target": "柱状图 ${1}",
+    "fixed": 4
+  },
+  {
+    "id": "swarm",
+    "source": "${…} ago",
+    "pattern": "^([\\s\\S]*?)\\ ago$",
+    "target": "${1}前",
+    "fixed": 4
+  },
+  {
+    "id": "swarm",
+    "source": "${…} of ${…}",
+    "pattern": "^(\\d+) of (\\d+)$",
+    "target": "${1}/${2}",
+    "fixed": 4
+  },
+  {
+    "id": "swarm",
+    "source": "${…} bee${…}",
+    "pattern": "^(\\d+) bee(s?)$",
+    "target": "${1} 个执行智能体",
+    "fixed": 4
+  },
+  {
+    "id": 215,
+    "source": "in ${…}",
+    "pattern": "^in\\ ([\\s\\S]*?)$",
+    "target": "在 ${1}",
+    "fixed": 3
+  },
+  {
+    "id": 272,
+    "source": "Up ${…}",
+    "pattern": "^Up\\ ([\\s\\S]*?)$",
+    "target": "已运行 ${1}",
+    "fixed": 3
+  },
+  {
+    "id": "swarm",
+    "source": "To ${…}",
+    "pattern": "^To\\ ([\\s\\S]*?)$",
+    "target": "接收者：${1}",
+    "fixed": 3
+  }
+]

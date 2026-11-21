@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+staged/
+*.app/
+*.zip
+*.log
+cleanup-record.json
+*verification-*.json
+audit/swarm-translated-test.html
