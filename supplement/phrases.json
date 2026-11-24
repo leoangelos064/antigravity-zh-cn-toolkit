@@ -3229,5 +3229,6 @@
   "Queued Messages": "后续消息的发送方式",
   "Configure when follow-up messages are sent.": "选择何时发送你追加的消息。",
   "Queue": "加入队列",
-  "Enter Queues after the turn": "按 Enter 将消息加入队列，当前轮次结束后发送"
+  "Enter Queues after the turn": "按 Enter 将消息加入队列，当前轮次结束后发送",
+  "Runs on this machine": "在本机运行"
 }

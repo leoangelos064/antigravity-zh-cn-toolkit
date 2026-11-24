@@ -63,12 +63,30 @@ menu = menu.replace('      Menu.__isTranslated = true;', '''      const original
       };
       Menu.__isTranslated = true;''', 1)
 (root / 'menu-injection.js').write_text(menu)
-app = root / 'staged/Antigravity.app'
+app = Path(os.environ.get('AGY_DESKTOP_OUTPUT', root / 'staged/Antigravity.app'))
 app.parent.mkdir(exist_ok=True)
 assert not app.exists(), 'Do not overwrite an existing staged application'
 assert baseline.is_dir()
-subprocess.run(['cp','-cR',str(baseline),str(app)],check=True)
+subprocess.run(['ditto',str(baseline),str(app)],check=True)
 dist = app / 'Contents/Resources/app/dist'
+resources = app / 'Contents/Resources'
+if (resources/'app.asar').exists() and not dist.exists():
+    mod.extract_asar(str(resources/'app.asar'), str(resources/'app'))
+    unpacked = resources/'app.asar.unpacked'
+    if unpacked.is_dir():
+        shutil.copytree(unpacked, resources/'app', dirs_exist_ok=True, symlinks=True)
+    (resources/'app.asar').rename(resources/'app.asar.disabled')
+    for name, script in [('preload.js', mod.DOM_TRANSLATOR_INJECTION), ('menu.js', mod.MENU_TRANSLATOR_INJECTION)]:
+        with (dist/name).open('a') as stream:
+            stream.write('\n' + script + '\n')
+    for name, pairs in [('tray.js', [("'Show Antigravity'", "'显示 Antigravity'"), ("'Quit'", "'退出'")]),
+                        ('loadingOverlay.js', [('>Loading Antigravity<', '>正在加载 Antigravity<')])]:
+        file = dist/name
+        if file.exists():
+            source = file.read_text()
+            for old, new in pairs:
+                source = source.replace(old, new)
+            file.write_text(source)
 for filename, old, new in [('preload.js',mod.DOM_TRANSLATOR_INJECTION,dom),('menu.js',mod.MENU_TRANSLATOR_INJECTION,menu)]:
     path = dist / filename
     text = path.read_text()
@@ -115,8 +133,12 @@ path.write_text(text.replace(original,replacement,1))
 (dist/'swarm-zh-cn.js').write_text(dom)
 from native_zh import localize_native
 localize_native(dist)
+if os.environ.get('AGY_MANAGED_UPDATE') == '1':
+    from managed_update import configure
+    configure(dist, root)
+    subprocess.run(['node','--check',str(dist/'managed-update.cjs')],check=True)
 for filename in ['preload.js','menu.js','updater.js','main.js','tray.js','customScheme.js','swarm-zh-cn.js']:
     subprocess.run(['node','--check',str(dist/filename)],check=True)
-subprocess.run(['codesign','--force','--deep','--sign','-','--options=0','--preserve-metadata=entitlements',str(app)],check=True)
+subprocess.run(['codesign','--force','--sign','-','--options=0','--preserve-metadata=entitlements',str(app)],check=True)
 subprocess.run(['codesign','--verify','--deep','--strict',str(app)],check=True)
 print('Supplemented vendor patch staged; added exact labels:',len(phrases))

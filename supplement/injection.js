@@ -3603,7 +3603,8 @@
   "Queued Messages": "后续消息的发送方式",
   "Configure when follow-up messages are sent.": "选择何时发送你追加的消息。",
   "Queue": "加入队列",
-  "Enter Queues after the turn": "按 Enter 将消息加入队列，当前轮次结束后发送"
+  "Enter Queues after the turn": "按 Enter 将消息加入队列，当前轮次结束后发送",
+  "Runs on this machine": "在本机运行"
 });
 
   const coreWords = {
@@ -3748,6 +3749,10 @@
     // Supplement for complete labels observed in Antigravity 2.33.0.
     let extra;
     const exactLabel = value => dictionary[value] || value;
+    if ((extra = trimmed.match(/^Where the agent runs, current: (.+)$/))) {
+      const location = extra[1] === 'This Computer' ? '本机' : extra[1];
+      return text.replace(trimmed, () => '智能体运行位置，当前：' + location);
+    }
     if ((extra = trimmed.match(/^(\d+)\s+files?$/))) return text.replace(trimmed, extra[1] + ' 个文件');
     if (/^(?:\d+(?:\.\d+)?\s*[hms]\s*){2,3}$/.test(trimmed)) return text.replace(trimmed, trimmed.replace(/h/g,'小时').replace(/m/g,'分').replace(/s/g,'秒'));
     if ((extra = trimmed.match(/^Plugins in (.+)$/))) return text.replace(trimmed, exactLabel(extra[1]) + '中的插件');

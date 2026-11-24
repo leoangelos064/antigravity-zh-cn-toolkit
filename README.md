@@ -4,7 +4,7 @@
 
 | 应用 | 已验证版本 | 可在界面中核对的内容 |
 | --- | --- | --- |
-| Antigravity 桌面版 | 2.33.0，macOS Apple Silicon | 在「设置 → 常规」查看「后续消息的发送方式」，可选「等当前轮次结束后发送」或「中断当前轮次，立即发送」。模型选择器会显示「Gemini 4 Neon 高」。 |
+| Antigravity 桌面版 | 2.35.0，macOS Apple Silicon | 在「设置 → 常规」查看「后续消息的发送方式」，可选「等当前轮次结束后发送」或「中断当前轮次，立即发送」。模型选择器会显示「Gemini 4 Neon 高」。 |
 | Antigravity IDE | 2.7.0，macOS Apple Silicon | 打开编辑器设置，可见「常用设置」「文本编辑器」等分类。工作台菜单、智能体侧栏和部分下拉选项也有对应译文。 |
 
 当前 IDE 补丁版本为 `2026-11-21.1`。仓库保存补丁源码、词库和验证工具。构建时需自行准备对应版本的应用。桌面基础补丁来自 [MIMICTE/Antigravity-zh-CN](https://github.com/MIMICTE/Antigravity-zh-CN)。
@@ -19,20 +19,21 @@ cd antigravity-zh-cn-toolkit
 npm ci --prefix audit
 ```
 
-构建使用 Python 3、Node.js、npm 和 macOS 自带的 `codesign`。本机验证使用 Node.js 24.21.0。构建脚本用 macOS 的 `cp -cR` 创建应用副本，请在支持文件克隆的 APFS 磁盘上构建。
+构建使用 Python 3、Node.js、npm 和 macOS 自带的 `codesign`。本机验证使用 Node.js 24.21.0。IDE 构建脚本用 macOS 的 `cp -cR` 创建应用副本，请在支持文件克隆的 APFS 磁盘上构建。
 
 ## 构建与安装
 
 ### Antigravity 桌面版
 
-1. 准备 **2.33.0、只应用过原作者基础补丁**的 `Antigravity.app`。如果手里是干净原版，先保留原版副本，保存工作并退出两款应用，再运行 `python3 Antigravity-Patcher.py`。这个上游脚本会关闭匹配 Antigravity 的进程，直接修改「应用程序」中的桌面版，并尝试重新打开它。已有基础补丁时可跳过这一步。
-2. 用下面的命令生成完整汉化版。示例采用上一步的默认应用位置。如果把基础补丁版放在别处，请改成其实际路径。
+从 2.35.0 起，已安装的桌面汉化版可以在 Antigravity 菜单中点「检查更新」。发现新版本后，点「准备更新」。工具会从 Google 下载 Apple Silicon 官方包，核验应用标识、开发者签名、架构和版本，构建并测试汉化。看到「新版已通过检查」后，保存工作并点「重启并更新」。后台检查只提示，不会自行关闭应用。
+
+首次从旧版升级时，也可以挂载 Google 官方 DMG，把下面的示例位置换成磁盘映像中的应用路径。从仓库根目录运行：
 
 ```sh
-AGY_DESKTOP_BASELINE="/Applications/Antigravity.app" python3 supplement/build.py
+python3 supplement/update_desktop.py --official-app "/Volumes/Antigravity/Antigravity.app"
 ```
 
-构建后得到 `supplement/staged/Antigravity.app`。已经装过本仓库补充汉化的应用不能再次作为基础补丁输入。
+这个命令会在签名和汉化测试全部通过后替换「应用程序」中的桌面版并重新启动，请先保存工作。同版本重新安装可加 `--reapply`。应用菜单会使用构建时记录的本机工具包和 Python、Node.js 路径；如移动了工具包或移除了运行环境，可用此命令从新位置重新安装。更新记录在 `~/Library/Logs/Antigravity/zh-update.log`。
 
 ### Antigravity IDE
 
@@ -46,20 +47,21 @@ AGY_IDE_BASELINE="/Applications/Antigravity IDE.app" python3 ide/build.py
 
 若已安装汉化版，把上面引号内的路径改为同版本原版副本的路径。输出为 `ide/staged/Antigravity IDE.app`。脚本会重建工作台语言资源、更新应用已有的文件校验清单，并验证本地签名。
 
-### 验证后替换应用
+### 手工构建的 IDE 如何安装
 
-1. 运行下节中对应应用的测试。构建脚本也会检查脚本语法和生成应用的签名。
+1. 运行下节的 IDE 测试。构建脚本也会检查脚本语法和生成应用的签名。
 2. 保存工作并完全退出要替换的应用。在 Finder 中将上面的 `staged` 目录内的应用拖入「应用程序」，选择「替换」。若需回退，可从保留的原版副本或对应版本的官方安装包恢复。
-3. 从「应用程序」重新打开，在本文开头表格列出的位置核对译文。桌面版和 IDE 各有独立的输出，安装其中一个只会更新对应的应用。
+3. 从「应用程序」重新打开，在本文开头表格列出的位置核对译文。
 
 ## 验证命令
 
-**桌面版**的第一项测试核对 3,231 条固定译文、动态模型名称和菜单操作。第二项读取本机内置 Swarm 看板的页面，检查按钮、提示以及用户正文的处理；需先在本机运行过带此内置插件的桌面版。第三项检查补丁只作用于指定的插件脚本。
+**桌面版**的第一项测试核对 3,232 条固定译文、动态模型名称和菜单操作。第二项读取本机内置 Swarm 看板的页面，检查按钮、提示以及用户正文的处理；需先在本机运行过带此内置插件的桌面版。第三项检查补丁只作用于指定的插件脚本。第四项模拟官方服务提供新版本，检查菜单是否调用汉化更新工具。
 
 ```sh
 node supplement/test.cjs
 node audit/test-dom.cjs
-AGY_TEST_DESKTOP="$PWD/supplement/staged/Antigravity.app" node audit/test-plugin.cjs
+node audit/test-plugin.cjs
+node supplement/test-managed.cjs
 ```
 
 **IDE** 的三项测试分别检查 16,558 条工作台语言资源和智能体面板的加载、设置名称及枚举值的显示、智能体按钮及提示文字。要复查已经安装的版本，把变量改为 `/Applications/Antigravity IDE.app`。

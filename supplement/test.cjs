@@ -16,6 +16,8 @@ assert.equal(t('Select model, current: Gemini 4 Hydrogen High'),'选择模型，
 assert.equal(t('Select model, current: Gemini 4 Neon Medium'),'选择模型，当前：Gemini 4 Neon 中');
 assert.equal(t('Select model, current: Custom $& High'),'选择模型，当前：Custom $& High');
 assert.equal(t('Proxy'),'代理');
+assert.equal(t('Where the agent runs, current: This Computer'),'智能体运行位置，当前：本机');
+assert.equal(t('Where the agent runs, current: my-host'),'智能体运行位置，当前：my-host');
 let current;
 const Menu={buildFromTemplate:x=>x,setApplicationMenu:x=>{current=x;}};
 vm.runInNewContext(fs.readFileSync(base+'/menu-injection.js','utf8'),{require:()=>({Menu}),console});
