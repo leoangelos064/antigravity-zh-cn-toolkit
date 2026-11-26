@@ -4,9 +4,11 @@ const {spawn} = require('node:child_process');
 const {createInterface} = require('node:readline');
 
 let busy = false;
-exports.run = async function run(info, tools) {
+exports.isBusy = () => busy;
+exports.run = async function run(info, tools, setPhase) {
     if (busy || !info) return;
     busy = true;
+    let preparing = false;
     try {
         const choice = await dialog.showMessageBox({
             message: '更新到 ' + info.version + ' 并保留汉化？',
@@ -17,6 +19,8 @@ exports.run = async function run(info, tools) {
         const url = info.files?.map(file => file.url).find(url =>
             typeof url === 'string' && /^https:\/\/storage\.googleapis\.com\/antigravity-public\/antigravity-hub\/[\d.]+-\d+\/darwin-arm\/Antigravity\.zip$/.test(url));
         if (!url) throw Error('官方更新包地址格式有变化，需要重新适配。');
+        preparing = true;
+        setPhase('Downloading');
         const child = spawn(tools.python, [tools.script, '--url', url, '--parent', String(process.pid)], {
             detached: true, stdio: ['pipe', 'pipe', 'ignore'],
             env: {...process.env, PATH: tools.nodeDir + ':' + (process.env.PATH || '/usr/bin:/bin')}
@@ -29,6 +33,7 @@ exports.run = async function run(info, tools) {
             const output = createInterface({input: child.stdout});
             output.on('line', async line => {
                 if (line !== 'READY') return;
+                setPhase('Ready');
                 try {
                     const result = await dialog.showMessageBox({
                         message: '新版已通过检查，可以重启。',
@@ -44,6 +49,7 @@ exports.run = async function run(info, tools) {
     } catch (error) {
         dialog.showErrorBox('汉化更新未完成', error.message);
     } finally {
+        if (preparing) setPhase('AvailableForDownload');
         busy = false;
     }
 };

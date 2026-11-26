@@ -2,6 +2,7 @@
 import argparse
 import ctypes
 import fcntl
+import hashlib
 import os
 from pathlib import Path
 import plistlib
@@ -55,6 +56,34 @@ def launch():
     raise RuntimeError('启动验证失败')
 
 
+def download_package(url):
+    # A detached downloader may finish after its original window is closed.
+    # Reuse the complete archive on the next attempt, even after a relaunch.
+    folder = Path.home()/'Library/Caches/Antigravity-zh-update'
+    folder.mkdir(mode=0o700, parents=True, exist_ok=True)
+    archive = folder/(hashlib.sha256(url.encode()).hexdigest() + '.zip')
+    if not archive.exists():
+        with tempfile.NamedTemporaryFile(dir=folder) as partial:
+            run(['/usr/bin/curl','--proto','=https','--fail','--silent','--show-error',
+                 '--retry','2','--max-time','1200','-o',partial.name,url])
+            os.link(partial.name,archive)
+    return archive
+
+
+def acquire_lock(lock, parent):
+    deadline = time.monotonic() + 1500
+    while True:
+        if parent and os.getppid() != parent:
+            return False
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            return True
+        except BlockingIOError:
+            if time.monotonic() >= deadline:
+                raise RuntimeError('前一次更新仍在进行，请稍后重试')
+            time.sleep(.5)
+
+
 def update(args):
     original = LIVE.stat()
     current = version(LIVE)
@@ -64,17 +93,28 @@ def update(args):
             matched = re.fullmatch(SOURCE,args.url)
             if not matched:
                 raise ValueError('仅支持 Google 官方 macOS ARM64 桌面更新包')
-            archive = temp/'Antigravity.zip'
-            run(['/usr/bin/curl','--proto','=https','--fail','--silent','--show-error','--retry','2','--max-time','1200','-o',str(archive),args.url])
-            run(['/usr/bin/ditto','-x','-k',archive,temp/'source'])
+            archive = download_package(args.url)
+            if args.parent and args.parent not in pids():
+                return
             source = temp/'source/Antigravity.app'
         else:
+            archive = None
             source = args.official_app.resolve()
-        run(['/usr/bin/codesign','--verify','--deep','--strict','-R',GOOGLE,source])
+        try:
+            if archive:
+                run(['/usr/bin/ditto','-x','-k',archive,temp/'source'])
+            run(['/usr/bin/codesign','--verify','--deep','--strict','-R',GOOGLE,source])
+        except subprocess.CalledProcessError:
+            if archive:
+                archive.unlink(missing_ok=True)
+            raise
         run(['/usr/bin/lipo','-verify_arch','arm64',source/'Contents/MacOS/Antigravity'])
         target = version(source)
         if args.url and tuple(map(int,matched[1].split('.'))) != target:
             raise ValueError('下载地址版本和签名应用不符')
+        if target == current and args.url and not args.reapply:
+            archive.unlink(missing_ok=True)
+            return
         if target < current or (target == current and not args.reapply):
             raise ValueError('安装包必须比当前版本更新')
         stage = temp/'result/Antigravity.app'
@@ -87,7 +127,7 @@ def update(args):
             raise ValueError('构建版本不匹配')
         if args.parent:
             if args.parent not in pids():
-                raise RuntimeError('原应用已关闭，已取消更新')
+                return
             print('READY',file=sys.__stdout__,flush=True)
             if sys.stdin.readline().strip() != 'install':
                 return
@@ -113,6 +153,8 @@ def update(args):
                 time.sleep(.2)
             launch()
             raise
+        if archive:
+            archive.unlink(missing_ok=True)
         print('已升级至','.'.join(map(str,target)),file=log,flush=True)
 
 
@@ -127,7 +169,8 @@ if __name__ == '__main__':
     LOG.parent.mkdir(parents=True,exist_ok=True)
     with LOG.open('a') as log, redirect_stdout(log):
         try:
-            fcntl.flock(log,fcntl.LOCK_EX | fcntl.LOCK_NB)
+            if not acquire_lock(log, args.parent):
+                sys.exit(0)
             print(time.strftime('%Y-%m-%d %H:%M:%S'),'开始检查更新包',file=log,flush=True)
             update(args)
         except Exception as exc:
