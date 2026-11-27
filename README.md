@@ -9,13 +9,11 @@
 
 当前 IDE 补丁版本为 `2026-11-27.2`。仓库保存补丁源码、词库和验证工具。构建时需自行准备对应版本的应用。桌面基础补丁来自 [MIMICTE/Antigravity-zh-CN](https://github.com/MIMICTE/Antigravity-zh-CN)。
 
-## 社区词库与本机用量
+## 社区词库
 
 此次合并对照了 [Antigravity Context Viewer 的固定版本](https://github.com/elviscjn-cjn/antigravity-context-viewer/tree/c057717d1fc2cbe15ae0ce59287877d054eed4c2)。该版本的简中资源含 6,358 条固定映射，其中包含已覆盖的词条、特定版本的标签和上下文相关译法。本包采用了 114 条此前未命中的界面词条，覆盖计划审批、工作区权限、配额、终端和侧边栏。桌面菜单、IDE 工作台、聊天正文保护和应用更新继续由本包处理。例如 `Approve Plan` 显示为「批准计划」，`Quota Remaining` 显示为「剩余配额」。
 
-双击仓库里的 [查看最近用量.command](查看最近用量.command)，可在终端看到最近有 Token 记录的 8 个对话。每一行显示该对话最近一次有计数的请求，包括时间、来源、模型、新增输入、缓存读取与输出。要看更多对话，可在仓库根目录运行 `./查看最近用量.command --limit 20`。脚本每次从本机桌面版与 CLI 的 `.system_generated/logs/transcript.jsonl` 读取快照，缺少计数的字段显示「未记录」。这个入口只展示本地请求记录。账户剩余额度、实时上下文占比和完整用量看板属于上游项目的功能。
-
-上游的持久化安装器也会修改桌面应用，整套叠装可能影响本包的更新和签名校验。本包合并了词条，并按上游记录的日志格式实现用量查看。译文最初来自 [Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization)，相关授权见 [社区词库 MIT 许可证](licenses/Antigravity-Chinese-Localization.txt)和 [Context Viewer MIT 许可证](licenses/Antigravity-Context-Viewer.txt)。
+上游的持久化安装器也会修改桌面应用，整套叠装可能影响本包的更新和签名校验。译文最初来自 [Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization)，相关授权见 [社区词库 MIT 许可证](licenses/Antigravity-Chinese-Localization.txt)和 [Context Viewer MIT 许可证](licenses/Antigravity-Context-Viewer.txt)。
 
 ## 获取工具包
 
