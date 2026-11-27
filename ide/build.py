@@ -53,7 +53,7 @@ source=source.replace("'选择项目，当前：' + extra[1]", "'选择项目，
 native=source[:source.index('  const observer =')]+ '  return translateText;\n})();\n'
 native=native.replace('(function() {','const __agyZhBase = (function() {',1)
 native+='\nconst __agyZhOverrides='+json.dumps(overrides,ensure_ascii=False)+';\nconst __agyZh=t=>__agyZhOverrides[t]??__agyZhBase(t);\n'
-source=source.replace('(function() {','(function() {\n  if (window.__antigravityZhCnInstalled) return window.__antigravityZhCnStatus;\n  window.__antigravityZhCnInstalled = true;\n  const status = window.__antigravityZhCnStatus = {version: "2026-11-21.1", ready: false};',1)
+source=source.replace('(function() {','(function() {\n  if (window.__antigravityZhCnInstalled) return window.__antigravityZhCnStatus;\n  window.__antigravityZhCnInstalled = true;\n  const status = window.__antigravityZhCnStatus = {version: "2026-11-27.1", ready: false};',1)
 old="  document.addEventListener('DOMContentLoaded', () => {"
 assert source.count(old)==1
 source=source.replace(old,'  const startTranslation = () => {')

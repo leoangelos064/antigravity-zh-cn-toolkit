@@ -18,6 +18,15 @@ assert.equal(t('Select model, current: Custom $& High'),'选择模型，当前�
 assert.equal(t('Proxy'),'代理');
 assert.equal(t('Where the agent runs, current: This Computer'),'智能体运行位置，当前：本机');
 assert.equal(t('Where the agent runs, current: my-host'),'智能体运行位置，当前：my-host');
+for (const [original, expected] of [
+ ['3/3 steps. Show plan','已完成 3/3 步，展开计划'],
+ ['2/5 steps · 1 failed · 2 skipped. Hide plan','已完成 2/5 步 · 1 步失败 · 已跳过 2 步，收起计划'],
+ ['0/4 steps','已完成 0/4 步'],
+ ['Conversation: A $& B','对话：A $& B'],
+ ['Global: Installed in ~/.gemini/config/rules','全局，安装位置：~/.gemini/config/rules'],
+ ['Filter skills and rules: Built In','筛选技能和规则：内置'],
+ ['Move this conversation to "my-project"?','将此对话移至“my-project”吗？']
+]) assert.equal(t(original), expected, original);
 let current;
 const Menu={buildFromTemplate:x=>x,setApplicationMenu:x=>{current=x;}};
 vm.runInNewContext(fs.readFileSync(base+'/menu-injection.js','utf8'),{require:()=>({Menu}),console});

@@ -1,6 +1,35 @@
     // Supplement for complete labels observed in Antigravity 2.33.0.
     let extra;
     const exactLabel = value => dictionary[value] || value;
+    // Plan chips share one status string between their text and accessible label.
+    const plan = trimmed.match(/^(\d+\/\d+) steps?(?: · (\d+) failed)?(?: · (\d+) skipped)?(?:\. (Show|Hide) plan)?$/);
+    if (plan) {
+      const parts = ['已完成 ' + plan[1] + ' 步'];
+      if (plan[2]) parts.push(plan[2] + ' 步失败');
+      if (plan[3]) parts.push('已跳过 ' + plan[3] + ' 步');
+      const action = plan[4] ? (plan[4] === 'Show' ? '，展开计划' : '，收起计划') : '';
+      return text.replace(trimmed, () => parts.join(' · ') + action);
+    }
+    const scopeNames = {Global:'全局', Workspace:'工作区', Project:'项目', Conversation:'对话', 'Built In':'内置', Google3:'Google3'};
+    if ((extra = trimmed.match(/^(Global|Workspace|Google3): (Installed in|Included by) (.+)$/))) {
+      return text.replace(trimmed, () => scopeNames[extra[1]] + (extra[2] === 'Installed in' ? '，安装位置：' : '，来源：') + extra[3]);
+    }
+    if ((extra = trimmed.match(/^(Project|Conversation|Workspace): (.+)$/))) return text.replace(trimmed, () => scopeNames[extra[1]] + '：' + extra[2]);
+    if ((extra = trimmed.match(/^Filter skills and rules: (All|Skills|Rules|Built In|Global|Google3)$/))) {
+      const filter = {All:'全部', Skills:'技能', Rules:'规则', ...scopeNames};
+      return text.replace(trimmed, '筛选技能和规则：' + filter[extra[1]]);
+    }
+    if ((extra = trimmed.match(/^Select Sidebar Item ([1-9])$/))) return text.replace(trimmed, '选择侧边栏第 ' + extra[1] + ' 项');
+    if ((extra = trimmed.match(/^No visible messages in last (\d+) steps\. Activate Load older messages to continue\.$/))) return text.replace(trimmed, '最近 ' + extra[1] + ' 步没有可显示的消息。点击「加载更早的消息」继续查看。');
+    if ((extra = trimmed.match(/^All (\d+) will be revoked\. The plugin will ask before doing this again\.$/))) return text.replace(trimmed, '将撤销全部 ' + extra[1] + ' 项授权。插件再次执行这些操作前会询问你。');
+    if ((extra = trimmed.match(/^Move this conversation to "(.+)"\?$/))) return text.replace(trimmed, () => '将此对话移至“' + extra[1] + '”吗？');
+    if ((extra = trimmed.match(/^Opens the New Conversation screen for this (project|workspace|folder)$/))) return text.replace(trimmed, '在此' + ({project:'项目',workspace:'工作区',folder:'文件夹'})[extra[1]] + '中新建对话');
+    if ((extra = trimmed.match(/^Pin Entire (Project|Workspace|Folder)$/))) return text.replace(trimmed, '置顶整个' + ({...scopeNames,Folder:'文件夹'})[extra[1]]);
+    if ((extra = trimmed.match(/^Relaunch (.+) to finish Screen Recording\.$/))) return text.replace(trimmed, () => '重新启动 ' + extra[1] + ' 以完成屏幕录制设置。');
+    if ((extra = trimmed.match(/^(Available AI credits|Your plan|Revoke all): (.+)$/))) return text.replace(trimmed, () => ({'Available AI credits':'可用 AI 点数','Your plan':'你的套餐','Revoke all':'全部撤销'})[extra[1]] + '：' + extra[2]);
+    if ((extra = trimmed.match(/^(Artifact image|User uploaded media) (\d+)$/))) return text.replace(trimmed, (extra[1] === 'Artifact image' ? '产物图片 ' : '用户上传的媒体 ') + extra[2]);
+    if ((extra = trimmed.match(/^(.+) \((excluded by|incompatible with) current filter\)$/))) return text.replace(trimmed, () => extra[1] + (extra[2] === 'excluded by' ? '（被当前筛选条件排除）' : '（与当前筛选条件不兼容）'));
+    if ((extra = trimmed.match(/^(More options for|Move to) (.+)$/))) return text.replace(trimmed, () => extra[1] === 'Move to' ? '移至' + extra[2] : extra[2] + '的更多选项');
     if ((extra = trimmed.match(/^Where the agent runs, current: (.+)$/))) {
       const location = extra[1] === 'This Computer' ? '本机' : extra[1];
       return text.replace(trimmed, () => '智能体运行位置，当前：' + location);

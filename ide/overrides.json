@@ -89,5 +89,6 @@
  "Base URL for CLI downloads (used for testing and internal overrides).":"CLI 下载的基础 URL（用于测试和内部覆盖）。",
  "Additional command line arguments passed to the language server.":"传递给语言服务器的额外命令行参数。",
  "The release channel for this extension build":"此扩展构建的发布渠道",
- "Explicit URL for the Antigravity backend language server (e.g. http://127.0.0.1:4242). Overrides automatic port allocation.":"明确指定 Antigravity 后端语言服务器的 URL（例如 http://127.0.0.1:4242），覆盖自动端口分配。"
+ "Explicit URL for the Antigravity backend language server (e.g. http://127.0.0.1:4242). Overrides automatic port allocation.":"明确指定 Antigravity 后端语言服务器的 URL（例如 http://127.0.0.1:4242），覆盖自动端口分配。",
+ "You have reached the limit for using chat without signing in. Sign in to access your benefits or sign up for free to unlock 50 premium requests per month and access to more models.":"未登录时的聊天额度已用完。登录即可使用账户权益，或免费注册以获得每月 50 次高级请求并使用更多模型。"
 }
