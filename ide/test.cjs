@@ -11,7 +11,7 @@ for (const route of ['c/ef86c000-96f8-45f3-bc47-bc3b9d537f0a','settings-standalo
  const dom=new JSDOM('<body><button id="ui">New Conversation</button><div data-testid="user-message-content">New Project</div><div class="monaco-editor">Settings</div><code>Settings</code><div data-testid="conversation-view"><div data-markdown-root>Open Settings</div></div></body>',{runScripts:'outside-only'});
  await new Promise(r=>dom.window.addEventListener('load',r));
  const d=dom.window.document,button=d.querySelector('#ui');let clicked=0;button.onclick=()=>clicked++;
- const script=fs.readFileSync(root+'antigravity-zh-cn.js','utf8');const status=dom.window.eval(script);assert.equal(status.ready,true);assert.equal(status.version,'2026-11-27.1');assert.equal(dom.window.eval(script),status);
+ const script=fs.readFileSync(root+'antigravity-zh-cn.js','utf8');const status=dom.window.eval(script);assert.equal(status.ready,true);assert.equal(status.version,'2026-11-27.2');assert.equal(dom.window.eval(script),status);
  assert.equal(button.textContent,'新建对话');button.click();assert.equal(clicked,1);
  assert.equal(d.querySelector('[data-testid="user-message-content"]').textContent,'New Project');assert.equal(d.querySelector('.monaco-editor').textContent,'Settings');assert.equal(d.querySelector('code').textContent,'Settings');assert.equal(d.querySelector('[data-markdown-root]').textContent,'Open Settings');
  const next=d.createElement('button');next.textContent='Settings';d.body.append(next);await new Promise(r=>setTimeout(r,30));assert.equal(next.textContent,'设置');dom.window.close();
