@@ -52,5 +52,24 @@ def configure(dist, root):
     if ipc.count(old_apply) != 1:
         raise ValueError('新版下载入口需要适配')
     ipc_path.write_text(ipc.replace(old_apply, "localOnly('updater:apply', () => (0, updater_1.quitAndInstall)());"))
+    # The Hub renders an enabled title-bar button for "available for download",
+    # but its click dispatcher handles only downloaded/ready. Keep its other
+    # states and the remote-window preload branch under the host's control.
+    preload_path = dist / 'preload.js'
+    preload = preload_path.read_text()
+    local_bridge = "    electron_1.contextBridge.exposeInMainWorld('electronUpdater', updaterAPI);"
+    if preload.count(local_bridge) != 1:
+        raise ValueError('新版桌面标题栏更新入口需要适配')
+    listener = """    window.addEventListener('click', async (event) => {
+        if (!event.isTrusted || !event.target?.closest?.('[data-testid="app-update-button"]')) return;
+        try {
+            if ((await updaterAPI.getState())?.type === 'available for download') {
+                await updaterAPI.applyUpdate();
+            }
+        } catch (error) {
+            console.error('[AutoUpdater] Title-bar update failed:', error);
+        }
+    }, true);"""
+    preload_path.write_text(preload.replace(local_bridge, local_bridge + '\n' + listener))
     shutil.copy2(root/'managed-update.cjs', dist/'managed-update.cjs')
     path.write_text(script)

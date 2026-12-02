@@ -1,11 +1,14 @@
 const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict'),path=require('path');
 const dist=path.join(process.env.AGY_TEST_DESKTOP||'/Applications/Antigravity.app','Contents/Resources/app/dist');
+const requireFromApp=require('node:module').createRequire(path.join(dist,'customScheme.js'));
 let handlers={},passed=0;
 const ctx={exports:{},Response,Headers,URL,console,__dirname:dist,require(n){
  if(n==='electron')return {protocol:{handle(k,f){handlers[k]=f}}};
+ // The separate MCP guest scheme is outside the Swarm handler under test.
+ if(n==='./mcpAppViews') { requireFromApp.resolve(n); return {MCP_APP_VIEW_SCHEME:'agy-mcp-app'}; }
  if(n==='./faviconStore')return {FAVICON_SCHEME:'agy-favicon'};
  if(n==='./redirects')return {fetchWithoutFollowing:async()=>new Response('/* ORIGINAL PLUGIN */',{headers:{'content-type':'application/javascript','content-security-policy':"default-src 'self'",'content-length':'21'}}),pluginResponse:r=>{passed++;return r}};
- return require(n);
+ return requireFromApp(n);
 }};
 vm.runInNewContext(fs.readFileSync(path.join(dist,'customScheme.js'),'utf8'),ctx);ctx.exports.registerCustomSchemeHandlers();
 ctx.exports.extensionAuthorities.set('swarm--swarm_board-123','http://localhost:123');ctx.exports.extensionAuthorities.set('other-plugin-123','http://localhost:123');

@@ -13,7 +13,7 @@ const modules = {
     'electron-updater': {autoUpdater},
     electron: {app: {isPackaged: true, getVersion: () => '2.35.0'}, Menu: {getApplicationMenu: () => ({getMenuItemById: () => item})}},
     './utils': {getHubWindows: () => []},
-    './types': {UpdateState: {Idle: 'idle', AvailableForDownload: 'available', Ready: 'ready', Downloading: 'downloading'}},
+    './types': require(path.join(dist, 'types.js')),
     './services/settingsService': {SettingKey: {AUTO_CHECK_FOR_UPDATES: 'auto'}},
     './managed-update.cjs': {isBusy: () => busy, run: (release, tools, phase) => calls.push({release, tools, phase})}
 };
@@ -25,7 +25,7 @@ assert.equal(autoUpdater.autoDownload, false);
 assert.equal(autoUpdater.autoInstallOnAppQuit, false);
 const release = {version: '99.0.0', files: [{url: 'https://example.invalid/test.zip'}]};
 autoUpdater.emit('update-available', release);
-assert.equal(api.getLastState().type, 'available');
+assert.equal(api.getLastState().type, 'available for download');
 assert.equal(item.enabled, true);
 assert.equal(calls.length, 0);
 assert.equal(api.getLastState().update.version, release.version);
@@ -43,4 +43,44 @@ calls[0].phase('Ready');
 assert.equal(api.getLastState().type, 'ready');
 assert(fs.existsSync(calls[0].tools.script));
 assert(fs.existsSync(calls[0].tools.python));
-console.log('PASS: background detection, menu action and localization installer routing');
+// Exercise the installed preload's title-bar listener through the same IPC
+// channels as the Hub, including clicks on a child of its compact button.
+async function testTitlebar() {
+    const ipc = fs.readFileSync(path.join(dist, 'ipcHandlers.js'), 'utf8');
+    const handlers = {};
+    for (const channel of ['updater:get-state', 'updater:apply']) {
+        const start = ipc.indexOf("localOnly('" + channel + "'");
+        assert.notEqual(start, -1, channel);
+        const registration = channel === 'updater:apply'
+            ? ipc.slice(start, ipc.indexOf('\n', start))
+            : ipc.slice(start, ipc.indexOf('});', start) + 3);
+        vm.runInNewContext(registration, {updater_1: api, localOnly: (name, fn) => { handlers[name] = fn; }});
+    }
+    let click;
+    const electron = {
+        contextBridge: {exposeInMainWorld() {}},
+        ipcRenderer: {on() {}, invoke: async name => handlers[name]?.()}
+    };
+    const window = {addEventListener(type, fn, capture) { if (type === 'click' && capture) click = fn; }};
+    vm.runInNewContext(fs.readFileSync(path.join(dist, 'preload.js'), 'utf8'), {
+        require: () => electron, window, process, exports: {}, console,
+        document: {addEventListener() {}}, MutationObserver: class {}
+    });
+    const event = {isTrusted: true, target: {closest: selector => selector === '[data-testid="app-update-button"]'}};
+    busy = false;
+    autoUpdater.emit('update-available', release);
+    const before = calls.length;
+    await click({...event, target: {closest: () => null}});
+    await click({...event, isTrusted: false});
+    assert.equal(calls.length, before);
+    await click(event);
+    assert.equal(calls.length, before + 1);
+    assert.equal(calls.at(-1).release, release);
+    calls.at(-1).phase('Downloading');
+    await click(event);
+    calls.at(-1).phase('Ready');
+    await click(event);
+    assert.equal(calls.length, before + 1);
+    console.log('PASS: title-bar button and native menu route to the managed installer; other controls and phases preserved');
+}
+testTitlebar().catch(error => { console.error(error); process.exitCode = 1; });
